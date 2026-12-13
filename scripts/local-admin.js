@@ -1,0 +1,566 @@
+'use strict';
+
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const http = require('node:http');
+
+const ROOT = path.resolve(__dirname, '..');
+const HOST = '127.0.0.1';
+const DEFAULT_PORT = 8001;
+const MAX_BODY_BYTES = 16 * 1024;
+const MAX_BATCH_SIZE = 20;
+const YOUTUBE_ID_PATTERN = /^[A-Za-z0-9_-]{11}$/;
+const ROLES = new Set(['subject', 'aux', 'verb', 'object', 'modifier', 'particle', 'condition', 'result', 'other']);
+const LESSON_KEYS = new Set([
+  'id', 'number', 'title', 'topic', 'tags', 'video', 'summary',
+  'rules', 'vocabulary', 'exceptions', 'prepositions',
+]);
+
+class AdminError extends Error {
+  constructor(message, status = 400) {
+    super(message);
+    this.status = status;
+  }
+}
+
+function loadEnvFile() {
+  let contents;
+  try {
+    contents = require('node:fs').readFileSync(path.join(ROOT, '.env'), 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') return;
+    throw error;
+  }
+
+  for (const line of contents.split(/\r?\n/)) {
+    const match = /^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/.exec(line);
+    if (!match || match[1] in process.env) continue;
+    let value = match[2];
+    if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
+      value = value.slice(1, -1);
+    }
+    process.env[match[1]] = value;
+  }
+}
+
+loadEnvFile();
+
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-4-hydrogen';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
+const configuredPort = Number(process.env.LOCAL_ADMIN_PORT || DEFAULT_PORT);
+
+function extractYoutubeId(value) {
+  const raw = String(value || '').trim();
+  const candidates = [...raw.matchAll(/https?:\/\/[^\s<>"']+/gi)]
+    .map((match) => match[0].split(/[)\]]/, 1)[0].replace(/[},.!?]+$/, ''));
+  const candidate = candidates[0] || raw;
+
+  let url;
+  try {
+    url = new URL(candidate);
+  } catch {
+    throw new AdminError('Вставьте корректную ссылку на YouTube.');
+  }
+
+  if (url.protocol !== 'https:' && url.protocol !== 'http:') {
+    throw new AdminError('Поддерживаются только http- и https-ссылки YouTube.');
+  }
+
+  const host = url.hostname.toLowerCase().replace(/^www\./, '');
+  let id = null;
+  if (host === 'youtu.be') {
+    id = url.pathname.split('/').filter(Boolean)[0];
+  } else if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+    if (url.pathname === '/watch') {
+      id = url.searchParams.get('v');
+    } else {
+      const parts = url.pathname.split('/').filter(Boolean);
+      if (['embed', 'shorts', 'live'].includes(parts[0])) id = parts[1];
+    }
+  }
+
+  if (!id || !YOUTUBE_ID_PATTERN.test(id)) {
+    throw new AdminError('Нужна ссылка на отдельное видео YouTube (watch, youtu.be, shorts или embed).');
+  }
+  return id;
+}
+
+function canonicalYoutubeUrl(value) {
+  return `https://www.youtube.com/watch?v=${extractYoutubeId(value)}`;
+}
+
+function nextLessonNumber(lessons) {
+  const highest = lessons.reduce((max, lesson) => {
+    const idNumber = Number.parseInt(lesson.id, 10);
+    return Math.max(max, Number(lesson.number) || 0, Number.isFinite(idNumber) ? idNumber : 0);
+  }, 0);
+  return highest + 1;
+}
+
+function assertObject(value, label) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    throw new Error(`${label}: ожидался JSON-объект.`);
+  }
+}
+
+function assertText(value, label) {
+  if (typeof value !== 'string' || !value.trim()) {
+    throw new Error(`${label}: обязательна непустая строка.`);
+  }
+}
+
+function validateExample(example, label) {
+  assertObject(example, label);
+  assertText(example.en, `${label}.en`);
+  assertText(example.ru, `${label}.ru`);
+}
+
+function validateBranch(branch, label) {
+  assertObject(branch, label);
+  assertText(branch.label, `${label}.label`);
+  if (branch.children != null) {
+    if (!Array.isArray(branch.children)) throw new Error(`${label}.children: ожидался массив.`);
+    branch.children.forEach((child, index) => validateBranch(child, `${label}.children[${index}]`));
+  }
+  if (branch.example != null) validateExample(branch.example, `${label}.example`);
+}
+
+function validateDiagram(diagram, label) {
+  assertObject(diagram, label);
+  if (diagram.type === 'formula') {
+    if (!Array.isArray(diagram.rows) || !diagram.rows.length) throw new Error(`${label}: formula требует rows.`);
+    diagram.rows.forEach((row, rowIndex) => {
+      const rowLabel = `${label}.rows[${rowIndex}]`;
+      assertObject(row, rowLabel);
+      if (!Array.isArray(row.parts) || !row.parts.length) throw new Error(`${rowLabel}: нужны parts.`);
+      row.parts.forEach((part, partIndex) => {
+        assertObject(part, `${rowLabel}.parts[${partIndex}]`);
+        assertText(part.text, `${rowLabel}.parts[${partIndex}].text`);
+        if (!ROLES.has(part.role)) throw new Error(`${rowLabel}.parts[${partIndex}].role: неизвестная роль.`);
+      });
+      if (row.examples != null) {
+        if (!Array.isArray(row.examples)) throw new Error(`${rowLabel}.examples: ожидался массив.`);
+        row.examples.forEach((example, index) => validateExample(example, `${rowLabel}.examples[${index}]`));
+      }
+    });
+  } else if (diagram.type === 'branch') {
+    if (!Array.isArray(diagram.branches) || !diagram.branches.length) throw new Error(`${label}: branch требует branches.`);
+    diagram.branches.forEach((branch, index) => validateBranch(branch, `${label}.branches[${index}]`));
+  } else if (diagram.type === 'flow') {
+    if (!Array.isArray(diagram.steps) || !diagram.steps.length) throw new Error(`${label}: flow требует steps.`);
+    diagram.steps.forEach((step, index) => {
+      assertObject(step, `${label}.steps[${index}]`);
+      if (step.text != null) assertText(step.text, `${label}.steps[${index}].text`);
+      if (step.label != null) assertText(step.label, `${label}.steps[${index}].label`);
+    });
+    if (diagram.examples != null) {
+      if (!Array.isArray(diagram.examples)) throw new Error(`${label}.examples: ожидался массив.`);
+      diagram.examples.forEach((example, index) => validateExample(example, `${label}.examples[${index}]`));
+    }
+  } else {
+    throw new Error(`${label}.type: допустимы только formula, branch и flow.`);
+  }
+}
+
+function validateLesson(lesson) {
+  assertObject(lesson, 'Урок');
+  for (const key of Object.keys(lesson)) {
+    if (!LESSON_KEYS.has(key)) throw new Error(`Неизвестное поле урока: ${key}.`);
+  }
+  assertText(lesson.title, 'title');
+  assertText(lesson.summary, 'summary');
+  assertObject(lesson.video, 'video');
+  assertText(lesson.video.url, 'video.url');
+  if (lesson.tags != null && (!Array.isArray(lesson.tags) || lesson.tags.length < 3 || lesson.tags.length > 6)) {
+    throw new Error('tags должны содержать от 3 до 6 элементов.');
+  }
+  if (!Array.isArray(lesson.vocabulary) || lesson.vocabulary.length < 5 || lesson.vocabulary.length > 10) {
+    throw new Error('vocabulary должен содержать от 5 до 10 слов.');
+  }
+  lesson.vocabulary.forEach((word, index) => {
+    assertObject(word, `vocabulary[${index}]`);
+    assertText(word.word, `vocabulary[${index}].word`);
+    assertText(word.translation, `vocabulary[${index}].translation`);
+    validateExample(word.context, `vocabulary[${index}].context`);
+  });
+  if (lesson.rules != null) {
+    if (!Array.isArray(lesson.rules)) throw new Error('rules должен быть массивом.');
+    lesson.rules.forEach((rule, index) => {
+      assertObject(rule, `rules[${index}]`);
+      assertText(rule.title, `rules[${index}].title`);
+      if (!Array.isArray(rule.diagrams) || !rule.diagrams.length) {
+        throw new Error(`rules[${index}].diagrams должен содержать хотя бы одну схему.`);
+      }
+      rule.diagrams.forEach((diagram, diagramIndex) => validateDiagram(diagram, `rules[${index}].diagrams[${diagramIndex}]`));
+    });
+  }
+  if (lesson.exceptions != null) {
+    if (!Array.isArray(lesson.exceptions)) throw new Error('exceptions должен быть массивом.');
+    lesson.exceptions.forEach((item, index) => assertText(item && item.title, `exceptions[${index}].title`));
+  }
+  if (lesson.prepositions != null) {
+    if (!Array.isArray(lesson.prepositions)) throw new Error('prepositions должен быть массивом.');
+    lesson.prepositions.forEach((item, index) => {
+      assertObject(item, `prepositions[${index}]`);
+      assertText(item.phrase, `prepositions[${index}].phrase`);
+      assertText(item.translation, `prepositions[${index}].translation`);
+      if (item.kind != null && !['preposition', 'collocation', 'expression', 'phrasal'].includes(item.kind)) {
+        throw new Error(`prepositions[${index}].kind: недопустимое значение.`);
+      }
+      if (item.example != null) validateExample(item.example, `prepositions[${index}].example`);
+    });
+  }
+  return lesson;
+}
+
+async function readLessons() {
+  const contents = await fs.readFile(path.join(ROOT, 'data', 'lessons.json'), 'utf8');
+  const data = JSON.parse(contents);
+  if (!data || !Array.isArray(data.lessons)) throw new Error('data/lessons.json не содержит массив lessons.');
+  return data;
+}
+
+function textFromInteraction(response) {
+  if (typeof response.output_text === 'string') return response.output_text;
+  const parts = [];
+  for (const step of response.steps || []) {
+    for (const content of step.content || []) {
+      if (typeof content.text === 'string') parts.push(content.text);
+    }
+  }
+  if (!parts.length) throw new AdminError('Gemini вернул ответ без JSON-текста.', 502);
+  return parts.join('\n');
+}
+
+function parseLessonResponse(text) {
+  const fenced = /^\s*```(?:json)?\s*([\s\S]*?)\s*```\s*$/i.exec(text);
+  try {
+    return JSON.parse(fenced ? fenced[1] : text);
+  } catch {
+    throw new AdminError('Gemini вернул невалидный JSON. Урок не добавлен.', 422);
+  }
+}
+
+async function generateWithGemini(videoUrl, id, number, schema, example) {
+  if (!GEMINI_API_KEY) {
+    throw new AdminError('Не задан GEMINI_API_KEY. Добавьте ключ в .env и перезапустите сервер.', 503);
+  }
+
+  const prompt = [
+    'Ты составляешь учебную базу по английскому языку. Преврати содержание указанного видеоурока в ОДИН JSON-объект урока для статического сайта.',
+    `Задай id строго "${id}", number строго ${number}, а video.url строго "${videoUrl}".`,
+    'Опирайся на содержание видео. Не добавляй правила, которых в видео нет. Если раздел отсутствует, опусти ключ.',
+    'Правила выражай схемами formula, branch или flow, а не абзацами. У formula укажи role у каждого блока. note у правила — максимум 1–2 коротких предложения.',
+    'Добавь от 5 до 10 редких слов из видео; у каждого обязательны word, translation, context.en и context.ru. Добавь теги в нижнем регистре.',
+    'Исправляй очевидные ошибки распознавания. Неуверенные места помечай [проверить], ничего не выдумывай. В английских примерах выделяй ключевую конструкцию через **двойные звёздочки**.',
+    'Верни только валидный JSON одного объекта, без markdown и пояснений. Повтори точную структуру и стиль эталонного урока.',
+    'Точная спецификация data/SCHEMA.md:',
+    schema,
+    'Эталон: урок 001:',
+    JSON.stringify(example, null, 2),
+    `Обработай видео по ссылке: ${videoUrl}`,
+  ].join('\n\n');
+
+  let response;
+  try {
+    response = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        'x-goog-api-key': GEMINI_API_KEY,
+      },
+      body: JSON.stringify({
+        model: GEMINI_MODEL,
+        input: [
+          { type: 'text', text: prompt },
+          { type: 'video', uri: videoUrl },
+        ],
+        response_format: { type: 'text', mime_type: 'application/json' },
+      }),
+      signal: AbortSignal.timeout(180000),
+    });
+  } catch (error) {
+    throw new AdminError(`Не удалось подключиться к Gemini API: ${error.message}`, 502);
+  }
+
+  const payload = await response.json().catch(() => null);
+  if (!response.ok) {
+    const message = payload && payload.error && payload.error.message;
+    throw new AdminError(message || `Gemini API вернул HTTP ${response.status}.`, 502);
+  }
+  return parseLessonResponse(textFromInteraction(payload));
+}
+
+async function atomicWriteLessons(data) {
+  const file = path.join(ROOT, 'data', 'lessons.json');
+  const tempFile = path.join(ROOT, 'data', `.lessons-${process.pid}.tmp`);
+  try {
+    await fs.writeFile(tempFile, `${JSON.stringify(data, null, 2)}\n`, { flag: 'wx' });
+    await fs.rename(tempFile, file);
+  } catch (error) {
+    await fs.rm(tempFile, { force: true });
+    throw error;
+  }
+}
+
+async function generateAndSave(rawUrl) {
+  const videoId = extractYoutubeId(rawUrl);
+  const videoUrl = `https://www.youtube.com/watch?v=${videoId}`;
+  const data = await readLessons();
+  if (data.lessons.some((lesson) => {
+    try {
+      return extractYoutubeId(lesson.video && lesson.video.url) === videoId;
+    } catch {
+      return false;
+    }
+  })) {
+    throw new AdminError('Урок с этой ссылкой уже есть в lessons.json.', 409);
+  }
+
+  const schema = await fs.readFile(path.join(ROOT, 'data', 'SCHEMA.md'), 'utf8');
+  const example = data.lessons.find((lesson) => String(lesson.id) === '001') || data.lessons[0];
+  if (!example) throw new Error('В lessons.json нет урока-эталона для Gemini.');
+
+  const firstNumber = nextLessonNumber(data.lessons);
+  const generated = await generateWithGemini(
+    videoUrl,
+    String(firstNumber).padStart(3, '0'),
+    firstNumber,
+    schema,
+    example
+  );
+  generated.id = String(firstNumber).padStart(3, '0');
+  generated.number = firstNumber;
+  generated.video = { ...generated.video, url: videoUrl };
+  try {
+    validateLesson(generated);
+  } catch (error) {
+    throw new AdminError(`${error.message} Урок не добавлен.`, 422);
+  }
+
+  const latest = await readLessons();
+  if (latest.lessons.some((lesson) => {
+    try {
+      return extractYoutubeId(lesson.video && lesson.video.url) === videoId;
+    } catch {
+      return false;
+    }
+  })) {
+    throw new AdminError('Пока Gemini обрабатывал видео, этот урок уже был добавлен.', 409);
+  }
+
+  const latestNumber = nextLessonNumber(latest.lessons);
+  generated.id = String(latestNumber).padStart(3, '0');
+  generated.number = latestNumber;
+  latest.lessons.push(generated);
+  latest.lessons.sort((a, b) => Number(a.number) - Number(b.number));
+  await atomicWriteLessons(latest);
+  return { id: generated.id, number: generated.number, title: generated.title };
+}
+
+let generationQueue = Promise.resolve();
+
+function enqueueGeneration(url) {
+  const task = generationQueue.then(() => generateAndSave(url));
+  generationQueue = task.then(() => undefined, () => undefined);
+  return task;
+}
+
+function adminPage() {
+  return `<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Локальная админка · English Lessons</title>
+  <style>
+    :root{color-scheme:light;--bg:#f4f5fb;--surface:#fff;--ink:#202338;--muted:#73778b;--line:#e3e5ee;--accent:#5651c9;--good:#197a4b;--bad:#b93838}
+    @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#11131b;--surface:#191c27;--ink:#f0f1f8;--muted:#a0a5ba;--line:#2c3040;--accent:#aaa4ff;--good:#6ed6a0;--bad:#ff918c}}
+    *{box-sizing:border-box}body{margin:0;min-width:0;background:radial-gradient(ellipse at 75% 0,color-mix(in srgb,var(--accent) 10%,transparent),transparent 32rem),var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    header{height:68px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 clamp(1rem,5vw,4rem);border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--surface) 88%,transparent)}
+    .brand{display:flex;align-items:center;gap:.7rem;font-weight:750;letter-spacing:-.03em}.mark{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:.7rem;background:var(--accent);color:white;font-size:.73rem;font-weight:800}
+    .local{padding:.35rem .65rem;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.76rem;font-weight:650}
+    main{width:min(100% - 2rem,760px);margin:clamp(2rem,7vw,5rem) auto 4rem}.eyebrow{color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    h1{max-width:16ch;margin:.55rem 0 .75rem;font-size:clamp(2rem,6vw,3.35rem);line-height:1.04;letter-spacing:-.06em}p{margin:.4rem 0;color:var(--muted)}
+    .card{margin-top:2rem;padding:clamp(1rem,4vw,1.65rem);border:1px solid var(--line);border-radius:1.2rem;background:var(--surface);box-shadow:0 12px 40px rgba(24,28,54,.06)}
+    label{display:block;margin-bottom:.6rem;font-size:.92rem;font-weight:700}textarea{display:block;width:100%;min-height:180px;resize:vertical;padding:.85rem 1rem;border:1px solid var(--line);border-radius:.85rem;background:var(--bg);color:var(--ink);font:inherit;line-height:1.55}
+    textarea:focus{outline:2px solid color-mix(in srgb,var(--accent) 50%,transparent);border-color:var(--accent)}.hint{margin:.55rem 0 1rem;font-size:.83rem}
+    button{min-height:2.9rem;padding:.7rem 1rem;border:0;border-radius:.8rem;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+    button:disabled{opacity:.55;cursor:not-allowed}.api-status{display:flex;gap:.55rem;align-items:flex-start;margin-top:1rem;padding:.8rem .9rem;border-radius:.75rem;background:var(--bg);font-size:.86rem}
+    .dot{flex:0 0 .55rem;width:.55rem;height:.55rem;margin-top:.35rem;border-radius:50%;background:var(--good)}.api-status.missing .dot{background:var(--bad)}
+    .setup{display:none;margin-top:.45rem}.missing .setup{display:block}.setup code{padding:.12rem .3rem;border-radius:.3rem;background:var(--surface)}
+    .queue-head{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;margin:1.8rem 0 .6rem}.queue-head h2{margin:0;font-size:1.1rem}.count{color:var(--muted);font-size:.82rem}
+    ol{display:grid;gap:.55rem;margin:0;padding:0;list-style:none}.item{display:flex;gap:.7rem;align-items:flex-start;padding:.8rem .9rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface)}
+    .item-status{flex:0 0 auto;color:var(--muted);font-size:.82rem;font-weight:700}.item[data-state=done] .item-status{color:var(--good)}.item[data-state=error] .item-status{color:var(--bad)}
+    .item-body{min-width:0;overflow-wrap:anywhere}.item-title{font-weight:650}.item-detail{color:var(--muted);font-size:.83rem}.item a{color:var(--accent)}
+    .back{display:inline-block;margin-top:1.25rem;color:var(--muted);font-size:.88rem;text-decoration:none}.back:hover{color:var(--accent)}
+    @media(max-width:480px){header{height:60px;padding-inline:.8rem}.local{font-size:.68rem}main{width:min(100% - 1.2rem,760px)}.card{margin-top:1.4rem;border-radius:1rem}}
+  </style>
+</head>
+<body>
+  <header><div class="brand"><span class="mark">EN</span><span>English Lessons</span></div><span class="local">ТОЛЬКО НА ЭТОМ КОМПЬЮТЕРЕ</span></header>
+  <main>
+    <div class="eyebrow">Локальная админка</div>
+    <h1>Новые уроки — без ручного JSON</h1>
+    <p>Вставьте YouTube-ссылки. Gemini разберёт каждое видео отдельно, проверит формат, и уроки появятся в вашей локальной базе.</p>
+    <section class="card" aria-labelledby="links-label">
+      <label id="links-label" for="links">Ссылки на уроки</label>
+      <textarea id="links" placeholder="https://youtu.be/…&#10;https://www.youtube.com/watch?v=…" spellcheck="false"></textarea>
+      <p class="hint">Одна ссылка на строку. За один запуск можно обработать до 20 видео. Урок сохраняется только после успешной проверки.</p>
+      <button id="start" type="button" disabled>Обработать и добавить</button>
+      <div id="api-status" class="api-status" role="status"><span class="dot"></span><div><strong>Проверяю подключение к Gemini…</strong><div class="setup">Укажите <code>GEMINI_API_KEY</code> в локальном файле <code>.env</code> и перезапустите сервер.</div></div></div>
+      <div class="queue-head"><h2>Очередь обработки</h2><span id="count" class="count"></span></div>
+      <ol id="queue" aria-live="polite"></ol>
+    </section>
+    <a class="back" href="/">← Вернуться к урокам</a>
+  </main>
+  <script>
+    const input=document.querySelector('#links'),start=document.querySelector('#start'),queue=document.querySelector('#queue'),count=document.querySelector('#count'),apiStatus=document.querySelector('#api-status');
+    function itemFor(url){const li=document.createElement('li');li.className='item';li.dataset.state='pending';const status=document.createElement('span');status.className='item-status';status.textContent='В очереди';const body=document.createElement('div');body.className='item-body';const title=document.createElement('div');title.className='item-title';title.textContent=url;body.append(title);li.append(status,body);return{li,status,body,title};}
+    function tokens(text){return text.split(/[\\s,]+/).map(x=>x.trim()).filter(Boolean);}
+    async function checkStatus(){try{const r=await fetch('/api/status');const data=await r.json();if(!r.ok)throw new Error(data.error||'Не удалось проверить Gemini API');apiStatus.classList.toggle('missing',!data.configured);apiStatus.querySelector('strong').textContent=data.configured?'Gemini API подключён · '+data.model:'Не найден GEMINI_API_KEY';start.disabled=!data.configured;}catch(e){apiStatus.classList.add('missing');apiStatus.querySelector('strong').textContent=e.message;start.disabled=true;}}
+    start.addEventListener('click',async()=>{const urls=tokens(input.value);if(!urls.length)return;if(urls.length>20){apiStatus.classList.add('missing');apiStatus.querySelector('strong').textContent='За один раз можно добавить не более 20 ссылок.';return;}start.disabled=true;queue.replaceChildren();const entries=urls.map(url=>{const entry=itemFor(url);queue.append(entry.li);return entry;});let completed=0;count.textContent='0 / '+entries.length;for(let i=0;i<entries.length;i++){const entry=entries[i];entry.li.dataset.state='working';entry.status.textContent='Обработка';entry.title.textContent='Gemini анализирует видео…';try{const response=await fetch('/api/generate',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:urls[i]})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Не удалось добавить урок.');entry.li.dataset.state='done';entry.status.textContent='Добавлен';entry.title.textContent='Урок '+data.number+' · '+data.title;const link=document.createElement('a');link.href='/#/lesson/'+encodeURIComponent(data.id);link.textContent='Открыть урок';link.className='item-detail';entry.body.append(link);}catch(error){entry.li.dataset.state='error';entry.status.textContent='Ошибка';entry.title.textContent=urls[i];const detail=document.createElement('div');detail.className='item-detail';detail.textContent=error.message;entry.body.append(detail);}completed++;count.textContent=completed+' / '+entries.length;}start.disabled=false;});
+    checkStatus();
+  </script>
+</body>
+</html>`;
+}
+
+function sendJson(response, status, data) {
+  response.writeHead(status, {
+    'content-type': 'application/json; charset=utf-8',
+    'cache-control': 'no-store',
+    'x-content-type-options': 'nosniff',
+  });
+  response.end(JSON.stringify(data));
+}
+
+async function readJsonRequest(request) {
+  let size = 0;
+  const chunks = [];
+  for await (const chunk of request) {
+    size += chunk.length;
+    if (size > MAX_BODY_BYTES) throw new AdminError('Размер запроса превышает лимит.', 413);
+    chunks.push(chunk);
+  }
+  try {
+    return JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  } catch {
+    throw new AdminError('Тело запроса должно быть валидным JSON.');
+  }
+}
+
+function isLoopback(request) {
+  return request.socket.remoteAddress === '127.0.0.1'
+    || request.socket.remoteAddress === '::1'
+    || request.socket.remoteAddress === '::ffff:127.0.0.1';
+}
+
+function createServer(port) {
+  const origin = `http://${HOST}:${port}`;
+  const staticFiles = new Map([
+    ['/', ['index.html', 'text/html; charset=utf-8']],
+    ['/index.html', ['index.html', 'text/html; charset=utf-8']],
+    ['/styles.css', ['styles.css', 'text/css; charset=utf-8']],
+    ['/js/app.js', ['js/app.js', 'text/javascript; charset=utf-8']],
+    ['/data/lessons.json', ['data/lessons.json', 'application/json; charset=utf-8']],
+    ['/data/SCHEMA.md', ['data/SCHEMA.md', 'text/markdown; charset=utf-8']],
+  ]);
+
+  return http.createServer(async (request, response) => {
+    if (!isLoopback(request) || request.headers.host !== `${HOST}:${port}`) {
+      sendJson(response, 403, { error: 'Доступ разрешён только с этого компьютера.' });
+      return;
+    }
+
+    let pathname;
+    try {
+      pathname = new URL(request.url, origin).pathname;
+    } catch {
+      sendJson(response, 400, { error: 'Некорректный URL запроса.' });
+      return;
+    }
+
+    if (request.method === 'GET' && (pathname === '/admin' || pathname === '/admin/')) {
+      response.writeHead(200, {
+        'content-type': 'text/html; charset=utf-8',
+        'cache-control': 'no-store',
+        'content-security-policy': "default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+        'referrer-policy': 'no-referrer',
+        'x-content-type-options': 'nosniff',
+      });
+      response.end(adminPage());
+      return;
+    }
+
+    if (request.method === 'GET' && pathname === '/api/status') {
+      sendJson(response, 200, { configured: Boolean(GEMINI_API_KEY), model: GEMINI_MODEL });
+      return;
+    }
+
+    if (request.method === 'POST' && pathname === '/api/generate') {
+      if (request.headers.origin && request.headers.origin !== origin) {
+        sendJson(response, 403, { error: 'Источник запроса не разрешён.' });
+        return;
+      }
+      try {
+        const body = await readJsonRequest(request);
+        const url = body && body.url;
+        if (typeof url !== 'string') throw new AdminError('Передайте одну ссылку YouTube в поле url.');
+        const lesson = await enqueueGeneration(url);
+        sendJson(response, 200, lesson);
+      } catch (error) {
+        const status = error instanceof AdminError ? error.status : 500;
+        if (status >= 500) console.error('Ошибка локальной админки:', error.message);
+        sendJson(response, status, { error: error.message });
+      }
+      return;
+    }
+
+    if (request.method === 'GET' && staticFiles.has(pathname)) {
+      const [file, contentType] = staticFiles.get(pathname);
+      try {
+        const contents = await fs.readFile(path.join(ROOT, file));
+        response.writeHead(200, {
+          'content-type': contentType,
+          'cache-control': pathname === '/data/lessons.json' ? 'no-store' : 'no-cache',
+          'x-content-type-options': 'nosniff',
+        });
+        response.end(contents);
+      } catch (error) {
+        console.error(`Не удалось прочитать ${file}:`, error.message);
+        sendJson(response, 500, { error: 'Не удалось прочитать файл сайта.' });
+      }
+      return;
+    }
+
+    sendJson(response, 404, { error: 'Страница или endpoint не найдены.' });
+  });
+}
+
+function start() {
+  if (!Number.isInteger(configuredPort) || configuredPort < 1 || configuredPort > 65535) {
+    throw new Error('LOCAL_ADMIN_PORT должен быть числом от 1 до 65535.');
+  }
+  const server = createServer(configuredPort);
+  server.on('error', (error) => {
+    console.error(`Не удалось запустить локальный сервер: ${error.message}`);
+    process.exitCode = 1;
+  });
+  server.listen(configuredPort, HOST, () => {
+    console.log(`Локальный сайт: http://${HOST}:${configuredPort}/`);
+    console.log(`Админка:       http://${HOST}:${configuredPort}/admin`);
+    if (!GEMINI_API_KEY) console.warn('GEMINI_API_KEY не задан. Добавьте его в .env, чтобы обрабатывать уроки.');
+  });
+}
+
+if (require.main === module) start();
+
+module.exports = {
+  canonicalYoutubeUrl,
+  createServer,
+  extractYoutubeId,
+  nextLessonNumber,
+  validateLesson,
+};

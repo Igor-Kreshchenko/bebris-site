@@ -1,0 +1,2512 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "001",
+      "number": 1,
+      "title": "Present Simple: базовые утверждения и порядок слов",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "порядок слов",
+        "устойчивые выражения",
+        "наречия частоты",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/HJwTaPns-D0?si=TECq4jjPPzv8cPLN](https://youtu.be/HJwTaPns-D0?si=TECq4jjPPzv8cPLN)",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 1",
+        "duration": "1:29:02"
+      },
+      "summary": "Первый урок практического курса А0 по построению базовых утверждений в Present Simple. Разбираются порядок слов, место наречий частоты и обстоятельств, а также частые устойчивые выражения и ловушки перевода.",
+      "rules": [
+        {
+          "title": "Базовое утверждение в Present Simple",
+          "note": "Для местоимений **I, we, you, they** глагол используется в начальной форме без изменений.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **live** in New York.",
+                      "ru": "Я живу в Нью-Йорке."
+                    },
+                    {
+                      "en": "We **travel** every year.",
+                      "ru": "Мы путешествуем каждый год."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Место usually, often, also и обстоятельств",
+          "note": "**usually**, **often** и **also** обычно ставятся перед основным глаголом; **sometimes** может стоять в начале, середине или конце; **very well**, **every day** и **every year** — в конце.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "title": "Наречия перед глаголом",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "usually / often / also",
+                      "role": "modifier",
+                      "hint": "наречие"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **usually** **do** it in the morning.",
+                      "ru": "Я обычно делаю это утром."
+                    },
+                    {
+                      "en": "I **often** **go** there.",
+                      "ru": "Я часто хожу туда."
+                    },
+                    {
+                      "en": "I **also** **think** so.",
+                      "ru": "Я тоже так думаю."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Обстоятельства в конце предложения",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    },
+                    {
+                      "text": "very well / every day / every year",
+                      "role": "modifier",
+                      "hint": "в конце"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "You **speak** English **very well**.",
+                      "ru": "Ты очень хорошо говоришь по-английски."
+                    },
+                    {
+                      "en": "I **do** it **every day**.",
+                      "ru": "Я делаю это каждый день."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "like + глагол: V-ing или to + V1",
+          "note": "После **like** нельзя ставить голый глагол без **to** или **-ing**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор формы после like",
+              "root": "Как выразить «нравится делать что-то»?",
+              "branches": [
+                {
+                  "label": "Действительно нравится, приносит удовольствие (по умолчанию)",
+                  "badge": "V-ing",
+                  "formula": "like + V-ing",
+                  "example": {
+                    "en": "I **like traveling**.",
+                    "ru": "Мне нравится путешествовать."
+                  }
+                },
+                {
+                  "label": "Скорее привычка или нейтральное отношение",
+                  "badge": "to + V1",
+                  "formula": "like + to + V1",
+                  "example": {
+                    "en": "I **like to spend** time with my friends.",
+                    "ru": "Мне нравится проводить время со своими друзьями."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "progress",
+          "pos": "n.",
+          "ipa": "/ˈprəʊɡres/",
+          "translation": "прогресс",
+          "context": {
+            "en": "I see my **progress** when I practice every day.",
+            "ru": "Я вижу свой прогресс, когда занимаюсь каждый день."
+          }
+        },
+        {
+          "word": "result",
+          "pos": "n.",
+          "ipa": "/rɪˈzʌlt/",
+          "translation": "результат",
+          "context": {
+            "en": "I see my **result** after regular practice.",
+            "ru": "Я вижу свой результат после регулярной практики."
+          }
+        },
+        {
+          "word": "language",
+          "pos": "n.",
+          "ipa": "/ˈlæŋɡwɪdʒ/",
+          "translation": "язык",
+          "context": {
+            "en": "We **like** this **language**.",
+            "ru": "Нам нравится этот язык."
+          }
+        },
+        {
+          "word": "different",
+          "pos": "adj.",
+          "ipa": "/ˈdɪfrənt/",
+          "translation": "различный, разный",
+          "context": {
+            "en": "I watch **different** videos online.",
+            "ru": "Я смотрю различные видео онлайн."
+          }
+        },
+        {
+          "word": "spend",
+          "pos": "v.",
+          "ipa": "/spend/",
+          "translation": "проводить (время)",
+          "context": {
+            "en": "I like **spending** time with my friends.",
+            "ru": "Мне нравится проводить время со своими друзьями."
+          }
+        },
+        {
+          "word": "travel",
+          "pos": "v.",
+          "ipa": "/ˈtrævl/",
+          "translation": "путешествовать",
+          "context": {
+            "en": "We **travel** every year.",
+            "ru": "Мы путешествуем каждый год."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "go без предлога to",
+          "explanation": "После **go** обычно ставится **to** (например, *go to work*), но перед **home**, **back**, **here**, **there** предлог **to** не используется.",
+          "wrong": "I **go to there**.",
+          "right": "I **go there**.",
+          "examples": [
+            {
+              "en": "I **go home** and **go back** later.",
+              "ru": "Я иду домой и возвращаюсь позже."
+            }
+          ]
+        },
+        {
+          "title": "«очень» перед глаголом — really, а не very",
+          "explanation": "Перед глаголом для усиления используется **really** («действительно / реально / очень»), а не **very**.",
+          "wrong": "I **very want** it.",
+          "right": "I **really want** it.",
+          "examples": [
+            {
+              "en": "I **really like** this place.",
+              "ru": "Мне очень нравится это место."
+            }
+          ]
+        },
+        {
+          "title": "this перед существительным, it по умолчанию отдельно",
+          "explanation": "Когда есть конкретное существительное («это место», «эта идея»), используется **this**; когда «это» стоит само по себе как дополнение, по умолчанию используется **it**.",
+          "wrong": "I like **it place**.",
+          "right": "I like **this place**.",
+          "examples": [
+            {
+              "en": "I **know it**, and I like **this idea**.",
+              "ru": "Я знаю это, и мне нравится эта идея."
+            }
+          ]
+        },
+        {
+          "title": "this (ед. ч.) и these (мн. ч.)",
+          "explanation": "**this** используется в единственном числе, а **these** — во множественном числе.",
+          "wrong": "I like **this videos**.",
+          "right": "I like **these videos**.",
+          "examples": [
+            {
+              "en": "I see **this problem** and I like **these things**.",
+              "ru": "Я вижу эту проблему, и мне нравятся эти вещи."
+            }
+          ]
+        },
+        {
+          "title": "love и laugh не путать",
+          "explanation": "**love** означает «любить», а **laugh** [проверить] — «смеяться».",
+          "examples": [
+            {
+              "en": "I **love** you **very much**.",
+              "ru": "Я очень сильно тебя люблю."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "go to work / school / university / college",
+          "translation": "ходить на работу / в школу / в университет / в колледж",
+          "example": {
+            "en": "I **go to work** and I **go to university**.",
+            "ru": "Я хожу на работу и хожу в университет."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "go home / go back / go here / go there",
+          "translation": "идти домой / возвращаться / идти сюда / идти туда",
+          "example": {
+            "en": "I **often go there**.",
+            "ru": "Я часто хожу туда."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "play football",
+          "translation": "играть в футбол (без предлога)",
+          "example": {
+            "en": "I **play football**.",
+            "ru": "Я играю в футбол."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in the morning",
+          "translation": "утром",
+          "example": {
+            "en": "I usually do it **in the morning**.",
+            "ru": "Я обычно делаю это утром."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "I think so",
+          "translation": "я так думаю / я думаю так",
+          "example": {
+            "en": "**I think so**.",
+            "ru": "Я так думаю."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "spend time",
+          "translation": "проводить время",
+          "example": {
+            "en": "I like **spending time** with my friends.",
+            "ru": "Мне нравится проводить время со своими друзьями."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "learn English",
+          "translation": "изучать английский",
+          "example": {
+            "en": "I **learn English** online.",
+            "ru": "Я изучаю английский онлайн."
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "number": 2,
+      "title": "Present Simple с he / she / it, местоимения и устойчивые выражения",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "окончание -s/-es",
+        "местоимения",
+        "устойчивые выражения",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/dN5KiZOGFyY?si=fdffD_qeOtLyHO5t](https://youtu.be/dN5KiZOGFyY?si=fdffD_qeOtLyHO5t)",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 2",
+        "duration": "1:36:30"
+      },
+      "summary": "Второй урок практического курса А0 о построении утверждений в Present Simple с he, she и it, правописании и произношении окончаний -s/-es, объектных и притяжательных местоимениях, а также устойчивых выражениях.",
+      "rules": [
+        {
+          "title": "Present Simple: he / she / it + глагол с окончанием",
+          "note": "С **he, she, it** в утверждении к глаголу обычно добавляется окончание **-s** или **-es**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 + -s / -es",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **works** so much.",
+                      "ru": "Он работает так много."
+                    },
+                    {
+                      "en": "She **understands**.",
+                      "ru": "Она понимает."
+                    },
+                    {
+                      "en": "It **costs** ten dollars.",
+                      "ru": "Это стоит 10 долларов."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Правописание окончания -s / -es с he / she / it",
+          "note": "Выбор написания зависит от конечной буквы и предшествующего звука глагола.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Правила правописания",
+              "root": "На что оканчивается глагол?",
+              "branches": [
+                {
+                  "label": "На -o, -ss, -sh, -ch, -x",
+                  "badge": "-es",
+                  "formula": "глагол + -es",
+                  "example": {
+                    "en": "He **goes** to work.",
+                    "ru": "Он ходит на работу."
+                  }
+                },
+                {
+                  "label": "На -y после согласной",
+                  "badge": "-ies",
+                  "formula": "y → i + -es",
+                  "example": {
+                    "en": "She **studies**.",
+                    "ru": "Она учится."
+                  }
+                },
+                {
+                  "label": "На -y после гласной или прочие случаи",
+                  "badge": "-s",
+                  "formula": "глагол + -s",
+                  "example": {
+                    "en": "He **plays** football very well.",
+                    "ru": "Он очень хорошо играет в футбол."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Произношение окончания -s / -es",
+          "note": "Звучание окончания определяется последним звуком основы глагола, а не последней буквой.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Три варианта произношения",
+              "root": "Какой звук стоит в конце глагола?",
+              "branches": [
+                {
+                  "label": "Глухой согласный (кроме шипящих/свистящих)",
+                  "badge": "[s]",
+                  "formula": "звук /s/",
+                  "example": {
+                    "en": "She **works** too much.",
+                    "ru": "Она работает слишком много."
+                  }
+                },
+                {
+                  "label": "Звонкий согласный или гласный",
+                  "badge": "[z]",
+                  "formula": "звук /z/",
+                  "example": {
+                    "en": "She **lives** here.",
+                    "ru": "Она живёт здесь."
+                  }
+                },
+                {
+                  "label": "Шипящие или свистящие звуки (например, -ch)",
+                  "badge": "[ɪz]",
+                  "formula": "звук /ɪz/",
+                  "example": {
+                    "en": "He **watches** different movies.",
+                    "ru": "Он смотрит различные фильмы."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "cost",
+          "pos": "v.",
+          "ipa": "/kɒst/",
+          "translation": "стоить",
+          "context": {
+            "en": "It **costs** ten dollars.",
+            "ru": "Это стоит 10 долларов."
+          }
+        },
+        {
+          "word": "agree",
+          "pos": "v.",
+          "ipa": "/əˈɡriː/",
+          "translation": "соглашаться, быть согласным",
+          "context": {
+            "en": "I **agree** with you.",
+            "ru": "Я согласен с тобой."
+          }
+        },
+        {
+          "word": "person",
+          "pos": "n.",
+          "ipa": "/ˈpɜːsn/",
+          "translation": "человек",
+          "context": {
+            "en": "He **understands** that **person**.",
+            "ru": "Он понимает того человека."
+          }
+        },
+        {
+          "word": "movie",
+          "pos": "n.",
+          "ipa": "/ˈmuːvi/",
+          "translation": "фильм",
+          "context": {
+            "en": "He **watches** different **movies**.",
+            "ru": "Он смотрит различные фильмы."
+          }
+        },
+        {
+          "word": "mistake",
+          "pos": "n.",
+          "ipa": "/mɪˈsteɪk/",
+          "translation": "ошибка",
+          "context": {
+            "en": "He sometimes **makes mistakes**.",
+            "ru": "Он иногда делает ошибки."
+          }
+        },
+        {
+          "word": "television",
+          "pos": "n.",
+          "ipa": "/ˈtelɪvɪʒn/",
+          "translation": "телевидение, телевизор",
+          "context": {
+            "en": "We often hear it on **television**.",
+            "ru": "Мы часто слышим это по телевизору."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Модальные глаголы без -s",
+          "explanation": "После **he / she / it** модальные глаголы (например, **can**) не получают окончание **-s**.",
+          "wrong": "He **cans** speak English.",
+          "right": "He **can** speak English.",
+          "examples": [
+            {
+              "en": "She **can** help you.",
+              "ru": "Она может помочь тебе."
+            }
+          ]
+        },
+        {
+          "title": "do и make в устойчивых выражениях",
+          "explanation": "По умолчанию «делать» — **do**, но в сочетании **make mistakes** («делать ошибки») используется **make**.",
+          "wrong": "He often **does mistakes**.",
+          "right": "He often **makes mistakes**.",
+          "examples": [
+            {
+              "en": "He often **does** it.",
+              "ru": "Он часто это делает."
+            }
+          ]
+        },
+        {
+          "title": "Объектные и притяжательные местоимения",
+          "explanation": "Местоимения **him / their** ставятся отдельно («его / их»), а **his / their** — перед существительным («его / их [что-то]»).",
+          "wrong": "I see **him friend**.",
+          "right": "I see **his friend**.",
+          "examples": [
+            {
+              "en": "I see **him**, and I see **their friends**.",
+              "ru": "Я вижу его, и я вижу их друзей."
+            }
+          ]
+        },
+        {
+          "title": "that / those («тот / те»)",
+          "explanation": "**that** используется для единственного числа («тот, та, то»), а **those** — для множественного («те»).",
+          "wrong": "I understand **that people**.",
+          "right": "I understand **those people**.",
+          "examples": [
+            {
+              "en": "I know **that person**.",
+              "ru": "Я знаю того человека."
+            }
+          ]
+        },
+        {
+          "title": "Запятая после I think (that) и I know how",
+          "explanation": "В английском языке перед **that** или **how** в таких конструкциях запятая не ставится.",
+          "examples": [
+            {
+              "en": "I **think that** you do it very well.",
+              "ru": "Я думаю, что ты делаешь это очень хорошо."
+            },
+            {
+              "en": "I **know how** it works.",
+              "ru": "Я знаю, как это работает."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "agree with sb",
+          "translation": "соглашаться с кем-то",
+          "example": {
+            "en": "I **agree with** you.",
+            "ru": "Я согласен с тобой."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "near sth",
+          "translation": "рядом с чем-то",
+          "example": {
+            "en": "I live **near** this place.",
+            "ru": "Я живу рядом с этим местом."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "on TV / on television",
+          "translation": "по телевизору",
+          "example": {
+            "en": "We often hear it **on TV**.",
+            "ru": "Мы часто слышим это по телевизору."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "make mistakes",
+          "translation": "делать ошибки",
+          "example": {
+            "en": "She **makes mistakes**.",
+            "ru": "Она делает ошибки."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "cost more / much more / less / much less",
+          "translation": "стоить дороже / намного дороже / дешевле / намного дешевле",
+          "example": {
+            "en": "It **costs much more**.",
+            "ru": "Это стоит намного дороже."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "I absolutely agree",
+          "translation": "я полностью согласен",
+          "example": {
+            "en": "**I absolutely agree** with you.",
+            "ru": "Я полностью согласен с тобой."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "tell me (please)",
+          "translation": "скажи мне (пожалуйста)",
+          "example": {
+            "en": "**Tell me**, please.",
+            "ru": "Скажи мне, пожалуйста."
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "number": 3,
+      "title": "Артикли и конструкция have / has",
+      "topic": "Грамматика: артикли и have / has",
+      "tags": [
+        "артикли",
+        "a / an",
+        "have / has",
+        "исчисляемые и неисчисляемые",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/BbmUlE3K6Bg?si=qBbqkO4wHxmpx4KS](https://youtu.be/BbmUlE3K6Bg?si=qBbqkO4wHxmpx4KS)",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 3",
+        "duration": "1:09:15"
+      },
+      "summary": "Третий урок практического курса А0 посвящён употреблению неопределённого артикля a / an и случаям, когда артикль не ставится. Также разбираются конструкции have / has, исчисляемые и неисчисляемые существительные и частые словосочетания.",
+      "rules": [
+        {
+          "title": "Когда ставить a, an или не ставить артикль",
+          "note": "Неопределённый артикль **a / an** ставится перед **исчисляемым существительным в единственном числе**; выбор зависит от начального **звука**, а не буквы.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор артикля перед существительным",
+              "root": "Какое существительное и с какого звука начинается?",
+              "branches": [
+                {
+                  "label": "Исчисляемое в ед. числе + согласный звук",
+                  "badge": "a",
+                  "formula": "a + согласный звук",
+                  "example": {
+                    "en": "I have **a car**.",
+                    "ru": "У меня есть машина."
+                  },
+                  "children": [
+                    {
+                      "label": "Начинается с буквы u, но звук согласный [j]",
+                      "formula": "a university",
+                      "example": {
+                        "en": "I see **a university**.",
+                        "ru": "Я вижу университет."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "Исчисляемое в ед. числе + гласный звук",
+                  "badge": "an",
+                  "formula": "an + гласный звук",
+                  "example": {
+                    "en": "I have **an idea**.",
+                    "ru": "У меня есть идея."
+                  }
+                },
+                {
+                  "label": "Неисчисляемое, множественное число, числительное, this / that или притяжательное местоимение",
+                  "badge": "без артикля",
+                  "formula": "без a / an",
+                  "example": {
+                    "en": "I drink **tea** and I have **money**.",
+                    "ru": "Я пью чай, и у меня есть деньги."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция have / has («у кого-то есть»)",
+          "note": "С **I, we, you, they** используется **have**, с **he, she, it** — **has**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение (I / we / you / they)",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "have",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "They **have a computer**.",
+                      "ru": "У них есть компьютер."
+                    },
+                    {
+                      "en": "I **have some money**.",
+                      "ru": "У меня есть немного денег."
+                    }
+                  ]
+                },
+                {
+                  "label": "Утверждение (he / she / it)",
+                  "parts": [
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "has",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **has some time**.",
+                      "ru": "У неё есть немного времени."
+                    },
+                    {
+                      "en": "He **has money**.",
+                      "ru": "У него есть деньги."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "hotel",
+          "pos": "n.",
+          "ipa": "/həʊˈtel/",
+          "translation": "отель",
+          "context": {
+            "en": "I see **a hotel**.",
+            "ru": "Я вижу отель."
+          },
+          "note": "Ударение падает на второй слог."
+        },
+        {
+          "word": "idea",
+          "pos": "n.",
+          "ipa": "/aɪˈdɪə/",
+          "translation": "идея",
+          "context": {
+            "en": "I have **an idea**.",
+            "ru": "У меня есть идея."
+          }
+        },
+        {
+          "word": "exercise",
+          "pos": "n.",
+          "ipa": "/ˈeksəsaɪz/",
+          "translation": "упражнение",
+          "context": {
+            "en": "I do different **exercises**.",
+            "ru": "Я делаю разные упражнения."
+          }
+        },
+        {
+          "word": "computer",
+          "pos": "n.",
+          "ipa": "/kəmˈpjuːtə(r)/",
+          "translation": "компьютер",
+          "context": {
+            "en": "They have **a computer**.",
+            "ru": "У них есть компьютер."
+          }
+        },
+        {
+          "word": "question",
+          "pos": "n.",
+          "ipa": "/ˈkwestʃən/",
+          "translation": "вопрос",
+          "context": {
+            "en": "I understand your **question**.",
+            "ru": "Я понимаю твой вопрос."
+          }
+        },
+        {
+          "word": "university",
+          "pos": "n.",
+          "ipa": "/ˌjuːnɪˈvɜːsəti/",
+          "translation": "университет",
+          "context": {
+            "en": "We see **a university**.",
+            "ru": "Мы видим университет."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "a university — несмотря на гласную букву u",
+          "explanation": "Слово **university** начинается с гласной буквы, но первый звук согласный, поэтому ставится артикль **a**, а не **an**.",
+          "wrong": "I see **an university**.",
+          "right": "I see **a university**.",
+          "examples": [
+            {
+              "en": "I see **a university**.",
+              "ru": "Я вижу университет."
+            }
+          ]
+        },
+        {
+          "title": "money и time — неисчисляемые в английском",
+          "explanation": "Слова **money** («деньги») и **time** («время») в английском языке неисчисляемые, поэтому перед ними не ставится артикль **a / an**.",
+          "wrong": "I have **a money**.",
+          "right": "I have **money**.",
+          "examples": [
+            {
+              "en": "I have **time** and **money**.",
+              "ru": "У меня есть время и деньги."
+            }
+          ]
+        },
+        {
+          "title": "this money — единственное число в английском",
+          "explanation": "Слово **money** в английском языке рассматривается как единственное число, поэтому «эти деньги» передаётся как **this money**.",
+          "wrong": "I have **these money**.",
+          "right": "I have **this money**.",
+          "examples": [
+            {
+              "en": "I have **this money**.",
+              "ru": "У меня есть эти деньги."
+            }
+          ]
+        },
+        {
+          "title": "fish как неисчисляемое («рыба» в еде)",
+          "explanation": "Когда речь идёт о рыбе как о еде (что мы едим вообще), она употребляется как неисчисляемое без артикля.",
+          "examples": [
+            {
+              "en": "I **eat fish**.",
+              "ru": "Я ем рыбу."
+            }
+          ],
+          "note": "В значении «рыба» (например, плавающая в реке/пруду) может быть исчисляемой: **a fish**."
+        },
+        {
+          "title": "job и work в значении «работа»",
+          "explanation": "Слово **job** используется в значении профессии / оплачиваемой работы (с артиклем **a job**), а **work** — как неисчисляемое существительное или глагол.",
+          "examples": [
+            {
+              "en": "I have **a job**, and I like **my job**.",
+              "ru": "У меня есть работа, и мне нравится моя работа."
+            }
+          ]
+        },
+        {
+          "title": "eat и it не путать",
+          "explanation": "Глагол **eat** («есть») произносится с долгим звуком [iː], а местоимение **it** («это») — с кратким звуком [ɪ].",
+          "examples": [
+            {
+              "en": "I **eat** fish and I like **it**.",
+              "ru": "Я ем рыбу, и мне это нравится."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "collocation",
+          "phrase": "have a job",
+          "translation": "иметь работу (профессию)",
+          "example": {
+            "en": "I **have a job**.",
+            "ru": "У меня есть работа."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "some money / some time",
+          "translation": "немного денег / немного времени",
+          "example": {
+            "en": "I have **some money** and she has **some time**.",
+            "ru": "У меня есть немного денег, а у неё есть немного времени."
+          },
+          "note": "Употребляется перед множественным числом и неисчисляемыми существительными."
+        },
+        {
+          "kind": "collocation",
+          "phrase": "free time",
+          "translation": "свободное время",
+          "example": {
+            "en": "I have very little **free time**.",
+            "ru": "У меня очень мало свободного времени."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "do exercises",
+          "translation": "делать упражнения",
+          "example": {
+            "en": "I **do** different **exercises**.",
+            "ru": "Я делаю разные упражнения."
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "number": 4,
+      "title": "Артикли a/an/the, исключения мн. числа и порядок слов",
+      "topic": "Грамматика: артикли и множественное число",
+      "tags": [
+        "артикли",
+        "множественное число",
+        "present simple",
+        "порядок слов",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=xboNpbNMFDQ",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 4",
+        "duration": "1:18:08"
+      },
+      "summary": "Четвёртый урок курса А0 посвящён выбору артиклей a, an, the и нулевого артикля с исчисляемыми, неисчисляемыми и словами во множественном числе. Также разбираются существительные-исключения во множественном числе, окончание -s в Present Simple, конструкция like + V-ing / to + V1 и порядок слов с усилителями.",
+      "rules": [
+        {
+          "title": "Выбор артикля: a / an, the или без артикля",
+          "note": "Перед исчисляемым существительным в единственном числе по умолчанию ставится **a** или **an**, а для конкретного предмета в значении «этот/тот» — **the**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Какой артикль выбрать?",
+              "root": "Существительное в предложении",
+              "branches": [
+                {
+                  "label": "Единственное число, исчисляемое, любой («какой-то»)",
+                  "badge": "a / an",
+                  "children": [
+                    {
+                      "label": "Начинается на согласный звук",
+                      "badge": "a",
+                      "formula": "a + согласный звук",
+                      "example": {
+                        "en": "She **has a son** and **a flat**.",
+                        "ru": "У неё есть сын и квартира."
+                      }
+                    },
+                    {
+                      "label": "Начинается на гласный звук",
+                      "badge": "an",
+                      "formula": "an + гласный звук",
+                      "example": {
+                        "en": "We **see an airport**. I **have an apartment**.",
+                        "ru": "Мы видим аэропорт. У меня есть квартира."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "Конкретный объект (в значении this / that)",
+                  "badge": "the",
+                  "formula": "the + существительное",
+                  "note": "Перед гласным звуком **the** произносится как */ðiː/*.",
+                  "example": {
+                    "en": "I **see the train**. We **see the airport**.",
+                    "ru": "Я вижу (этот) поезд. Мы видим (этот) аэропорт."
+                  }
+                },
+                {
+                  "label": "Артикль a / an не ставится",
+                  "badge": "Ø",
+                  "children": [
+                    {
+                      "label": "Есть цифра (one, two, three…)",
+                      "formula": "цифра + существительное",
+                      "example": {
+                        "en": "I **have one brother** and **one sister**.",
+                        "ru": "У меня один брат и одна сестра."
+                      }
+                    },
+                    {
+                      "label": "Множественное число (в целом)",
+                      "formula": "V1 + существительное-s / some + сущ.-s",
+                      "example": {
+                        "en": "I **watch movies**. I **have some ideas**.",
+                        "ru": "Я смотрю фильмы. У меня есть некоторые идеи."
+                      }
+                    },
+                    {
+                      "label": "Неисчисляемые (time, seafood, chocolate)",
+                      "formula": "без a / an",
+                      "note": "Для конкретного объекта допустим **the**, но в общем смысле артикль не нужен.",
+                      "example": {
+                        "en": "I **have very little time**. We **like seafood**.",
+                        "ru": "У меня очень мало времени. Нам нравятся морепродукты."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкции с have / has",
+          "note": "После **have / has** при исчисляемом существительном в единственном числе используется неопределённый артикль **a / an**; в британском английском также встречается **has got**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I / we / you / they",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "have",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "a / an + сущ. (ед. ч.)",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **have a brother** and **a sister**.",
+                      "ru": "У меня есть брат и сестра."
+                    },
+                    {
+                      "en": "I **see you have a question**.",
+                      "ru": "Я вижу, у тебя есть вопрос."
+                    }
+                  ]
+                },
+                {
+                  "label": "He / she / it",
+                  "parts": [
+                    {
+                      "text": "He / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "has",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "a / an + сущ. (ед. ч.)",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **has a son** and **a daughter**.",
+                      "ru": "У него есть сын и дочь."
+                    },
+                    {
+                      "en": "She **has two sisters** and **a brother**.",
+                      "ru": "У неё две сестры и брат."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Множественное число: слова-исключения",
+          "note": "Некоторые частые существительные образуют множественное число не по правилу **-s**, а изменением формы слова.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Нестандартные формы множественного числа",
+              "root": "Единственное число → Множественное число",
+              "branches": [
+                {
+                  "label": "child → children",
+                  "badge": "ребёнок / дети",
+                  "note": "В разговорной речи также часто используют **kid → kids**.",
+                  "example": {
+                    "en": "He **has a child**, and he **has two children**.",
+                    "ru": "У него есть ребёнок, и у него двое детей."
+                  }
+                },
+                {
+                  "label": "man → men",
+                  "badge": "мужчина / мужчины",
+                  "example": {
+                    "en": "I **see this man**. We **see two men**.",
+                    "ru": "Я вижу этого мужчину. Мы видим двух мужчин."
+                  }
+                },
+                {
+                  "label": "woman → women",
+                  "badge": "женщина / женщины",
+                  "example": {
+                    "en": "I **see a man** and **two women**.",
+                    "ru": "Я вижу мужчину и двух женщин."
+                  }
+                },
+                {
+                  "label": "person → people",
+                  "badge": "человек / люди",
+                  "example": {
+                    "en": "I **know this person**. I **see four people**.",
+                    "ru": "Я знаю этого человека. Я вижу четырёх человек."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Present Simple: He / She / It + глагол + s",
+          "note": "С местоимениями **he, she, it** к основному глаголу добавляется окончание **-s**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "V + s",
+                      "role": "verb",
+                      "hint": "окончание -s"
+                    },
+                    {
+                      "text": "more / very often",
+                      "role": "modifier",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **eats** more.",
+                      "ru": "Он больше ест."
+                    },
+                    {
+                      "en": "It **often happens**.",
+                      "ru": "Это часто происходит."
+                    },
+                    {
+                      "en": "It **happens very often**.",
+                      "ru": "Это происходит очень часто."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Порядок слов: more, much more, so much, very much, a lot и really",
+          "note": "Усилители **more, much more, so much, very much, a lot** ставятся в конце предложения, а **really** — перед основным глаголом.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "title": "Усилители в конце предложения",
+              "rows": [
+                {
+                  "label": "В конце",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "it",
+                      "role": "object",
+                      "optional": true
+                    },
+                    {
+                      "text": "more / much more / so much / very much / a lot",
+                      "role": "modifier",
+                      "hint": "в конце"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **travel more**.",
+                      "ru": "Я больше путешествую."
+                    },
+                    {
+                      "en": "I **like it much more**.",
+                      "ru": "Мне намного больше это нравится."
+                    },
+                    {
+                      "en": "I **like it so much**.",
+                      "ru": "Мне это так сильно нравится."
+                    }
+                  ]
+                },
+                {
+                  "label": "really перед глаголом",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier",
+                      "hint": "перед глаголом"
+                    },
+                    {
+                      "text": "V",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "it",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **really like** it.",
+                      "ru": "Мне реально это нравится."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "like + глагол: V-ing или to + V1",
+          "note": "После **like** ставится либо **V-ing** (по умолчанию, когда занятие действительно нравится), либо **to + V1** (скорее как привычка).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор формы после like",
+              "root": "Как выразить «нравится что-то делать»?",
+              "branches": [
+                {
+                  "label": "Действительно нравится (по умолчанию)",
+                  "badge": "V-ing",
+                  "formula": "like + V-ing",
+                  "note": "В односложных глаголах с одной гласной перед согласной конечная согласная удваивается: **swim → swimming**.",
+                  "example": {
+                    "en": "I **like swimming**. I **like watching** movies.",
+                    "ru": "Мне нравится плавать. Мне нравится смотреть фильмы."
+                  }
+                },
+                {
+                  "label": "Скорее как привычка",
+                  "badge": "to + V1",
+                  "formula": "like + to + V1",
+                  "example": {
+                    "en": "I **like to swim**.",
+                    "ru": "Мне нравится плавать."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "daughter",
+          "pos": "n.",
+          "ipa": "/ˈdɔːtə/",
+          "translation": "дочь",
+          "context": {
+            "en": "She has two **daughters** and a son.",
+            "ru": "У неё две дочери и сын."
+          }
+        },
+        {
+          "word": "apartment",
+          "pos": "n.",
+          "ipa": "/əˈpɑːtmənt/",
+          "translation": "квартира",
+          "context": {
+            "en": "I have an **apartment**.",
+            "ru": "У меня есть квартира."
+          },
+          "note": "В британском английском также употребляется слово flat."
+        },
+        {
+          "word": "airport",
+          "pos": "n.",
+          "ipa": "/ˈeəpɔːt/",
+          "translation": "аэропорт",
+          "context": {
+            "en": "We see an **airport**.",
+            "ru": "Мы видим аэропорт."
+          }
+        },
+        {
+          "word": "seafood",
+          "pos": "n.",
+          "ipa": "/ˈsiːfuːd/",
+          "translation": "морепродукты",
+          "context": {
+            "en": "We like **seafood**.",
+            "ru": "Нам нравятся морепродукты."
+          }
+        },
+        {
+          "word": "chocolate",
+          "pos": "n.",
+          "ipa": "/ˈtʃɒklət/",
+          "translation": "шоколад",
+          "context": {
+            "en": "I like **chocolate**.",
+            "ru": "Мне нравится шоколад."
+          }
+        },
+        {
+          "word": "happen",
+          "pos": "v.",
+          "ipa": "/ˈhæpən/",
+          "translation": "происходить, случаться",
+          "context": {
+            "en": "It often **happens**.",
+            "ru": "Это часто происходит."
+          }
+        },
+        {
+          "word": "question",
+          "pos": "n.",
+          "ipa": "/ˈkwestʃən/",
+          "translation": "вопрос",
+          "context": {
+            "en": "He has a **question**.",
+            "ru": "У него есть вопрос."
+          }
+        },
+        {
+          "word": "movie",
+          "pos": "n.",
+          "ipa": "/ˈmuːvi/",
+          "translation": "фильм",
+          "context": {
+            "en": "I often watch different **movies** in English.",
+            "ru": "Я часто смотрю разные фильмы на английском."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль a / an не ставится после числительных",
+          "explanation": "Если перед существительным стоит цифра (**one, two, three…**), неопределённый артикль **a / an** уже не используется.",
+          "wrong": "I have **a one** brother.",
+          "right": "I have **one** brother."
+        },
+        {
+          "title": "Артикль a / an не ставится с неисчисляемыми и во множественном числе",
+          "explanation": "С неисчисляемыми существительными (**time, seafood, chocolate**) и во множественном числе артикль **a / an** не употребляется.",
+          "wrong": "I have **a** time.",
+          "right": "I have time.",
+          "examples": [
+            {
+              "en": "I **have very little time** and I **like chocolate**.",
+              "ru": "У меня очень мало времени, и мне нравится шоколад."
+            }
+          ]
+        },
+        {
+          "title": "Произношение the перед гласным звуком",
+          "explanation": "Обычно **the** читается как */ðə/*, но перед словом на гласный звук произносится как */ðiː/*.",
+          "examples": [
+            {
+              "en": "We see **the airport**.",
+              "ru": "Мы видим (этот) аэропорт."
+            }
+          ]
+        },
+        {
+          "title": "Не путать man / men и bad / bed",
+          "explanation": "В словах **man** («мужчина») и **bad** («плохой») произносится широкий звук */æ/*, а в **men** («мужчины») и **bed** («кровать») — краткий */e/*.",
+          "examples": [
+            {
+              "en": "I see this **man** and two **men**.",
+              "ru": "Я вижу этого мужчину и двух мужчин."
+            }
+          ]
+        },
+        {
+          "title": "После like нельзя ставить голый глагол",
+          "explanation": "После **like** необходимо использовать **V-ing** или **to + V1**.",
+          "wrong": "I **like swim**.",
+          "right": "I **like swimming**."
+        },
+        {
+          "title": "«Очень» при глаголе: really или very much, а не very",
+          "explanation": "Слово **very** не ставится перед глаголом; вместо него используют **really** перед глаголом или **very much / so much / a lot** в конце.",
+          "wrong": "I **very like** it.",
+          "right": "I **really like** it."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "expression",
+          "phrase": "in English",
+          "translation": "на английском / по-английски",
+          "example": {
+            "en": "I **read books in English** and I **write in English**.",
+            "ru": "Я читаю книги на английском и пишу по-английски."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "with my friends",
+          "translation": "с друзьями (досл. с моими друзьями)",
+          "example": {
+            "en": "I often play football **with my friends**.",
+            "ru": "Я часто играю в футбол с друзьями."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "play football",
+          "translation": "играть в футбол (без предлога и артикля)",
+          "example": {
+            "en": "I like **playing football**.",
+            "ru": "Мне нравится играть в футбол."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "every day",
+          "translation": "каждый день",
+          "example": {
+            "en": "I do it **every day**.",
+            "ru": "Я делаю это каждый день."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "so much / very much / a lot",
+          "translation": "так сильно / очень сильно / сильно",
+          "example": {
+            "en": "I like it **so much**.",
+            "ru": "Мне это так сильно нравится."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "watch movies / videos",
+          "translation": "смотреть фильмы / видео",
+          "example": {
+            "en": "I sometimes **watch videos** in English.",
+            "ru": "Я иногда смотрю видео на английском."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "read books",
+          "translation": "читать книги",
+          "example": {
+            "en": "I **read different English books**.",
+            "ru": "Я читаю разные английские книги."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "little free time",
+          "translation": "мало свободного времени",
+          "example": {
+            "en": "I see that you have **little free time**.",
+            "ru": "Я вижу, что у тебя мало свободного времени."
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "number": 5,
+      "title": "Конструкции want to и 'd like to, местоимения и артикли",
+      "topic": "Грамматика: want to, 'd like to, местоимения, артикли",
+      "tags": [
+        "want to",
+        "would like",
+        "местоимения",
+        "артикли",
+        "устойчивые выражения",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=sKIEVln-rKQ",
+        "title": "Английский язык по плейлистам. A0 Beginner. Урок 5",
+        "duration": "1:01:19"
+      },
+      "summary": "Пятый урок курса A0 посвящён конструкциям **want to** и **'d like to** с глаголами, включая формы с **he / she**. Разбираются объектные и притяжательные местоимения (**him / his**, **her**, **them / their**, **us / our**), артикли с исчисляемыми существительными и профессиями, а также названия стран и устойчивые выражения со словом **abroad** и **speak English**.",
+      "rules": [
+        {
+          "title": "Конструкция want to + глагол",
+          "note": "Если после **want** идёт другой глагол, между ними обязательно ставится частица **to**; с **he / she** добавляется **-s**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I / we / you / they",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "want",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение / время",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **want to travel**.",
+                      "ru": "Я хочу путешествовать."
+                    },
+                    {
+                      "en": "We **want to visit** Italy next month.",
+                      "ru": "Мы хотим посетить Италию в следующем месяце."
+                    }
+                  ]
+                },
+                {
+                  "label": "he / she",
+                  "parts": [
+                    {
+                      "text": "he / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "wants",
+                      "role": "verb",
+                      "hint": "+ s"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **wants to help** us.",
+                      "ru": "Она хочет помочь нам."
+                    },
+                    {
+                      "en": "He **wants to study** abroad.",
+                      "ru": "Он хочет учиться за границей."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция 'd like to + глагол",
+          "note": "**'d like** — краткая форма от **would like** («хотел бы»); для **he / she** окончание **-s** не добавляется.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Все лица",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they / he / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'d (would)",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "like",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение / время",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I**'d like to go** there now.",
+                      "ru": "Я бы хотел пойти туда сейчас."
+                    },
+                    {
+                      "en": "He**'d like to live** in America.",
+                      "ru": "Он хотел бы жить в Америке."
+                    },
+                    {
+                      "en": "She**'d like to work** here.",
+                      "ru": "Она хотела бы работать здесь."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Местоимения him/his, her, them/their, us/our",
+          "note": "Выбор формы зависит от того, стоит ли местоимение отдельно после глагола или перед существительным.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Есть ли после местоимения относящееся к нему существительное?",
+              "branches": [
+                {
+                  "label": "Стоит отдельно (отвечает на «кого / кому»)",
+                  "badge": "him / her / them / us",
+                  "formula": "V1 + him / her / them / us",
+                  "example": {
+                    "en": "I **want to see him** and I **know them**.",
+                    "ru": "Я хочу увидеть его и я знаю их."
+                  }
+                },
+                {
+                  "label": "Стоит перед существительным («чей»)",
+                  "badge": "his / her / their / our",
+                  "formula": "his / her / their / our + существительное",
+                  "example": {
+                    "en": "I **see his car** and I **like their idea**.",
+                    "ru": "Я вижу его машину и мне нравится их идея."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a с предметами и профессиями",
+          "note": "С исчисляемым существительным в единственном числе (включая профессии) обычно ставится **a**, если перед ним нет числительного или **this / that**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Нужен ли неопределённый артикль a?",
+              "branches": [
+                {
+                  "label": "Исчисляемый предмет в ед. ч. («какой-то») или профессия",
+                  "badge": "a",
+                  "formula": "V1 + a + существительное / профессия",
+                  "example": {
+                    "en": "I **want to buy a ticket** and **be a manager**.",
+                    "ru": "Я хочу купить билет и быть менеджером."
+                  }
+                },
+                {
+                  "label": "Есть цифра (one, two) или указательное слово (this, that)",
+                  "badge": "без a",
+                  "formula": "one / this / that + существительное",
+                  "example": {
+                    "en": "I**'d like to buy one ticket** and **this computer**.",
+                    "ru": "Я хотел бы купить один билет и этот компьютер."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "abroad",
+          "pos": "adv.",
+          "ipa": "/əˈbrɔːd/",
+          "translation": "за границей, за границу",
+          "context": {
+            "en": "She wants to live **abroad**.",
+            "ru": "Она хочет жить за границей."
+          }
+        },
+        {
+          "word": "fluently",
+          "pos": "adv.",
+          "ipa": "/ˈfluːəntli/",
+          "translation": "свободно, бегло",
+          "context": {
+            "en": "I want to speak English **fluently**.",
+            "ru": "Я хочу свободно говорить по-английски."
+          }
+        },
+        {
+          "word": "correctly",
+          "pos": "adv.",
+          "ipa": "/kəˈrektli/",
+          "translation": "правильно",
+          "context": {
+            "en": "I'd like to speak English **correctly**.",
+            "ru": "Я хотел бы говорить по-английски правильно."
+          }
+        },
+        {
+          "word": "mistake",
+          "pos": "n.",
+          "ipa": "/mɪˈsteɪk/",
+          "translation": "ошибка",
+          "context": {
+            "en": "I want to speak English without **mistakes**.",
+            "ru": "Я хочу говорить по-английски без ошибок."
+          }
+        },
+        {
+          "word": "become",
+          "pos": "v.",
+          "ipa": "/bɪˈkʌm/",
+          "translation": "стать, становиться",
+          "context": {
+            "en": "He wants to **become** a businessman.",
+            "ru": "Он хочет стать бизнесменом."
+          }
+        },
+        {
+          "word": "businessman",
+          "pos": "n.",
+          "ipa": "/ˈbɪznəsmæn/",
+          "translation": "бизнесмен",
+          "context": {
+            "en": "He wants to become a **businessman**.",
+            "ru": "Он хочет стать бизнесменом."
+          }
+        },
+        {
+          "word": "manager",
+          "pos": "n.",
+          "ipa": "/ˈmænɪdʒər/",
+          "translation": "менеджер",
+          "context": {
+            "en": "I want to be a **manager**.",
+            "ru": "Я хочу быть менеджером."
+          }
+        },
+        {
+          "word": "ticket",
+          "pos": "n.",
+          "ipa": "/ˈtɪkɪt/",
+          "translation": "билет",
+          "context": {
+            "en": "We want to buy two **tickets**.",
+            "ru": "Мы хотим купить два билета."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "go there и go abroad без предлога to",
+          "explanation": "Перед странами, городами и словом *place* после **go** ставится **to**, но с **there** и **abroad** предлог **to** не используется.",
+          "wrong": "I want to **go to abroad**.",
+          "right": "I want to **go abroad**.",
+          "examples": [
+            {
+              "en": "They'd like to **go there** with us, and I want to **go to England**.",
+              "ru": "Они хотели бы пойти туда с нами, а я хочу поехать в Англию."
+            }
+          ]
+        },
+        {
+          "title": "this week, next week / month / year без предлога",
+          "explanation": "В выражениях «на этой неделе», «на следующей неделе», «в следующем месяце», «в следующем году» предлоги *на* и *в* на английский не переводятся.",
+          "wrong": "I want to do it **on this week**.",
+          "right": "I want to do it **this week**.",
+          "examples": [
+            {
+              "en": "I'd like to go there **next week** and go abroad **next year**.",
+              "ru": "Я хотел бы поехать туда на следующей неделе и поехать за границу в следующем году."
+            }
+          ]
+        },
+        {
+          "title": "the United States всегда с артиклем the",
+          "explanation": "Названия стран **England**, **Germany**, **France**, **America** употребляются без артикля, а **the United States** — обязательно с **the**.",
+          "wrong": "I want to visit **United States**.",
+          "right": "I want to visit **the United States**.",
+          "examples": [
+            {
+              "en": "I'd like to **go to the United States**.",
+              "ru": "Я хотел бы поехать в Соединённые Штаты."
+            }
+          ]
+        },
+        {
+          "title": "Профессия и число один: не забывать и не дублировать a",
+          "explanation": "Перед профессией после **be / become** артикль **a** обязателен, а при наличии числительного (**one**, **two**) артикль **a** не ставится.",
+          "wrong": "She wants to **be doctor**.",
+          "right": "She wants to **be a doctor**.",
+          "examples": [
+            {
+              "en": "I'd like to buy **one ticket**.",
+              "ru": "Я хотел бы купить один билет."
+            }
+          ]
+        },
+        {
+          "title": "he wants, но he'd like без -s",
+          "explanation": "С местоимениями **he / she** у **want** добавляется **-s** (*wants*), а в конструкции **'d like** (**would like**) окончание **-s** не добавляется.",
+          "wrong": "**He'd likes** to live in America.",
+          "right": "**He'd like** to live in America.",
+          "examples": [
+            {
+              "en": "**She wants** to be a doctor, and **she'd like** to work here.",
+              "ru": "Она хочет быть врачом, и она хотела бы работать здесь."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "go to + страна / город / место",
+          "translation": "поехать в страну / город / место",
+          "example": {
+            "en": "I want to **go to France**.",
+            "ru": "Я хочу поехать во Францию."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "with us",
+          "translation": "с нами",
+          "example": {
+            "en": "They'd like to go there **with us**.",
+            "ru": "Они хотели бы пойти туда с нами."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in another country",
+          "translation": "в другой стране",
+          "example": {
+            "en": "He wants to study **in another country**.",
+            "ru": "Он хочет учиться в другой стране."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "live abroad / study abroad / go abroad",
+          "translation": "жить за границей / учиться за границей / поехать за границу",
+          "example": {
+            "en": "I want to **go abroad** next year.",
+            "ru": "Я хочу поехать за границу в следующем году."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "speak English fluently and correctly",
+          "translation": "говорить по-английски свободно и правильно",
+          "example": {
+            "en": "I want to **speak English fluently and correctly**.",
+            "ru": "Я хочу говорить по-английски свободно и правильно."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "speak English without mistakes",
+          "translation": "говорить по-английски без ошибок",
+          "example": {
+            "en": "I want to **speak English without mistakes**.",
+            "ru": "Я хочу говорить по-английски без ошибок."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "this week / next week / next month / next year",
+          "translation": "на этой неделе / на следующей неделе / в следующем месяце / в следующем году",
+          "example": {
+            "en": "I want to do it **this week**.",
+            "ru": "Я хочу сделать это на этой неделе."
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "number": 6,
+      "title": "Present Simple: отрицания с don't и сложные конструкции",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "отрицания",
+        "do и make",
+        "another и other",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=X8X5RCbpV-U",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 6",
+        "duration": "34:33"
+      },
+      "summary": "Шестой урок курса А0 посвящён построению отрицательных предложений в Present Simple с помощью **don't**. Разбираются конструкции с **want to** и **I'd like to**, разница между **another** и **other**, **do** и **make**, **say**, **talk about** и **discuss**, а также употребление артиклей с профессиями и неисчисляемыми словами.",
+      "rules": [
+        {
+          "title": "Отрицание в Present Simple с I / we / you / they",
+          "note": "Для образования отрицания перед глаголом в начальной форме ставится **don't** (произносится со звуком /əʊ/). В быстрой речи *I don't know* может сливаться, но важно сначала отработать чёткое произношение.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Отрицание",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't",
+                      "role": "aux",
+                      "hint": "не"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "Sorry, I **don't understand**.",
+                      "ru": "Простите, я не понимаю."
+                    },
+                    {
+                      "en": "I **don't know**.",
+                      "ru": "Я не знаю."
+                    },
+                    {
+                      "en": "We **don't have** time.",
+                      "ru": "У нас нет времени."
+                    },
+                    {
+                      "en": "They **don't have** money.",
+                      "ru": "У них нет денег."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция want to + глагол (в отрицании и утверждении)",
+          "note": "Два глагола после **want** разделяются частицей **to**. С местоимениями **he / she / it** в утверждении к **want** добавляется **-s**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Отрицание",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "want",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / место",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **don't want to spend** money on it.",
+                      "ru": "Я не хочу тратить деньги на это."
+                    },
+                    {
+                      "en": "They **don't want to live** in this country.",
+                      "ru": "Они не хотят жить в этой стране."
+                    }
+                  ]
+                },
+                {
+                  "label": "Утверждение (he / she / it)",
+                  "parts": [
+                    {
+                      "text": "He / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "wants",
+                      "role": "verb",
+                      "hint": "+ s"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / место",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **wants to live** in another country.",
+                      "ru": "Он хочет жить в другой стране."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Выбор глагола: say, talk about, speak about, discuss",
+          "note": "По умолчанию «говорить о» переводится как **talk about**, а **discuss** употребляется без предлога.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как перевести «говорить / обсуждать»?",
+              "branches": [
+                {
+                  "label": "Сказать что-то конкретное (обязательно указать объект)",
+                  "badge": "say",
+                  "formula": "say + it / this thing",
+                  "example": {
+                    "en": "They **don't say it**.",
+                    "ru": "Они не говорят это."
+                  }
+                },
+                {
+                  "label": "Говорить о чём-либо (основной вариант)",
+                  "badge": "talk about",
+                  "formula": "talk about + объект",
+                  "example": {
+                    "en": "We **talk about** different things.",
+                    "ru": "Мы говорим о разных вещах."
+                  }
+                },
+                {
+                  "label": "Говорить о чём-либо (альтернативный вариант)",
+                  "badge": "speak about",
+                  "formula": "speak about + объект"
+                },
+                {
+                  "label": "Обсуждать что-либо (без предлога about)",
+                  "badge": "discuss",
+                  "formula": "discuss + объект",
+                  "example": {
+                    "en": "I don't want to **discuss** it.",
+                    "ru": "Я не хочу обсуждать это."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Разница между another и other",
+          "note": "Выбор между **another** и **other** зависит от числа существительного.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как сказать «другой / другие»?",
+              "branches": [
+                {
+                  "label": "Единственное число (другой, другая, другое)",
+                  "badge": "another",
+                  "formula": "another + сущ. в ед. ч.",
+                  "example": {
+                    "en": "I want to go to **another place**.",
+                    "ru": "Я хочу пойти в другое место."
+                  }
+                },
+                {
+                  "label": "Множественное число (другие)",
+                  "badge": "other",
+                  "formula": "other + сущ. во мн. ч.",
+                  "example": {
+                    "en": "I want to visit **other countries** and cities.",
+                    "ru": "Я хочу посетить другие страны и города."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция I'd like to + V1",
+          "note": "Используется в значении «я хотел бы» для разнообразия вместо **I want to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "I'd like",
+                      "role": "verb",
+                      "hint": "я хотел бы"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I'd like to visit** other countries and cities.",
+                      "ru": "Я хотел бы посетить другие страны и города."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "prefer",
+          "pos": "v.",
+          "ipa": "/prɪˈfɜː/",
+          "translation": "предпочитать",
+          "context": {
+            "en": "I don't drink coffee. I **prefer** tea.",
+            "ru": "Я не пью кофе. Я предпочитаю чай."
+          }
+        },
+        {
+          "word": "discuss",
+          "pos": "v.",
+          "ipa": "/dɪˈskʌs/",
+          "translation": "обсуждать",
+          "context": {
+            "en": "We **discuss** different things.",
+            "ru": "Мы обсуждаем различные вещи."
+          }
+        },
+        {
+          "word": "politics",
+          "pos": "n.",
+          "ipa": "/ˈpɒlɪtɪks/",
+          "translation": "политика",
+          "context": {
+            "en": "I don't want to talk about **politics**.",
+            "ru": "Я не хочу говорить о политике."
+          }
+        },
+        {
+          "word": "mistake",
+          "pos": "n.",
+          "ipa": "/mɪˈsteɪk/",
+          "translation": "ошибка",
+          "context": {
+            "en": "I make **mistakes** sometimes.",
+            "ru": "Я делаю ошибки иногда."
+          }
+        },
+        {
+          "word": "exercise",
+          "pos": "n.",
+          "ipa": "/ˈeksəsaɪz/",
+          "translation": "упражнение",
+          "context": {
+            "en": "I don't do those **exercises**.",
+            "ru": "Я не делаю те упражнения."
+          }
+        },
+        {
+          "word": "businessman",
+          "pos": "n.",
+          "ipa": "/ˈbɪznɪsmən/",
+          "translation": "бизнесмен",
+          "context": {
+            "en": "I don't want to be a **businessman**.",
+            "ru": "Я не хочу быть бизнесменом."
+          }
+        },
+        {
+          "word": "manager",
+          "pos": "n.",
+          "ipa": "/ˈmænɪdʒə/",
+          "translation": "менеджер",
+          "context": {
+            "en": "I want to be a **manager**.",
+            "ru": "Я хочу быть менеджером."
+          }
+        },
+        {
+          "word": "course",
+          "pos": "n.",
+          "ipa": "/kɔːs/",
+          "translation": "курс",
+          "context": {
+            "en": "I don't pay for this **course**.",
+            "ru": "Я не плачу за этот курс."
+          },
+          "note": "Произносится с долгим звуком /ɔː/, в отличие от русского «курс»."
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Неисчисляемые time, money, tea, coffee без артикля",
+          "explanation": "Слова **time**, **money**, **tea** и **coffee** в английском языке неисчисляемые, поэтому артикль перед ними не ставится.",
+          "wrong": "We don't have **a time**.",
+          "right": "We don't have **time**.",
+          "examples": [
+            {
+              "en": "I **don't drink tea**, I **drink coffee**.",
+              "ru": "Я не пью чай, я пью кофе."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед профессией",
+          "explanation": "Перед названием профессии в единственном числе обязательно ставится артикль **a**.",
+          "wrong": "I want to be **manager**.",
+          "right": "I want to be **a manager**.",
+          "examples": [
+            {
+              "en": "I don't want to be **a businessman**.",
+              "ru": "Я не хочу быть бизнесменом."
+            }
+          ]
+        },
+        {
+          "title": "do и make в устойчивых сочетаниях",
+          "explanation": "Со словом *business* используется **do**, а со словом *mistakes* обязательно используется **make**.",
+          "wrong": "I don't **do mistakes**.",
+          "right": "I don't **make mistakes**.",
+          "examples": [
+            {
+              "en": "I **don't do business**, and I **don't make mistakes**.",
+              "ru": "Я не занимаюсь бизнесом и не делаю ошибок."
+            }
+          ]
+        },
+        {
+          "title": "this / that (ед. ч.) и these / those (мн. ч.)",
+          "explanation": "**this** и **that** ставятся перед существительным в единственном числе, а **these** («эти») и **those** («те») — во множественном.",
+          "examples": [
+            {
+              "en": "I don't do **those exercises**. I do **these exercises**.",
+              "ru": "Я не делаю те упражнения. Я делаю эти упражнения."
+            },
+            {
+              "en": "I don't want to live in **that place**.",
+              "ru": "Я не хочу жить в том месте."
+            }
+          ]
+        },
+        {
+          "title": "live here без предлога in",
+          "explanation": "С указанием места вроде *this place* нужен предлог **in** (*live in this place*), но перед словом **here** предлог не ставится.",
+          "wrong": "I want to **live in here**.",
+          "right": "I want to **live here**.",
+          "examples": [
+            {
+              "en": "I want to **live in this place**, and I want to **live here**.",
+              "ru": "Я хочу жить в этом месте, и я хочу жить здесь."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "pay for",
+          "translation": "платить за",
+          "example": {
+            "en": "I **pay for** it, and I don't **pay for** this course.",
+            "ru": "Я плачу за это, и я не плачу за этот курс."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "spend money on",
+          "translation": "тратить деньги на",
+          "example": {
+            "en": "I don't want to **spend money on** it.",
+            "ru": "Я не хочу тратить деньги на это."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "talk about / speak about",
+          "translation": "говорить о / об",
+          "example": {
+            "en": "I don't want to **talk about** politics.",
+            "ru": "Я не хочу говорить о политике."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "for a start",
+          "translation": "для начала",
+          "example": {
+            "en": "I want to be a manager **for a start**.",
+            "ru": "Я хочу быть менеджером для начала."
+          },
+          "note": "Слово **start** в единственном числе употребляется с артиклем **a**."
+        },
+        {
+          "kind": "collocation",
+          "phrase": "do business",
+          "translation": "заниматься бизнесом",
+          "example": {
+            "en": "I **do business**.",
+            "ru": "Я занимаюсь бизнесом."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "make mistakes",
+          "translation": "делать ошибки",
+          "example": {
+            "en": "I don't **make mistakes**.",
+            "ru": "Я не делаю ошибок."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "say it / say this thing",
+          "translation": "говорить это / сказать эту вещь",
+          "example": {
+            "en": "They don't **say this thing**.",
+            "ru": "Они не говорят эту вещь."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 (function () {
   const DATA_URL = 'data/lessons.json';
+  const THEME_STORAGE_KEY = 'english-lessons-theme';
 
   const ROLE_LABELS = {
     subject: 'Подлежащее',
@@ -209,7 +210,32 @@
 
   function closeSidebar() {
     $('#sidebar').classList.remove('open');
+    $('#sidebar-backdrop').classList.remove('visible');
     $('#menu-btn').setAttribute('aria-expanded', 'false');
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    const themeColor = $('meta[name="theme-color"]');
+    if (themeColor) themeColor.content = theme === 'dark' ? '#11131b' : '#f5f6fb';
+    const button = $('#theme-toggle');
+    const nextTheme = theme === 'dark' ? 'light' : 'dark';
+    const label = `Включить ${nextTheme === 'dark' ? 'тёмную' : 'светлую'} тему`;
+    button.textContent = theme === 'dark' ? '☀' : '☾';
+    button.setAttribute('aria-label', label);
+    button.title = label;
+  }
+
+  function initTheme() {
+    let savedTheme = null;
+    try {
+      savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+    } catch (err) {
+      console.warn('Не удалось прочитать сохранённую тему.', err);
+    }
+
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    applyTheme(savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : systemTheme);
   }
 
   /* ---------- Рендер урока ---------- */
@@ -615,13 +641,28 @@
 
     $('#menu-btn').addEventListener('click', () => {
       const open = $('#sidebar').classList.toggle('open');
+      $('#sidebar-backdrop').classList.toggle('visible', open);
       $('#menu-btn').setAttribute('aria-expanded', String(open));
     });
+    $('#sidebar-backdrop').addEventListener('click', closeSidebar);
     $('#view').addEventListener('click', closeSidebar);
+    $('#theme-toggle').addEventListener('click', () => {
+      const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      applyTheme(theme);
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, theme);
+      } catch (err) {
+        console.warn('Не удалось сохранить выбранную тему.', err);
+      }
+    });
 
     document.addEventListener('keydown', (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const t = e.target;
+      if (e.key === 'Escape' && $('#sidebar').classList.contains('open')) {
+        closeSidebar();
+        return;
+      }
       if (t.closest('.results') || t.matches('input, textarea, select, [contenteditable]')) return;
       if (e.key === '/') { e.preventDefault(); input.focus(); input.select(); }
       else if (e.key === 'ArrowLeft') step(-1);
@@ -629,5 +670,6 @@
     });
   }
 
+  initTheme();
   init();
 })();

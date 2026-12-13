@@ -3,24 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f9">
   <title>English Lessons</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <button id="menu-btn" class="icon-btn" type="button" aria-label="Список уроков" aria-expanded="false" aria-controls="sidebar">☰</button>
-    <a class="brand" href="#/">English Lessons</a>
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">EN</span>
+      <span>English Lessons</span>
+    </a>
     <div class="search">
       <input id="search" type="search" autocomplete="off" spellcheck="false"
-             placeholder="Слово, правило, тег или номер урока   ( / )" aria-label="Поиск по урокам">
+             placeholder="Найти урок, слово или правило…" aria-label="Поиск по урокам">
       <div id="results" class="results" hidden></div>
     </div>
+    <button id="theme-toggle" class="icon-btn theme-toggle" type="button"
+            aria-label="Включить тёмную тему" title="Включить тёмную тему">☾</button>
   </header>
 
   <div class="layout">
     <nav id="sidebar" class="sidebar" aria-label="Уроки">
+      <div class="sidebar-heading">СОДЕРЖАНИЕ</div>
       <ol id="lesson-list"></ol>
     </nav>
+    <button id="sidebar-backdrop" class="sidebar-backdrop" type="button"
+            aria-label="Закрыть список уроков" tabindex="-1"></button>
     <main id="view" class="view" tabindex="-1">
       <p class="muted">Загрузка…</p>
     </main>
