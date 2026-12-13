@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Lessons</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menu-btn" class="icon-btn" type="button" aria-label="Список уроков" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <a class="brand" href="#/">English Lessons</a>
+    <div class="search">
+      <input id="search" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Слово, правило, тег или номер урока   ( / )" aria-label="Поиск по урокам">
+      <div id="results" class="results" hidden></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav id="sidebar" class="sidebar" aria-label="Уроки">
+      <ol id="lesson-list"></ol>
+    </nav>
+    <main id="view" class="view" tabindex="-1">
+      <p class="muted">Загрузка…</p>
+    </main>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

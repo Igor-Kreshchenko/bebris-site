@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "001",
+      "number": 1,
+      "title": "Second и Third Conditional",
+      "topic": "Грамматика: условные предложения",
+      "tags": ["conditionals", "second conditional", "third conditional", "would"],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+        "title": "Заменить на реальное видео",
+        "duration": "15:00"
+      },
+      "summary": "Как говорить о нереальных ситуациях в настоящем (Second) и в прошлом (Third). **Тестовый урок** для проверки отображения: замените его реальными данными.",
+
+      "rules": [
+        {
+          "title": "Какой conditional выбрать?",
+          "note": "Сначала определите, **реальна** ли ситуация и к какому времени она относится.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор конструкции",
+              "root": "О какой ситуации идёт речь?",
+              "branches": [
+                {
+                  "label": "Реальная, может случиться в будущем",
+                  "badge": "First",
+                  "formula": "If + Present Simple, will + V1",
+                  "example": {
+                    "en": "If it **rains**, we **will stay** home.",
+                    "ru": "Если пойдёт дождь, мы останемся дома."
+                  }
+                },
+                {
+                  "label": "Нереальная или маловероятная: сейчас или в будущем",
+                  "badge": "Second",
+                  "formula": "If + Past Simple, would + V1",
+                  "example": {
+                    "en": "If I **had** more time, I **would learn** Spanish.",
+                    "ru": "Если бы у меня было больше времени, я бы выучил испанский."
+                  },
+                  "children": [
+                    {
+                      "label": "Совет («на вашем месте»)",
+                      "formula": "If I were you, I would + V1",
+                      "example": {
+                        "en": "If I **were** you, I **would talk** to her.",
+                        "ru": "На твоём месте я бы поговорил с ней."
+                      }
+                    },
+                    {
+                      "label": "Фантазия, мечта",
+                      "example": {
+                        "en": "If I **won** the lottery, I **would travel** the world.",
+                        "ru": "Если бы я выиграл в лотерею, я бы объездил весь мир."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "Нереальная: относится к прошлому, уже не изменить",
+                  "badge": "Third",
+                  "formula": "If + Past Perfect, would have + V3",
+                  "example": {
+                    "en": "If I **had left** earlier, I **would have caught** the train.",
+                    "ru": "Если бы я вышел раньше, я бы успел на поезд."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Second Conditional: структура",
+          "note": "Past Simple в условии **не означает** прошлое. Это «отдаление» от реальности.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    { "text": "If", "role": "particle" },
+                    { "text": "Subject", "role": "subject" },
+                    { "text": "V2", "role": "verb", "hint": "условие" },
+                    { "text": "would", "role": "aux", "op": "," },
+                    { "text": "V1", "role": "verb", "hint": "результат" }
+                  ],
+                  "examples": [
+                    {
+                      "en": "If I **had** more time, I **would learn** Spanish.",
+                      "ru": "Если бы у меня было больше времени, я бы выучил испанский."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание",
+                  "parts": [
+                    { "text": "If", "role": "particle" },
+                    { "text": "Subject", "role": "subject" },
+                    { "text": "didn't + V1", "role": "verb", "hint": "условие" },
+                    { "text": "wouldn't", "role": "aux", "op": "," },
+                    { "text": "V1", "role": "verb", "hint": "результат" }
+                  ],
+                  "examples": [
+                    {
+                      "en": "If she **didn't work** so much, she **wouldn't be** so tired.",
+                      "ru": "Если бы она не работала так много, она бы так не уставала."
+                    }
+                  ]
+                },
+                {
+                  "label": "Вопрос",
+                  "parts": [
+                    { "text": "Wh-?", "role": "modifier", "optional": true },
+                    { "text": "would", "role": "aux" },
+                    { "text": "Subject", "role": "subject" },
+                    { "text": "V1", "role": "verb" },
+                    { "text": "if + S + V2", "role": "condition" }
+                  ],
+                  "examples": [
+                    {
+                      "en": "What **would** you **do** if you **lost** your job?",
+                      "ru": "Что бы ты делал, если бы потерял работу?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Third Conditional: структура",
+          "note": "Все времена сдвигаются на шаг назад: условие в Past Perfect, результат в формуле would have + V3.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    { "text": "If", "role": "particle" },
+                    { "text": "Subject", "role": "subject" },
+                    { "text": "had + V3", "role": "verb", "hint": "условие" },
+                    { "text": "would have", "role": "aux", "op": "," },
+                    { "text": "V3", "role": "verb", "hint": "результат" }
+                  ],
+                  "examples": [
+                    {
+                      "en": "If we **had booked** earlier, we **would have got** a discount.",
+                      "ru": "Если бы мы забронировали раньше, мы бы получили скидку."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание",
+                  "parts": [
+                    { "text": "If", "role": "particle" },
+                    { "text": "Subject", "role": "subject" },
+                    { "text": "hadn't + V3", "role": "verb", "hint": "условие" },
+                    { "text": "wouldn't have", "role": "aux", "op": "," },
+                    { "text": "V3", "role": "verb", "hint": "результат" }
+                  ],
+                  "examples": [
+                    {
+                      "en": "If he **hadn't overslept**, he **wouldn't have missed** the interview.",
+                      "ru": "Если бы он не проспал, он бы не опоздал на собеседование."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "flow",
+              "title": "Как «сдвигаются» времена",
+              "steps": [
+                { "label": "Что было на самом деле", "text": "I didn't study.", "hint": "Past Simple" },
+                { "label": "Условие", "text": "If I had studied", "hint": "Past Perfect" },
+                { "label": "Воображаемый результат", "text": "I would have passed.", "hint": "would have + V3" }
+              ],
+              "examples": [
+                {
+                  "en": "If I **had studied**, I **would have passed** the exam.",
+                  "ru": "Если бы я учился, я бы сдал экзамен."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+
+      "vocabulary": [
+        {
+          "word": "scarce",
+          "pos": "adj.",
+          "ipa": "/skeəs/",
+          "translation": "дефицитный, редкий, в недостатке",
+          "context": {
+            "en": "If water were scarce here, we would have to ration it.",
+            "ru": "Если бы воды здесь было мало, нам пришлось бы вводить нормы."
+          }
+        },
+        {
+          "word": "reluctant",
+          "pos": "adj.",
+          "ipa": "/rɪˈlʌktənt/",
+          "translation": "неохотный, нерасположенный",
+          "context": {
+            "en": "If he weren't so reluctant to speak up, he would have been promoted by now.",
+            "ru": "Если бы он не так неохотно высказывался, его бы уже повысили."
+          }
+        },
+        {
+          "word": "candid",
+          "pos": "adj.",
+          "ipa": "/ˈkændɪd/",
+          "translation": "откровенный, прямой",
+          "context": {
+            "en": "If you asked me for a candid opinion, I would say the plan is risky.",
+            "ru": "Если бы ты попросил моё откровенное мнение, я бы сказал, что план рискованный."
+          }
+        },
+        {
+          "word": "hospitable",
+          "pos": "adj.",
+          "translation": "гостеприимный",
+          "context": {
+            "en": "If they hadn't been so hospitable, we would have stayed in a hotel.",
+            "ru": "Если бы они не были такими гостеприимными, мы бы остановились в отеле."
+          }
+        },
+        {
+          "word": "overlook",
+          "pos": "v.",
+          "translation": "упустить из виду; закрыть глаза на что-то",
+          "context": {
+            "en": "If you hadn't overlooked that clause, we would have saved a lot of money.",
+            "ru": "Если бы ты не упустил из виду тот пункт, мы бы сэкономили кучу денег."
+          },
+          "note": "Два значения: «не заметить» и «великодушно не обратить внимания»."
+        },
+        {
+          "word": "lenient",
+          "pos": "adj.",
+          "translation": "снисходительный, мягкий (о наказании, требованиях)",
+          "context": {
+            "en": "If the teacher were less lenient, students would take deadlines more seriously.",
+            "ru": "Если бы учитель был менее снисходительным, студенты серьёзнее относились бы к срокам."
+          }
+        },
+        {
+          "word": "refuse",
+          "pos": "v.",
+          "translation": "отказываться, отклонять",
+          "context": {
+            "en": "If they refused to negotiate, we would take the matter to court.",
+            "ru": "Если бы они отказались вести переговоры, мы бы обратились в суд."
+          }
+        }
+      ],
+
+      "exceptions": [
+        {
+          "title": "were для всех лиц",
+          "explanation": "В Second Conditional после **if** со всеми лицами в стандартном английском используется **were**. Особенно в совете «If I were you».",
+          "wrong": "If I **was** you, I would go.",
+          "right": "If I **were** you, I would go.",
+          "examples": [
+            {
+              "en": "If she **were** here, she would know what to do.",
+              "ru": "Будь она здесь, она бы знала, что делать."
+            }
+          ],
+          "note": "В разговорной речи иногда слышно was, но в письме и на экзаменах ожидается were."
+        },
+        {
+          "title": "would не ставим в части с if",
+          "explanation": "В условной части стоит Past Simple (Second) или Past Perfect (Third), но не would.",
+          "wrong": "If I **would have** time, I would help.",
+          "right": "If I **had** time, I would help.",
+          "examples": [
+            {
+              "en": "If you **would** wait a moment, I'll call him.",
+              "ru": "Если вы подождёте минуту, я ему позвоню."
+            }
+          ],
+          "note": "Исключение из исключения: would после if допустим в вежливой просьбе (If you would be so kind…)."
+        },
+        {
+          "title": "could / might вместо would",
+          "explanation": "**would** выражает уверенный результат, **could** — возможность, **might** — вероятность.",
+          "examples": [
+            {
+              "en": "If I had a car, I **could** drive you home.",
+              "ru": "Если бы у меня была машина, я мог бы отвезти тебя домой."
+            },
+            {
+              "en": "If we left now, we **might** avoid the traffic.",
+              "ru": "Если бы мы выехали сейчас, мы, возможно, избежали бы пробки."
+            }
+          ]
+        }
+      ],
+
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "reluctant to + V",
+          "translation": "неохотно делать что-то",
+          "example": {
+            "en": "She was reluctant to admit the mistake.",
+            "ru": "Она неохотно признавала ошибку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "hospitable to / towards sb",
+          "translation": "гостеприимный к кому-то",
+          "example": {
+            "en": "They were very hospitable to us.",
+            "ru": "Они были к нам очень гостеприимны."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "lenient on / with sb",
+          "translation": "снисходительный к кому-то",
+          "example": {
+            "en": "The judge was lenient on first-time offenders.",
+            "ru": "Судья проявил снисходительность к тем, кто нарушил закон впервые."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "provided (that)",
+          "translation": "при условии, что",
+          "example": {
+            "en": "I would accept the job provided that they paid for my relocation.",
+            "ru": "Я бы принял эту работу при условии, что они оплатят мой переезд."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "on condition that",
+          "translation": "на условии, что",
+          "example": {
+            "en": "He agreed to help on condition that nobody found out.",
+            "ru": "Он согласился помочь при условии, что никто не узнает."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in case of + noun",
+          "translation": "в случае чего-либо",
+          "example": {
+            "en": "In case of fire, use the stairs.",
+            "ru": "В случае пожара пользуйтесь лестницей."
+          },
+          "note": "Не путать с **in case + clause** («на случай, если…»)."
+        },
+        {
+          "kind": "collocation",
+          "phrase": "overlook a detail / mistake",
+          "translation": "упустить деталь / не заметить ошибку",
+          "example": {
+            "en": "It's easy to overlook a small detail in a long contract.",
+            "ru": "В длинном договоре легко упустить мелкую деталь."
+          }
+        }
+      ]
+    }
+  ]
+}
