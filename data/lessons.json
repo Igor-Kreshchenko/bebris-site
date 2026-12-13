@@ -2507,6 +2507,2288 @@
           }
         }
       ]
+    },
+    {
+      "id": "007",
+      "number": 7,
+      "title": "Present Simple: отрицания don't / doesn't, some / any и сложные предложения",
+      "topic": "Грамматика: Present Simple (отрицание)",
+      "tags": [
+        "present simple",
+        "отрицание",
+        "some и any",
+        "местоимения",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=oLF6u_4huzc",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 7"
+      },
+      "summary": "Седьмой урок курса А0 посвящён отрицательным предложениям в Present Simple с don't и doesn't. Разбираются конструкции с like и have, употребление some и any, устойчивая фраза use the Internet, сложные предложения, местоимения them и their, а также артикль a с исчисляемыми существительными.",
+      "rules": [
+        {
+          "title": "Отрицание в Present Simple: don't и doesn't",
+          "note": "Для **I, we, you, they** используется **don't**, а для **he, she, it** — **doesn't**. Основной глагол ставится в начальной форме без **-s**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I / we / you / they",
+                  "parts": [
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't",
+                      "role": "aux",
+                      "hint": "отрицание"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "глагол"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **don't think** about it.",
+                      "ru": "Я не думаю об этом."
+                    },
+                    {
+                      "en": "We **don't know**.",
+                      "ru": "Мы не знаем."
+                    },
+                    {
+                      "en": "They **don't like** it.",
+                      "ru": "Им не нравится это."
+                    }
+                  ]
+                },
+                {
+                  "label": "He / she / it",
+                  "parts": [
+                    {
+                      "text": "He / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't",
+                      "role": "aux",
+                      "hint": "отрицание"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **doesn't work**.",
+                      "ru": "Он не работает."
+                    },
+                    {
+                      "en": "She **doesn't understand** it.",
+                      "ru": "Она не понимает это."
+                    },
+                    {
+                      "en": "It **doesn't help** me.",
+                      "ru": "Это мне не помогает."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Употребление some и any",
+          "note": "**some** и **any** используются с неисчисляемыми существительными и существительными во множественном числе.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой тип предложения?",
+              "branches": [
+                {
+                  "label": "Утверждение (немного / некоторые)",
+                  "badge": "some",
+                  "formula": "Subject + have / has + some + неисч. / мн. ч.",
+                  "example": {
+                    "en": "I **have some** money and he **has some** problems.",
+                    "ru": "У меня есть немного денег, и у него есть некоторые проблемы."
+                  }
+                },
+                {
+                  "label": "Отрицание и вопрос (какие-либо)",
+                  "badge": "any",
+                  "formula": "Subject + don't / doesn't + V1 + any + неисч. / мн. ч.",
+                  "example": {
+                    "en": "I **don't have any** ideas, and he **doesn't have any** questions.",
+                    "ru": "У меня нет каких-либо идей, и у него нет каких-либо вопросов."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкции с have / has и артикль a",
+          "note": "С исчисляемым существительным в единственном числе после **have / has** и **doesn't have** ставится неопределённый артикль **a / an**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение (he / she / it)",
+                  "parts": [
+                    {
+                      "text": "He / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "has",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "a / an",
+                      "role": "particle",
+                      "hint": "артикль"
+                    },
+                    {
+                      "text": "сущ. (ед. ч.)",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **has a** cat.",
+                      "ru": "У него есть кошка."
+                    },
+                    {
+                      "en": "She **has a** dog.",
+                      "ru": "У неё есть собака."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание (he / she / it)",
+                  "parts": [
+                    {
+                      "text": "He / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't have",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "a / an",
+                      "role": "particle",
+                      "hint": "артикль"
+                    },
+                    {
+                      "text": "сущ. (ед. ч.)",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **doesn't have a** dog.",
+                      "ru": "У него нет собаки."
+                    },
+                    {
+                      "en": "She **doesn't have a** cat.",
+                      "ru": "У неё нет кошки."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с that, how, why",
+          "note": "Форма глагола во второй части зависит от того, является ли эта часть утверждением или отрицанием.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение во 2-й части",
+                  "parts": [
+                    {
+                      "text": "I (don't) think / understand",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "that / how / why",
+                      "role": "particle",
+                      "hint": "связка"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 + s",
+                      "role": "verb",
+                      "hint": "с окончанием -s"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **don't think that** it really **helps** me.",
+                      "ru": "Я не думаю, что это действительно помогает мне."
+                    },
+                    {
+                      "en": "I **understand how** it **works**.",
+                      "ru": "Я понимаю, как это работает."
+                    },
+                    {
+                      "en": "I **don't understand why** it **happens**.",
+                      "ru": "Я не понимаю, почему это происходит."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание во 2-й части",
+                  "parts": [
+                    {
+                      "text": "I think",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "hint": "связка"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't + V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **think that** it **doesn't work**.",
+                      "ru": "Я думаю, что это не работает."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Местоимения them и their",
+          "note": "Когда «их» стоит само по себе после глагола, используется **them**; когда перед существительным — **their**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как перевести «их»?",
+              "branches": [
+                {
+                  "label": "Само по себе (нет относящегося существительного)",
+                  "badge": "them",
+                  "formula": "V + them / me / us",
+                  "example": {
+                    "en": "It **doesn't interest them**.",
+                    "ru": "Это не интересует их."
+                  }
+                },
+                {
+                  "label": "Есть относящееся существительное (чей?)",
+                  "badge": "their",
+                  "formula": "their + существительное",
+                  "example": {
+                    "en": "I **don't see their** friends.",
+                    "ru": "Я не вижу их друзей."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "understand",
+          "pos": "v.",
+          "ipa": "/ˌʌndəˈstænd/",
+          "translation": "понимать",
+          "context": {
+            "en": "She **doesn't understand** it.",
+            "ru": "Она не понимает это."
+          }
+        },
+        {
+          "word": "problem",
+          "pos": "n.",
+          "ipa": "/ˈprɒbləm/",
+          "translation": "проблема",
+          "context": {
+            "en": "He has some **problems**.",
+            "ru": "У него есть некоторые проблемы."
+          }
+        },
+        {
+          "word": "question",
+          "pos": "n.",
+          "ipa": "/ˈkwestʃən/",
+          "translation": "вопрос",
+          "context": {
+            "en": "He doesn't have any **questions**.",
+            "ru": "У него нет каких-либо вопросов."
+          }
+        },
+        {
+          "word": "almost",
+          "pos": "adv.",
+          "ipa": "/ˈɔːlməʊst/",
+          "translation": "почти",
+          "context": {
+            "en": "I use the Internet **almost** every day.",
+            "ru": "Я пользуюсь интернетом почти каждый день."
+          }
+        },
+        {
+          "word": "happen",
+          "pos": "v.",
+          "ipa": "/ˈhæpən/",
+          "translation": "происходить, случаться",
+          "context": {
+            "en": "I don't understand why it **happens**.",
+            "ru": "Я не понимаю, почему это происходит."
+          }
+        },
+        {
+          "word": "interest",
+          "pos": "v.",
+          "ipa": "/ˈɪntrəst/",
+          "translation": "интересовать",
+          "context": {
+            "en": "It doesn't **interest** me.",
+            "ru": "Это не интересует меня."
+          },
+          "note": "Также используется как существительное со значением «интерес»."
+        },
+        {
+          "word": "Internet",
+          "pos": "n.",
+          "ipa": "/ˈɪntənet/",
+          "translation": "интернет",
+          "context": {
+            "en": "I often use the **Internet**.",
+            "ru": "Я часто пользуюсь интернетом."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Глагол после doesn't пишется без -s",
+          "explanation": "Окончание **-s** ставится только в утверждении; в отрицании и вопросе **doesn't** уже берёт его на себя.",
+          "wrong": "He **doesn't works**.",
+          "right": "He **doesn't work**.",
+          "examples": [
+            {
+              "en": "It **doesn't interest** me.",
+              "ru": "Это не интересует меня."
+            }
+          ]
+        },
+        {
+          "title": "Порядок слов в I don't think so",
+          "explanation": "В английском **so** («так») ставится в конце фразы после **think**, даже если по-русски мы говорим «я так не думаю».",
+          "wrong": "I **so don't think**.",
+          "right": "I **don't think so**.",
+          "examples": [
+            {
+              "en": "He **doesn't think so**.",
+              "ru": "Он так не думает."
+            }
+          ]
+        },
+        {
+          "title": "Личное местоимение в начале don't like / doesn't like",
+          "explanation": "Фразы «мне / ему / им не нравится» строятся с личными местоимениями **I, he, she, they** в роли подлежащего.",
+          "wrong": "**Them don't like** it.",
+          "right": "**They don't like** it.",
+          "examples": [
+            {
+              "en": "He **doesn't like** this food.",
+              "ru": "Ему не нравится эта еда."
+            }
+          ]
+        },
+        {
+          "title": "Не путать them и their",
+          "explanation": "**them** используется отдельно после глагола, а **their** — только перед существительным.",
+          "wrong": "I don't see **them friends**.",
+          "right": "I don't see **their friends**.",
+          "examples": [
+            {
+              "en": "It **doesn't interest them**.",
+              "ru": "Это не интересует их."
+            }
+          ]
+        },
+        {
+          "title": "Произношение the перед Internet",
+          "explanation": "Перед гласным звуком в начале слова **Internet** артикль **the** читается как **/ðiː/**, а не /ðə/.",
+          "examples": [
+            {
+              "en": "I **use the Internet** every day.",
+              "ru": "Я пользуюсь интернетом каждый день."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "think about",
+          "translation": "думать о",
+          "example": {
+            "en": "I **don't think about** it.",
+            "ru": "Я не думаю об этом."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "use the Internet",
+          "translation": "пользоваться интернетом",
+          "example": {
+            "en": "I **use the Internet** very often.",
+            "ru": "Я пользуюсь интернетом очень часто."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "almost every day",
+          "translation": "почти каждый день",
+          "example": {
+            "en": "I use the Internet **almost every day**.",
+            "ru": "Я пользуюсь интернетом почти каждый день."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "I don't think so",
+          "translation": "я так не думаю",
+          "example": {
+            "en": "I **don't think so**.",
+            "ru": "Я так не думаю."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "some money / some time",
+          "translation": "немного денег / немного времени",
+          "example": {
+            "en": "I have **some money** and **some time**.",
+            "ru": "У меня есть немного денег и немного времени."
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "number": 8,
+      "title": "Present Simple: need, another/other, also/too и глаголы речи",
+      "topic": "Грамматика: Present Simple и глаголы речи",
+      "tags": [
+        "present simple",
+        "need",
+        "глаголы речи",
+        "артикли",
+        "сложные предложения",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=-VaWSZk0Wzw",
+        "title": "Английский язык по плейлистам / A0_Beginner / Урок_8",
+        "duration": "55:38"
+      },
+      "summary": "Урок посвящён построению утверждений и отрицаний с глаголом need, разнице между another и other, also и too, а также глаголам речи say, tell, speak и talk. Разбираются артикли с исчисляемыми и неисчисляемыми существительными и более сложные предложения с союзами because, that и who.",
+      "rules": [
+        {
+          "title": "Конструкция с need в утверждении и отрицании",
+          "note": "С глаголом **need** всегда используется личное местоимение (**I, we, you, they, he, she, it**), а в отрицании с **he / she / it** окончание **-s** уходит в **doesn't**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение (I / We / You / They)",
+                  "parts": [
+                    {
+                      "text": "I / We / You / They",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "need",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "объект / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **need** your help.",
+                      "ru": "Мне нужна твоя помощь."
+                    },
+                    {
+                      "en": "You **need** more practice.",
+                      "ru": "Тебе нужно больше практики."
+                    }
+                  ]
+                },
+                {
+                  "label": "Утверждение (He / She)",
+                  "parts": [
+                    {
+                      "text": "He / She",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "needs",
+                      "role": "verb",
+                      "hint": "+ -s (/z/)"
+                    },
+                    {
+                      "text": "объект / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **needs** more practice.",
+                      "ru": "Ему нужно больше практики."
+                    },
+                    {
+                      "en": "She **needs** more time.",
+                      "ru": "Ей нужно больше времени."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание (I / We / You / They)",
+                  "parts": [
+                    {
+                      "text": "I / We / You / They",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "need",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "объект / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "They **don't need** it.",
+                      "ru": "Им не нужно это."
+                    },
+                    {
+                      "en": "I **don't need** this service.",
+                      "ru": "Мне не нужна эта услуга."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание (He / She)",
+                  "parts": [
+                    {
+                      "text": "He / She",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "need",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "объект / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **doesn't need** this thing.",
+                      "ru": "Ему не нужна эта вещь."
+                    },
+                    {
+                      "en": "She **doesn't need** our help.",
+                      "ru": "Ей не нужна наша помощь."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "another и other",
+          "note": "Выбор зависит от числа существительного.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое слово «другой / другие» выбрать?",
+              "branches": [
+                {
+                  "label": "Единственное число (другой, другая, другое)",
+                  "badge": "ед. ч.",
+                  "formula": "another + сущ. в ед. ч.",
+                  "example": {
+                    "en": "She has **another** problem.",
+                    "ru": "У неё другая проблема."
+                  }
+                },
+                {
+                  "label": "Множественное число (другие)",
+                  "badge": "мн. ч.",
+                  "formula": "other + сущ. во мн. ч.",
+                  "example": {
+                    "en": "I want to communicate with **other** people.",
+                    "ru": "Я хочу общаться с другими людьми."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Место also и too в значении «также, тоже»",
+          "note": "**also** ставится в середине предложения перед основным глаголом, а **too** — в конце предложения.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Слово also (в середине)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "also",
+                      "role": "modifier",
+                      "hint": "перед глаголом"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **also** like it.",
+                      "ru": "Мне также это нравится."
+                    }
+                  ]
+                },
+                {
+                  "label": "Слово too (в конце)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    },
+                    {
+                      "text": "too",
+                      "role": "modifier",
+                      "op": ",",
+                      "hint": "в конце"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I like it, **too**.",
+                      "ru": "Мне нравится это тоже."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Выбор глагола речи: say, tell, speak, talk",
+          "note": "У каждого глагола своя типичная конструкция и ситуация употребления.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой глагол выбрать для «сказать / говорить»?",
+              "branches": [
+                {
+                  "label": "Сказать что-то (без указания адресата)",
+                  "badge": "say",
+                  "formula": "say + something",
+                  "example": {
+                    "en": "She **says it** again and again.",
+                    "ru": "Она говорит это снова и снова."
+                  }
+                },
+                {
+                  "label": "Сказать кому-то (есть адресат)",
+                  "badge": "tell",
+                  "formula": "tell + someone (+ something)",
+                  "example": {
+                    "en": "He doesn't **tell me** this thing.",
+                    "ru": "Он не говорит мне эту вещь."
+                  }
+                },
+                {
+                  "label": "Говорить на языке или указать, как говорить",
+                  "badge": "speak",
+                  "formula": "speak + language / speak fast / speak slowly",
+                  "example": {
+                    "en": "He **speaks English** very fast.",
+                    "ru": "Он говорит по-английски очень быстро."
+                  }
+                },
+                {
+                  "label": "Говорить о чём-то (по умолчанию)",
+                  "badge": "talk",
+                  "formula": "talk about (+ speak about)",
+                  "note": "Грамматически возможно и **speak about**, но обычно говорят **talk about**.",
+                  "example": {
+                    "en": "We often **talk about** it.",
+                    "ru": "Мы часто говорим об этом."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с that, who и because",
+          "note": "Союзы **that**, **who** и **because** соединяют простые части в более сложные предложения.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как соединить части сложного предложения?",
+              "branches": [
+                {
+                  "label": "Придаточное после think, know, see, understand («что»)",
+                  "badge": "that",
+                  "formula": "I think / know / see / understand + that + ...",
+                  "example": {
+                    "en": "I see **that** it doesn't work.",
+                    "ru": "Я вижу, что это не работает."
+                  }
+                },
+                {
+                  "label": "Определение для людей («который, которые»)",
+                  "badge": "who",
+                  "formula": "... people + who + V...",
+                  "example": {
+                    "en": "I want to communicate with other people **who** speak English.",
+                    "ru": "Я хочу общаться с другими людьми, которые говорят по-английски."
+                  }
+                },
+                {
+                  "label": "Указание причины («потому что»)",
+                  "badge": "because",
+                  "formula": "... + because + Subject + V...",
+                  "example": {
+                    "en": "I don't go there **because** I have too little free time.",
+                    "ru": "Я не хожу туда, потому что у меня слишком мало свободного времени."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "want to и разговорное wanna",
+          "note": "В разговорном американском английском **want to** часто сокращается до **wanna**, но по умолчанию лучше использовать полную форму.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Полная форма (по умолчанию)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't / doesn't",
+                      "role": "aux",
+                      "optional": true
+                    },
+                    {
+                      "text": "want to",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **want to** do it.",
+                      "ru": "Я хочу сделать это."
+                    },
+                    {
+                      "en": "I don't **want to** play this game.",
+                      "ru": "Я не хочу играть в эту игру."
+                    }
+                  ]
+                },
+                {
+                  "label": "Разговорная форма",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't / doesn't",
+                      "role": "aux",
+                      "optional": true
+                    },
+                    {
+                      "text": "wanna",
+                      "role": "verb",
+                      "hint": "want to"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **wanna** do it.",
+                      "ru": "Я хочу сделать это."
+                    },
+                    {
+                      "en": "I don't **wanna** play this game.",
+                      "ru": "Я не хочу играть в эту игру."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "communicate",
+          "pos": "v.",
+          "ipa": "/kəˈmjuːnɪkeɪt/",
+          "translation": "общаться",
+          "context": {
+            "en": "I want to **communicate** with other people who speak English.",
+            "ru": "Я хочу общаться с другими людьми, которые говорят по-английски."
+          }
+        },
+        {
+          "word": "naturally",
+          "pos": "adv.",
+          "ipa": "/ˈnætʃrəli/",
+          "translation": "естественно",
+          "context": {
+            "en": "I want to speak English fast and **naturally**.",
+            "ru": "Я хочу говорить по-английски быстро и естественно."
+          }
+        },
+        {
+          "word": "spare",
+          "pos": "adj.",
+          "translation": "свободный (о времени)",
+          "context": {
+            "en": "She doesn't have **spare** time.",
+            "ru": "У неё нет свободного времени."
+          },
+          "note": "Синоним более простого **free** в сочетании *free time*."
+        },
+        {
+          "word": "native",
+          "pos": "adj.",
+          "ipa": "/ˈneɪtɪv/",
+          "translation": "родной",
+          "context": {
+            "en": "**Native** speakers usually speak English very fast.",
+            "ru": "Носители языка обычно говорят по-английски очень быстро."
+          }
+        },
+        {
+          "word": "service",
+          "pos": "n.",
+          "ipa": "/ˈsɜːvɪs/",
+          "translation": "услуга",
+          "context": {
+            "en": "I don't need this **service**.",
+            "ru": "Мне не нужна эта услуга."
+          },
+          "note": "Второе значение — «сервис»."
+        },
+        {
+          "word": "practice",
+          "pos": "n.",
+          "ipa": "/ˈpræktɪs/",
+          "translation": "практика",
+          "context": {
+            "en": "You need more **practice**.",
+            "ru": "Тебе нужно больше практики."
+          }
+        },
+        {
+          "word": "hotel",
+          "pos": "n.",
+          "ipa": "/həʊˈtel/",
+          "translation": "отель",
+          "context": {
+            "en": "She doesn't like this **hotel**.",
+            "ru": "Ей не нравится этот отель."
+          },
+          "note": "Ударение падает на второй слог."
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "feel без возвратного «себя»",
+          "explanation": "Глагол **feel** сам по себе означает «чувствовать себя», поэтому отдельное слово «себя» не переводится.",
+          "examples": [
+            {
+              "en": "I **feel** so happy because I have good results.",
+              "ru": "Я чувствую себя таким счастливым, потому что у меня хорошие результаты."
+            },
+            {
+              "en": "He doesn't **feel** happy.",
+              "ru": "Он не чувствует себя счастливым."
+            }
+          ]
+        },
+        {
+          "title": "Артикль с неисчисляемыми и числительными",
+          "explanation": "С неисчисляемыми (**help, money, time, free time**) и при наличии числительного (**one**) артикль **a** не ставится, а перед исчисляемым существительным в ед. ч. без числительного он обязателен.",
+          "wrong": "He has **problem**. / They need **a money**.",
+          "right": "He has **a problem**. / They need **money**.",
+          "examples": [
+            {
+              "en": "I have **one question**.",
+              "ru": "У меня есть один вопрос."
+            },
+            {
+              "en": "I have **a question**.",
+              "ru": "У меня вопрос."
+            }
+          ]
+        },
+        {
+          "title": "play без предлога",
+          "explanation": "После **play** названия игр и видов спорта идут напрямую, без предлога «в».",
+          "wrong": "I don't want to **play in this game**.",
+          "right": "I don't want to **play this game**.",
+          "examples": [
+            {
+              "en": "I don't want to **play this game**.",
+              "ru": "Я не хочу играть в эту игру."
+            }
+          ]
+        },
+        {
+          "title": "little и a little",
+          "explanation": "**little** означает «мало» (нехватка), а **a little** означает «немного».",
+          "examples": [
+            {
+              "en": "He has **little** free time.",
+              "ru": "У него мало свободного времени."
+            },
+            {
+              "en": "I speak English **a little**.",
+              "ru": "Я говорю по-английски немного."
+            }
+          ]
+        },
+        {
+          "title": "Два значения слова too",
+          "explanation": "В конце предложения **too** переводится как «тоже, также», а перед прилагательным или наречием — как «слишком».",
+          "examples": [
+            {
+              "en": "I like it, **too**.",
+              "ru": "Мне нравится это тоже."
+            },
+            {
+              "en": "I have **too** little free time.",
+              "ru": "У меня слишком мало свободного времени."
+            }
+          ]
+        },
+        {
+          "title": "any в отрицаниях",
+          "explanation": "В отрицательных предложениях для выражения «каких-либо / никаких» используется **any**.",
+          "examples": [
+            {
+              "en": "We don't have **any** questions now.",
+              "ru": "У нас нет каких-либо вопросов сейчас."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "communicate with + sb",
+          "translation": "общаться с кем-то",
+          "example": {
+            "en": "I want to **communicate with** other people.",
+            "ru": "Я хочу общаться с другими людьми."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "talk about / speak about",
+          "translation": "говорить о чём-то",
+          "example": {
+            "en": "We often **talk about** it.",
+            "ru": "Мы часто говорим об этом."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "again and again",
+          "translation": "снова и снова",
+          "example": {
+            "en": "She says it **again and again**.",
+            "ru": "Она говорит это снова и снова."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "a little / a bit / a little bit",
+          "translation": "немного / чуть-чуть / чуточку",
+          "example": {
+            "en": "I can speak English **a little bit**.",
+            "ru": "Я могу чуточку говорить по-английски."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "much better",
+          "translation": "намного лучше",
+          "example": {
+            "en": "I want to speak English **much better**.",
+            "ru": "Я хочу говорить по-английски намного лучше."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "free time / spare time",
+          "translation": "свободное время",
+          "example": {
+            "en": "She doesn't have **free time**.",
+            "ru": "У неё нет свободного времени."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "native speakers",
+          "translation": "носители языка",
+          "example": {
+            "en": "**Native speakers** usually speak English very fast.",
+            "ru": "Носители языка обычно говорят по-английски очень быстро."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "speak fast / speak slowly",
+          "translation": "говорить быстро / говорить медленно",
+          "example": {
+            "en": "**Speak slowly**, please.",
+            "ru": "Говорите медленно, пожалуйста."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "more time / more practice",
+          "translation": "больше времени / больше практики",
+          "example": {
+            "en": "I need **more time**.",
+            "ru": "Мне нужно больше времени."
+          }
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "number": 9,
+      "title": "Present Simple: вопросы с Do",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "вопросы",
+        "do",
+        "устойчивые выражения",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=jLguuGR53Fg",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 9",
+        "duration": "45:39"
+      },
+      "summary": "Девятый урок курса А0 посвящён построению вопросов в Present Simple с глаголом для местоимений I, we, you, they. Разбираются базовая формула с Do, альтернативные и сложные вопросы, вопросы с like и want to, а также употребление any и артиклей.",
+      "rules": [
+        {
+          "title": "Общий и альтернативный вопрос с Do",
+          "note": "Для **I, we, you, they** вопрос с глаголом начинается с **Do**, а в альтернативном вопросе варианты соединяются через **or**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Базовый вопрос",
+                  "parts": [
+                    {
+                      "text": "Do",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "глагол"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство?",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do you understand** it?",
+                      "ru": "Ты понимаешь это?"
+                    },
+                    {
+                      "en": "**Do they buy** it online?",
+                      "ru": "Они покупают это онлайн?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Выбор (или)",
+                  "parts": [
+                    {
+                      "text": "Do",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "or",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1?",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do you work or study**?",
+                      "ru": "Ты работаешь или учишься?"
+                    },
+                    {
+                      "en": "**Do you study or work**?",
+                      "ru": "Ты учишься или работаешь?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Наречия в вопросе: often, usually, really",
+          "note": "Слова **often**, **usually** и **really** ставятся перед основным глаголом.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вопрос с наречием",
+                  "parts": [
+                    {
+                      "text": "Do",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often / usually / really",
+                      "role": "modifier",
+                      "hint": "наречие"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "остальная часть?",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do you often** **go** to the park?",
+                      "ru": "Ты часто ходишь в парк?"
+                    },
+                    {
+                      "en": "**Do you usually** **do** it after work?",
+                      "ru": "Ты обычно делаешь это после работы?"
+                    },
+                    {
+                      "en": "**Do you really** **want** it?",
+                      "ru": "Ты действительно хочешь это?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросы с like и want to",
+          "note": "Говоря о хобби, **Do you like + V-ing** переводится как «ты любишь / тебе нравится»; после **want** перед глаголом ставится **to**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Что стоит после Do you like / want?",
+              "branches": [
+                {
+                  "label": "Существительное или местоимение после like",
+                  "badge": "like + noun",
+                  "formula": "Do you like + объект?",
+                  "example": {
+                    "en": "**Do you like** this weather?",
+                    "ru": "Тебе нравится эта погода?"
+                  }
+                },
+                {
+                  "label": "Глагол после like (хобби, по умолчанию V-ing)",
+                  "badge": "V-ing",
+                  "formula": "Do you like + V-ing?",
+                  "note": "Грамматически возможно также Do you like to + V1.",
+                  "example": {
+                    "en": "**Do you like travelling**?",
+                    "ru": "Ты любишь путешествовать?"
+                  }
+                },
+                {
+                  "label": "Глагол после want",
+                  "badge": "to + V1",
+                  "formula": "Do you (really) want + to + V1?",
+                  "example": {
+                    "en": "**Do you want to go** to the United States?",
+                    "ru": "Ты хочешь поехать в Соединённые Штаты?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные вопросы с Do you know / Do you think",
+          "note": "Первая часть строится как вопрос, а вторая — как обычное утверждение с сохранением **-s** для **it**.",
+          "diagrams": [
+            {
+              "type": "flow",
+              "steps": [
+                {
+                  "label": "Вопросная часть",
+                  "text": "Do you know / Do you think",
+                  "hint": "порядок вопроса",
+                  "role": "aux"
+                },
+                {
+                  "label": "Связка",
+                  "text": "how / why",
+                  "hint": "если нужно",
+                  "role": "particle"
+                },
+                {
+                  "label": "Утвердительная часть",
+                  "text": "Subject + V1 / V-s?",
+                  "hint": "для it добавляем -s",
+                  "role": "verb"
+                }
+              ],
+              "examples": [
+                {
+                  "en": "**Do you know** how **it works**?",
+                  "ru": "Ты знаешь, как это работает?"
+                },
+                {
+                  "en": "**Do you know** why **it happens**?",
+                  "ru": "Ты знаешь, почему это происходит?"
+                },
+                {
+                  "en": "**Do you think** you have good results?",
+                  "ru": "Ты думаешь, у тебя хорошие результаты?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a и any в вопросах с have / feel",
+          "note": "Слово **any** («какие-либо») используется в вопросах перед существительными во множественном числе и неисчисляемыми.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое существительное идёт в вопросе?",
+              "branches": [
+                {
+                  "label": "Исчисляемое в единственном числе",
+                  "badge": "a",
+                  "formula": "Do you have + a + noun?",
+                  "example": {
+                    "en": "**Do you have a** car?",
+                    "ru": "У тебя есть машина?"
+                  }
+                },
+                {
+                  "label": "Неисчисляемое (time, progress)",
+                  "badge": "без артикля / any",
+                  "formula": "Do you have/feel + (any) + noun?",
+                  "example": {
+                    "en": "**Do you have time**?",
+                    "ru": "У тебя есть время?"
+                  }
+                },
+                {
+                  "label": "Множественное число с «какие-либо»",
+                  "badge": "any",
+                  "formula": "Do you have + any + noun-s?",
+                  "example": {
+                    "en": "**Do you have any plans** for tonight?",
+                    "ru": "У тебя есть какие-либо планы на сегодняшний вечер?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "agree",
+          "pos": "v.",
+          "ipa": "/əˈɡriː/",
+          "translation": "соглашаться, быть согласным",
+          "context": {
+            "en": "Do you **agree** with it?",
+            "ru": "Ты согласен с этим?"
+          }
+        },
+        {
+          "word": "correctly",
+          "pos": "adv.",
+          "ipa": "/kəˈrektli/",
+          "translation": "правильно",
+          "context": {
+            "en": "Do I say it **correctly**?",
+            "ru": "Я говорю это правильно?"
+          }
+        },
+        {
+          "word": "support",
+          "pos": "v.",
+          "ipa": "/səˈpɔːt/",
+          "translation": "поддерживать",
+          "note": "Как существительное означает «поддержка».",
+          "context": {
+            "en": "Do they **support** this idea?",
+            "ru": "Они поддерживают эту идею?"
+          }
+        },
+        {
+          "word": "happen",
+          "pos": "v.",
+          "ipa": "/ˈhæpən/",
+          "translation": "происходить, случаться",
+          "context": {
+            "en": "Do you know why it **happens**?",
+            "ru": "Ты знаешь, почему это происходит?"
+          }
+        },
+        {
+          "word": "result",
+          "pos": "n.",
+          "ipa": "/rɪˈzʌlt/",
+          "translation": "результат",
+          "context": {
+            "en": "Do you think you have good **results**?",
+            "ru": "Ты думаешь, у тебя хорошие результаты?"
+          }
+        },
+        {
+          "word": "tonight",
+          "pos": "adv.",
+          "ipa": "/təˈnaɪt/",
+          "translation": "сегодня вечером",
+          "context": {
+            "en": "Do you have any plans for **tonight**?",
+            "ru": "У тебя есть какие-либо планы на сегодняшний вечер?"
+          }
+        },
+        {
+          "word": "progress",
+          "pos": "n.",
+          "ipa": "/ˈprəʊɡres/",
+          "translation": "прогресс",
+          "context": {
+            "en": "Do you feel any **progress**?",
+            "ru": "Ты чувствуешь какой-либо прогресс?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "agree — это глагол",
+          "explanation": "По-русски мы говорим «согласен», но в английском **agree** — глагол, поэтому в вопросе с **you** ставится только **Do**.",
+          "examples": [
+            {
+              "en": "**Do you agree**?",
+              "ru": "Ты согласен?"
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед неисчисляемыми time и progress не ставится",
+          "explanation": "Перед исчисляемыми в ед. ч. (*a brother*, *a sister*, *a car*) артикль **a** обязателен, а перед неисчисляемыми **time** и **progress** он не нужен.",
+          "examples": [
+            {
+              "en": "**Do you have a** brother, and **do you have time**?",
+              "ru": "У тебя есть брат, и есть ли у тебя время?"
+            }
+          ]
+        },
+        {
+          "title": "well с глаголом",
+          "explanation": "Для описания того, как выполняется действие, после глагола используется **well** («хорошо»).",
+          "examples": [
+            {
+              "en": "Do we **do** it **well**?",
+              "ru": "Мы делаем это хорошо?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "agree with it",
+          "translation": "соглашаться с этим",
+          "example": {
+            "en": "Do you **agree with it**?",
+            "ru": "Ты согласен с этим?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "plans for today / tomorrow / tonight",
+          "translation": "планы на сегодня / завтра / сегодняшний вечер",
+          "example": {
+            "en": "Do you have any **plans for today**?",
+            "ru": "У тебя есть какие-либо планы на сегодня?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to the park",
+          "translation": "ходить в парк",
+          "example": {
+            "en": "Do you often **go to the park**?",
+            "ru": "Ты часто ходишь в парк?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to that place",
+          "translation": "ходить в то место",
+          "example": {
+            "en": "Do you often **go to that place**?",
+            "ru": "Ты часто ходишь в то место?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to the United States",
+          "translation": "поехать в Соединённые Штаты",
+          "example": {
+            "en": "Do you want to **go to the United States**?",
+            "ru": "Ты хочешь поехать в Соединённые Штаты?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "read in English",
+          "translation": "читать по-английски",
+          "example": {
+            "en": "Do you **read in English**?",
+            "ru": "Ты читаешь по-английски?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "say it correctly",
+          "translation": "говорить это правильно",
+          "example": {
+            "en": "Do I **say it correctly**?",
+            "ru": "Я говорю это правильно?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "free time",
+          "translation": "свободное время",
+          "example": {
+            "en": "Do you have **free time** now?",
+            "ru": "У тебя есть свободное время сейчас?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "read English books",
+          "translation": "читать английские книги",
+          "example": {
+            "en": "Do you **read English books**?",
+            "ru": "Ты читаешь английские книги?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "after work",
+          "translation": "после работы",
+          "example": {
+            "en": "Do you usually do it **after work**?",
+            "ru": "Ты обычно делаешь это после работы?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "number": 10,
+      "title": "Present Simple: вопросы с Does и сложные конструкции",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "вопросы",
+        "does",
+        "артикли",
+        "сложные предложения",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=vWVdiJduI-Q",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 10",
+        "duration": "37:26"
+      },
+      "summary": "Десятый урок курса А0 посвящён построению вопросов в Present Simple с местоимениями he, she, it через вспомогательный глагол does. Разбираются альтернативные вопросы с or, место наречий really и often, конструкция want to + глагол, артикль a, сложные вопросы с that и устойчивые фразы.",
+      "rules": [
+        {
+          "title": "Вопросы в Present Simple с Does (he / she / it)",
+          "note": "Для **he / she / it** общий вопрос начинается с **Does**, а основной глагол остаётся в начальной форме **V1** без окончания **-s**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор вспомогательного глагола в вопросе",
+              "root": "Какой глагол поставить в начале вопроса?",
+              "branches": [
+                {
+                  "label": "Местоимения I / we / you / they",
+                  "badge": "Do",
+                  "formula": "Do + I / we / you / they + V1?"
+                },
+                {
+                  "label": "Местоимения he / she / it",
+                  "badge": "Does",
+                  "formula": "Does + he / she / it + V1?",
+                  "example": {
+                    "en": "**Does he work**?",
+                    "ru": "Он работает?"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Краткие и расширенные вопросы с Does",
+              "rows": [
+                {
+                  "label": "Краткий вопрос",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does he work**?",
+                      "ru": "Он работает?"
+                    },
+                    {
+                      "en": "**Does she study**?",
+                      "ru": "Она учится?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С дополнением",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does he understand** it?",
+                      "ru": "Он понимает это?"
+                    },
+                    {
+                      "en": "**Does she live** alone?",
+                      "ru": "Она живёт одна?"
+                    },
+                    {
+                      "en": "**Does it cost** thirty dollars?",
+                      "ru": "Это стоит тридцать долларов?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Альтернативные вопросы с союзом or («или»)",
+          "note": "Чтобы спросить о выборе между двумя действиями, между глаголами ставится союз **or**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Выбор (или)",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "вариант 1"
+                    },
+                    {
+                      "text": "or",
+                      "role": "particle",
+                      "hint": "или"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "вариант 2"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does he work or study**?",
+                      "ru": "Он работает или учится?"
+                    },
+                    {
+                      "en": "**Does he study or work**?",
+                      "ru": "Он учится или работает?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Место really и often в вопросах с Does",
+          "note": "Наречия **really** («действительно») и **often** («часто») ставятся сразу после подлежащего перед основным глаголом.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "С really",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier",
+                      "hint": "действительно"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does it really help** you?",
+                      "ru": "Это действительно помогает тебе?"
+                    },
+                    {
+                      "en": "**Does it really interest** you?",
+                      "ru": "Это действительно интересует тебя?"
+                    },
+                    {
+                      "en": "**Does it really motivate** you?",
+                      "ru": "Это действительно мотивирует тебя?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С often",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often",
+                      "role": "modifier",
+                      "hint": "часто"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does he often say** it?",
+                      "ru": "Он часто говорит это?"
+                    },
+                    {
+                      "en": "**Does she often travel**?",
+                      "ru": "Она часто путешествует?"
+                    },
+                    {
+                      "en": "**Does it often happen**?",
+                      "ru": "Это часто происходит?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция want to + глагол в вопросах",
+          "note": "Если после **want** идёт другой глагол, между ними обязательно ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "want to",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "want to",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение / место",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does he want to go** to another place?",
+                      "ru": "Он хочет пойти в другое место?"
+                    },
+                    {
+                      "en": "**Does she want to live** in another country?",
+                      "ru": "Она хочет жить в другой стране?"
+                    },
+                    {
+                      "en": "**Does he want to go** to that party?",
+                      "ru": "Он хочет пойти на ту вечеринку?"
+                    }
+                  ]
+                },
+                {
+                  "label": "really want to",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier"
+                    },
+                    {
+                      "text": "want to",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / место",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does he really want to do** it?",
+                      "ru": "Он действительно хочет сделать это?"
+                    },
+                    {
+                      "en": "**Does she really want to go** to America?",
+                      "ru": "Она действительно хочет поехать в Америку?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a в вопросах",
+          "note": "Перед исчисляемым существительным в единственном числе (например, с **have** или **in**) ставится артикль **a**, если нет слова вроде **that**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор артикля перед существительным в ед. ч.",
+              "root": "Есть ли перед существительным указательное слово?",
+              "branches": [
+                {
+                  "label": "Есть слово that / this («тот / этот»)",
+                  "badge": "без a",
+                  "formula": "in + that + сущ.",
+                  "example": {
+                    "en": "Does he live in **that house**?",
+                    "ru": "Он живёт в том доме?"
+                  }
+                },
+                {
+                  "label": "Нет указательного слова (один из многих)",
+                  "badge": "a",
+                  "formula": "have / in + a + сущ.",
+                  "example": {
+                    "en": "Does she have **a boyfriend**?",
+                    "ru": "У неё есть парень?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные вопросы с союзом that («что»)",
+          "note": "После **that** начинается новая часть предложения, где для **he / she / it** глагол получает **-s** или используется **doesn't**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "С утверждением",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "feel / know",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "hint": "что"
+                    },
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 / V-s",
+                      "role": "verb",
+                      "hint": "-s для he/she/it"
+                    },
+                    {
+                      "text": "дополнение / место",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "Does he feel **that** it really **helps** him?",
+                      "ru": "Он чувствует, что это действительно помогает ему?"
+                    },
+                    {
+                      "en": "Does he know **that** she **lives** there?",
+                      "ru": "Он знает, что она живёт там?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С отрицанием",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "understand",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "hint": "что"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "Does he understand **that it doesn't work**?",
+                      "ru": "Он понимает, что это не работает?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "agree",
+          "pos": "v.",
+          "ipa": "/əˈɡriː/",
+          "translation": "соглашаться",
+          "context": {
+            "en": "Does she **agree**?",
+            "ru": "Она согласна?"
+          }
+        },
+        {
+          "word": "cost",
+          "pos": "v.",
+          "ipa": "/kɒst/",
+          "translation": "стоить",
+          "context": {
+            "en": "Does it **cost** thirty dollars?",
+            "ru": "Это стоит тридцать долларов?"
+          }
+        },
+        {
+          "word": "interest",
+          "pos": "v.",
+          "ipa": "/ˈɪntrəst/",
+          "translation": "интересовать",
+          "context": {
+            "en": "Does it really **interest** you?",
+            "ru": "Это действительно интересует тебя?"
+          },
+          "note": "Также используется как существительное «интерес»."
+        },
+        {
+          "word": "motivate",
+          "pos": "v.",
+          "ipa": "/ˈməʊtɪveɪt/",
+          "translation": "мотивировать",
+          "context": {
+            "en": "Does it really **motivate** you?",
+            "ru": "Это действительно мотивирует тебя?"
+          }
+        },
+        {
+          "word": "alone",
+          "pos": "adv.",
+          "ipa": "/əˈləʊn/",
+          "translation": "один, одна",
+          "context": {
+            "en": "Does she live **alone**?",
+            "ru": "Она живёт одна?"
+          }
+        },
+        {
+          "word": "happen",
+          "pos": "v.",
+          "ipa": "/ˈhæpən/",
+          "translation": "происходить",
+          "context": {
+            "en": "Does it often **happen**?",
+            "ru": "Это часто происходит?"
+          }
+        },
+        {
+          "word": "concert",
+          "pos": "n.",
+          "ipa": "/ˈkɒnsət/",
+          "translation": "концерт",
+          "context": {
+            "en": "Does she want to go to this **concert**?",
+            "ru": "Она хочет пойти на этот концерт?"
+          }
+        },
+        {
+          "word": "another",
+          "pos": "det.",
+          "ipa": "/əˈnʌðə(r)/",
+          "translation": "другой",
+          "context": {
+            "en": "Does she want to live in **another** country?",
+            "ru": "Она хочет жить в другой стране?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "В вопросе с Does к глаголу не добавляется -s",
+          "explanation": "Вспомогательный глагол **Does** уже забирает на себя окончание **-s**, поэтому основной глагол остаётся в начальной форме **V1**.",
+          "wrong": "Does he **works**?",
+          "right": "Does he **work**?",
+          "examples": [
+            {
+              "en": "Does he **understand** it?",
+              "ru": "Он понимает это?"
+            }
+          ]
+        },
+        {
+          "title": "Окончание -s сохраняется во второй части после that",
+          "explanation": "Действие **Does** касается только первой части вопроса; после **that** для **he / she / it** к глаголу добавляется **-s**.",
+          "wrong": "Does he know that she **live** there?",
+          "right": "Does he know that she **lives** there?",
+          "examples": [
+            {
+              "en": "Does he feel that it really **helps** him?",
+              "ru": "Он чувствует, что это действительно помогает ему?"
+            }
+          ]
+        },
+        {
+          "title": "near без предлога «с»",
+          "explanation": "По-русски мы говорим «рядом **с** этим местом», но после **near** никакой предлог не ставится.",
+          "wrong": "Do you live **near with** this place?",
+          "right": "Do you live **near** this place?"
+        },
+        {
+          "title": "listen требует предлога to",
+          "explanation": "Когда после **listen** указывается объект («слушать музыку»), обязательно используется предлог **to**.",
+          "wrong": "Do you often **listen music**?",
+          "right": "Do you often **listen to music**?"
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "listen to music",
+          "translation": "слушать музыку",
+          "example": {
+            "en": "Do you often **listen to music**?",
+            "ru": "Ты часто слушаешь музыку?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "near this place",
+          "translation": "рядом с этим местом (без предлога после near)",
+          "example": {
+            "en": "Do you live **near this place**?",
+            "ru": "Ты живёшь рядом с этим местом?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to this party / that party / this concert / America",
+          "translation": "пойти на эту/ту вечеринку / на этот концерт / поехать в Америку",
+          "example": {
+            "en": "Does she want to **go to this concert**?",
+            "ru": "Она хочет пойти на этот концерт?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "live alone",
+          "translation": "жить одному / жить одной",
+          "example": {
+            "en": "Does she **live alone**?",
+            "ru": "Она живёт одна?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "another place / another city / another country",
+          "translation": "другое место / другой город / другая страна",
+          "example": {
+            "en": "Does he live in **another country**?",
+            "ru": "Он живёт в другой стране?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "I see / understand / know / think / feel that",
+          "translation": "я вижу / понимаю / знаю / думаю / чувствую, что",
+          "example": {
+            "en": "Does he know **that** she lives there?",
+            "ru": "Он знает, что она живёт там?"
+          }
+        }
+      ]
     }
   ]
 }
