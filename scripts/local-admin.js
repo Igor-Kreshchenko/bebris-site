@@ -3,12 +3,25 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const http = require('node:http');
+const { randomUUID } = require('node:crypto');
 
 const ROOT = path.resolve(__dirname, '..');
 const HOST = '127.0.0.1';
 const DEFAULT_PORT = 8001;
 const MAX_BODY_BYTES = 16 * 1024;
 const MAX_BATCH_SIZE = 20;
+const GEMINI_POLL_INTERVAL_MS = 5000;
+const GEMINI_MAX_RUNTIME_MS = 90 * 60 * 1000;
+const jobs = new Map();
+const AGENTIC_VIDEO_MODELS = new Set([
+  'gemini-4-carbon',
+  'gemini-4-neon',
+  'gemini-4-hydrogen',
+  'gemini-4-argon',
+  'gemini-3.8-flash',
+  'gemini-3.6-flash',
+  'gemini-3.5-flash-lite',
+]);
 const YOUTUBE_ID_PATTERN = /^[A-Za-z0-9_-]{11}$/;
 const ROLES = new Set(['subject', 'aux', 'verb', 'object', 'modifier', 'particle', 'condition', 'result', 'other']);
 const LESSON_KEYS = new Set([
@@ -221,14 +234,15 @@ async function readLessons() {
 }
 
 function textFromInteraction(response) {
-  if (typeof response.output_text === 'string') return response.output_text;
-  const parts = [];
-  for (const step of response.steps || []) {
-    for (const content of step.content || []) {
-      if (typeof content.text === 'string') parts.push(content.text);
-    }
+  if (typeof response.output_text === 'string' && response.output_text.trim()) {
+    return response.output_text;
   }
-  if (!parts.length) throw new AdminError('Gemini вернул ответ без JSON-текста.', 502);
+  const steps = Array.isArray(response.steps) ? response.steps : [];
+  const finalOutput = steps.filter((step) => step.type === 'model_output').at(-1);
+  const parts = (finalOutput && Array.isArray(finalOutput.content) ? finalOutput.content : [])
+    .filter((content) => content.type === 'text' && typeof content.text === 'string')
+    .map((content) => content.text);
+  if (!parts.length) throw new AdminError('Gemini завершил обработку без итогового JSON-текста.', 502);
   return parts.join('\n');
 }
 
@@ -236,12 +250,89 @@ function parseLessonResponse(text) {
   const fenced = /^\s*```(?:json)?\s*([\s\S]*?)\s*```\s*$/i.exec(text);
   try {
     return JSON.parse(fenced ? fenced[1] : text);
-  } catch {
-    throw new AdminError('Gemini вернул невалидный JSON. Урок не добавлен.', 422);
+  } catch (error) {
+    throw new AdminError(`Gemini вернул невалидный JSON (${error.message}). Урок не добавлен.`, 422);
   }
 }
 
-async function generateWithGemini(videoUrl, id, number, schema, example) {
+function delay(milliseconds) {
+  return new Promise((resolve) => setTimeout(resolve, milliseconds));
+}
+
+async function geminiRequest(url, options = {}) {
+  let response;
+  try {
+    response = await fetch(url, {
+      ...options,
+      headers: {
+        'x-goog-api-key': GEMINI_API_KEY,
+        'Api-Revision': '2026-05-20',
+        ...options.headers,
+      },
+      signal: AbortSignal.timeout(30000),
+    });
+  } catch (error) {
+    throw new AdminError(`Не удалось подключиться к Gemini API: ${error.message}`, 502);
+  }
+
+  const payload = await response.json().catch(() => null);
+  if (!response.ok) {
+    const message = payload && payload.error && payload.error.message;
+    throw new AdminError(message || `Gemini API вернул HTTP ${response.status}.`, 502);
+  }
+  return payload;
+}
+
+function interactionVideoProgress(interaction) {
+  const steps = Array.isArray(interaction.steps) ? interaction.steps : [];
+  return {
+    requested: steps.filter((step) => step.type === 'processing_call').length,
+    processed: steps.filter((step) => step.type === 'processing_result').length,
+  };
+}
+
+async function waitForInteraction(
+  interaction,
+  { pollIntervalMs = GEMINI_POLL_INTERVAL_MS, onProgress = () => {} } = {}
+) {
+  let current = interaction;
+  const startedAt = Date.now();
+  while (current.status === 'in_progress') {
+    if (Date.now() - startedAt >= GEMINI_MAX_RUNTIME_MS) {
+      throw new AdminError(
+        'Gemini обрабатывает видео дольше 90 минут. Проверьте его статус в Google AI Studio перед повторным запуском.',
+        504
+      );
+    }
+    if (!current.id) throw new AdminError('Gemini не вернул ID фоновой задачи.', 502);
+    await delay(pollIntervalMs);
+    current = await geminiRequest(
+      `https://generativelanguage.googleapis.com/v1beta/interactions/${encodeURIComponent(current.id)}`
+    );
+    const videoProgress = interactionVideoProgress(current);
+    onProgress(
+      'analyzing',
+      videoProgress.processed
+        ? `Gemini изучает видео — обработано фрагментов: ${videoProgress.processed}.`
+        : 'Gemini анализирует видео. Получаю обновление статуса…',
+      videoProgress
+    );
+  }
+
+  if (current.status !== 'completed') {
+    const details = (current.errors || [])
+      .map((error) => typeof error === 'string' ? error : error.message || error.code)
+      .filter(Boolean)
+      .join('; ');
+    throw new AdminError(
+      `Gemini завершил задачу со статусом «${current.status || 'неизвестно'}»${details ? ': ' + details : '.'}`,
+      502
+    );
+  }
+  return current;
+}
+
+async function generateWithGemini(videoUrl, id, number, schema, example, onProgress = () => {}) {
   if (!GEMINI_API_KEY) {
     throw new AdminError('Не задан GEMINI_API_KEY. Добавьте ключ в .env и перезапустите сервер.', 503);
   }
@@ -261,34 +352,33 @@ async function generateWithGemini(videoUrl, id, number, schema, example) {
     `Обработай видео по ссылке: ${videoUrl}`,
   ].join('\n\n');
 
-  let response;
-  try {
-    response = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
-      method: 'POST',
-      headers: {
-        'content-type': 'application/json',
-        'x-goog-api-key': GEMINI_API_KEY,
-      },
-      body: JSON.stringify({
-        model: GEMINI_MODEL,
-        input: [
-          { type: 'text', text: prompt },
-          { type: 'video', uri: videoUrl },
-        ],
-        response_format: { type: 'text', mime_type: 'application/json' },
-      }),
-      signal: AbortSignal.timeout(180000),
-    });
-  } catch (error) {
-    throw new AdminError(`Не удалось подключиться к Gemini API: ${error.message}`, 502);
-  }
-
-  const payload = await response.json().catch(() => null);
-  if (!response.ok) {
-    const message = payload && payload.error && payload.error.message;
-    throw new AdminError(message || `Gemini API вернул HTTP ${response.status}.`, 502);
-  }
-  return parseLessonResponse(textFromInteraction(payload));
+  onProgress('sending', 'Передаю видео и инструкции в Gemini…');
+  const videoInput = { type: 'video', uri: videoUrl };
+  if (AGENTIC_VIDEO_MODELS.has(GEMINI_MODEL)) videoInput.processing = 'agentic';
+  const interaction = await geminiRequest('https://generativelanguage.googleapis.com/v1beta/interactions', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({
+      model: GEMINI_MODEL,
+      input: [
+        { type: 'text', text: prompt },
+        videoInput,
+      ],
+      response_format: { type: 'text', mime_type: 'application/json' },
+      background: true,
+    }),
+  });
+  const videoProgress = interactionVideoProgress(interaction);
+  onProgress(
+    'analyzing',
+    'Видео принято Gemini. Анализирую речь и содержание…',
+    videoProgress
+  );
+  const completed = interaction.status === 'completed'
+    ? interaction
+    : await waitForInteraction(interaction, { onProgress });
+  onProgress('formatting', 'Видео проанализировано. Формирую JSON урока…');
+  return parseLessonResponse(textFromInteraction(completed));
 }
 
 async function atomicWriteLessons(data) {
@@ -303,7 +393,8 @@ async function atomicWriteLessons(data) {
   }
 }
 
-async function generateAndSave(rawUrl) {
+async function generateAndSave(rawUrl, onProgress = () => {}) {
+  onProgress('checking', 'Проверяю ссылку и наличие этого видео в базе…');
   const videoId = extractYoutubeId(rawUrl);
   const videoUrl = `https://www.youtube.com/watch?v=${videoId}`;
   const data = await readLessons();
@@ -322,16 +413,19 @@ async function generateAndSave(rawUrl) {
   if (!example) throw new Error('В lessons.json нет урока-эталона для Gemini.');
 
   const firstNumber = nextLessonNumber(data.lessons);
+  onProgress('preparing', `Подготавливаю урок №${firstNumber} и эталон для Gemini…`);
   const generated = await generateWithGemini(
     videoUrl,
     String(firstNumber).padStart(3, '0'),
     firstNumber,
     schema,
-    example
+    example,
+    onProgress
   );
   generated.id = String(firstNumber).padStart(3, '0');
   generated.number = firstNumber;
   generated.video = { ...generated.video, url: videoUrl };
+  onProgress('validating', 'Проверяю JSON и обязательные поля урока…');
   try {
     validateLesson(generated);
   } catch (error) {
@@ -354,6 +448,7 @@ async function generateAndSave(rawUrl) {
   generated.number = latestNumber;
   latest.lessons.push(generated);
   latest.lessons.sort((a, b) => Number(a.number) - Number(b.number));
+  onProgress('saving', 'Проверка пройдена. Сохраняю урок в lessons.json…');
   await atomicWriteLessons(latest);
   return { id: generated.id, number: generated.number, title: generated.title };
 }
@@ -361,9 +456,57 @@ async function generateAndSave(rawUrl) {
 let generationQueue = Promise.resolve();
 
 function enqueueGeneration(url) {
-  const task = generationQueue.then(() => generateAndSave(url));
+  const job = {
+    id: randomUUID(),
+    state: 'queued',
+    phase: 'queued',
+    message: 'Ожидает начала обработки…',
+    startedAt: Date.now(),
+    updatedAt: Date.now(),
+    videoProgress: null,
+    result: null,
+    error: null,
+  };
+  jobs.set(job.id, job);
+
+  const task = generationQueue.then(async () => {
+    job.state = 'processing';
+    job.phase = 'checking';
+    job.message = 'Начинаю обработку видео…';
+    job.updatedAt = Date.now();
+    try {
+      job.result = await generateAndSave(url, (phase, message, videoProgress) => {
+        job.phase = phase;
+        job.message = message;
+        if (videoProgress) job.videoProgress = videoProgress;
+        job.updatedAt = Date.now();
+      });
+      job.state = 'completed';
+      job.phase = 'completed';
+      job.message = 'Готово: урок добавлен в базу.';
+    } catch (error) {
+      job.state = 'failed';
+      job.phase = 'failed';
+      job.error = error.message;
+      job.message = 'Обработка не завершена.';
+    }
+    job.updatedAt = Date.now();
+  });
   generationQueue = task.then(() => undefined, () => undefined);
-  return task;
+  return job;
+}
+
+function publicJob(job) {
+  return {
+    id: job.id,
+    state: job.state,
+    phase: job.phase,
+    message: job.message,
+    elapsedSeconds: Math.floor((Date.now() - job.startedAt) / 1000),
+    videoProgress: job.videoProgress,
+    result: job.result,
+    error: job.error,
+  };
 }
 
 function adminPage() {
@@ -393,7 +536,12 @@ function adminPage() {
     .queue-head{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;margin:1.8rem 0 .6rem}.queue-head h2{margin:0;font-size:1.1rem}.count{color:var(--muted);font-size:.82rem}
     ol{display:grid;gap:.55rem;margin:0;padding:0;list-style:none}.item{display:flex;gap:.7rem;align-items:flex-start;padding:.8rem .9rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface)}
     .item-status{flex:0 0 auto;color:var(--muted);font-size:.82rem;font-weight:700}.item[data-state=done] .item-status{color:var(--good)}.item[data-state=error] .item-status{color:var(--bad)}
-    .item-body{min-width:0;overflow-wrap:anywhere}.item-title{font-weight:650}.item-detail{color:var(--muted);font-size:.83rem}.item a{color:var(--accent)}
+    .item-body{min-width:0;flex:1;overflow-wrap:anywhere}.item-title{font-weight:650}.item-detail{color:var(--muted);font-size:.83rem}.item a{color:var(--accent)}
+    .item-progress{height:4px;max-width:320px;margin-top:.65rem;overflow:hidden;border-radius:99px;background:var(--line)}.item-progress[hidden]{display:none}
+    .item-progress-bar{display:block;width:35%;height:100%;border-radius:inherit;background:var(--accent);animation:progress-slide 1.4s ease-in-out infinite}
+    .item-timing{display:flex;flex-wrap:wrap;gap:.35rem .7rem;margin-top:.25rem;color:var(--muted);font-size:.76rem}
+    @keyframes progress-slide{from{transform:translateX(-110%)}to{transform:translateX(310%)}}
+    @media(prefers-reduced-motion:reduce){.item-progress-bar{animation:none;transform:none}}
     .back{display:inline-block;margin-top:1.25rem;color:var(--muted);font-size:.88rem;text-decoration:none}.back:hover{color:var(--accent)}
     @media(max-width:480px){header{height:60px;padding-inline:.8rem}.local{font-size:.68rem}main{width:min(100% - 1.2rem,760px)}.card{margin-top:1.4rem;border-radius:1rem}}
   </style>
@@ -403,7 +551,7 @@ function adminPage() {
   <main>
     <div class="eyebrow">Локальная админка</div>
     <h1>Новые уроки — без ручного JSON</h1>
-    <p>Вставьте YouTube-ссылки. Gemini разберёт каждое видео отдельно, проверит формат, и уроки появятся в вашей локальной базе.</p>
+    <p>Вставьте YouTube-ссылки. Gemini разберёт каждое видео отдельно, а здесь будут видны этап обработки и время ожидания.</p>
     <section class="card" aria-labelledby="links-label">
       <label id="links-label" for="links">Ссылки на уроки</label>
       <textarea id="links" placeholder="https://youtu.be/…&#10;https://www.youtube.com/watch?v=…" spellcheck="false"></textarea>
@@ -416,11 +564,154 @@ function adminPage() {
     <a class="back" href="/">← Вернуться к урокам</a>
   </main>
   <script>
-    const input=document.querySelector('#links'),start=document.querySelector('#start'),queue=document.querySelector('#queue'),count=document.querySelector('#count'),apiStatus=document.querySelector('#api-status');
-    function itemFor(url){const li=document.createElement('li');li.className='item';li.dataset.state='pending';const status=document.createElement('span');status.className='item-status';status.textContent='В очереди';const body=document.createElement('div');body.className='item-body';const title=document.createElement('div');title.className='item-title';title.textContent=url;body.append(title);li.append(status,body);return{li,status,body,title};}
-    function tokens(text){return text.split(/[\\s,]+/).map(x=>x.trim()).filter(Boolean);}
-    async function checkStatus(){try{const r=await fetch('/api/status');const data=await r.json();if(!r.ok)throw new Error(data.error||'Не удалось проверить Gemini API');apiStatus.classList.toggle('missing',!data.configured);apiStatus.querySelector('strong').textContent=data.configured?'Gemini API подключён · '+data.model:'Не найден GEMINI_API_KEY';start.disabled=!data.configured;}catch(e){apiStatus.classList.add('missing');apiStatus.querySelector('strong').textContent=e.message;start.disabled=true;}}
-    start.addEventListener('click',async()=>{const urls=tokens(input.value);if(!urls.length)return;if(urls.length>20){apiStatus.classList.add('missing');apiStatus.querySelector('strong').textContent='За один раз можно добавить не более 20 ссылок.';return;}start.disabled=true;queue.replaceChildren();const entries=urls.map(url=>{const entry=itemFor(url);queue.append(entry.li);return entry;});let completed=0;count.textContent='0 / '+entries.length;for(let i=0;i<entries.length;i++){const entry=entries[i];entry.li.dataset.state='working';entry.status.textContent='Обработка';entry.title.textContent='Gemini анализирует видео…';try{const response=await fetch('/api/generate',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:urls[i]})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Не удалось добавить урок.');entry.li.dataset.state='done';entry.status.textContent='Добавлен';entry.title.textContent='Урок '+data.number+' · '+data.title;const link=document.createElement('a');link.href='/#/lesson/'+encodeURIComponent(data.id);link.textContent='Открыть урок';link.className='item-detail';entry.body.append(link);}catch(error){entry.li.dataset.state='error';entry.status.textContent='Ошибка';entry.title.textContent=urls[i];const detail=document.createElement('div');detail.className='item-detail';detail.textContent=error.message;entry.body.append(detail);}completed++;count.textContent=completed+' / '+entries.length;}start.disabled=false;});
+    const input = document.querySelector('#links');
+    const start = document.querySelector('#start');
+    const queue = document.querySelector('#queue');
+    const count = document.querySelector('#count');
+    const apiStatus = document.querySelector('#api-status');
+
+    function itemFor(url) {
+      const li = document.createElement('li');
+      li.className = 'item';
+      li.dataset.state = 'pending';
+      const status = document.createElement('span');
+      status.className = 'item-status';
+      status.textContent = 'В очереди';
+      const body = document.createElement('div');
+      body.className = 'item-body';
+      const title = document.createElement('div');
+      title.className = 'item-title';
+      title.textContent = url;
+      const message = document.createElement('div');
+      message.className = 'item-detail';
+      const timing = document.createElement('div');
+      timing.className = 'item-timing';
+      const elapsed = document.createElement('span');
+      const videoProgress = document.createElement('span');
+      timing.append(elapsed, videoProgress);
+      const progress = document.createElement('div');
+      progress.className = 'item-progress';
+      const progressBar = document.createElement('span');
+      progressBar.className = 'item-progress-bar';
+      progress.append(progressBar);
+      body.append(title, message, timing, progress);
+      li.append(status, body);
+      return { li, status, body, title, message, elapsed, videoProgress, progress };
+    }
+
+    function tokens(text) {
+      return text.split(/[\\s,]+/).map((token) => token.trim()).filter(Boolean);
+    }
+
+    function formatElapsed(seconds) {
+      const minutes = Math.floor(seconds / 60).toString().padStart(2, '0');
+      const remainder = (seconds % 60).toString().padStart(2, '0');
+      return 'Прошло ' + minutes + ':' + remainder;
+    }
+
+    function renderJob(entry, job) {
+      const stateLabels = { queued: 'В очереди', processing: 'В работе', completed: 'Готово', failed: 'Ошибка' };
+      const phaseLabels = {
+        queued: 'Ожидание',
+        checking: 'Проверка',
+        preparing: 'Подготовка',
+        sending: 'Отправка',
+        analyzing: 'Gemini',
+        formatting: 'Формирование',
+        validating: 'Проверка',
+        saving: 'Сохранение',
+        completed: 'Готово',
+        failed: 'Ошибка',
+      };
+      entry.li.dataset.state = { queued: 'pending', processing: 'working', completed: 'done', failed: 'error' }[job.state] || 'working';
+      entry.status.textContent = stateLabels[job.state] || 'В работе';
+      entry.message.textContent = job.message;
+      entry.elapsed.textContent = formatElapsed(job.elapsedSeconds);
+      const progress = job.videoProgress;
+      entry.videoProgress.textContent = progress && progress.processed
+        ? 'Фрагментов обработано: ' + progress.processed + (progress.requested ? ' / ' + progress.requested : '')
+        : (phaseLabels[job.phase] || '');
+      entry.progress.hidden = job.state === 'completed' || job.state === 'failed';
+    }
+
+    async function checkStatus() {
+      try {
+        const response = await fetch('/api/status');
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || 'Не удалось проверить Gemini API');
+        apiStatus.classList.toggle('missing', !data.configured);
+        apiStatus.querySelector('strong').textContent = data.configured
+          ? 'Gemini API подключён · ' + data.model
+          : 'Не найден GEMINI_API_KEY';
+        start.disabled = !data.configured;
+      } catch (error) {
+        apiStatus.classList.add('missing');
+        apiStatus.querySelector('strong').textContent = error.message;
+        start.disabled = true;
+      }
+    }
+
+    async function waitForJob(jobId, entry) {
+      while (true) {
+        const response = await fetch('/api/jobs/' + encodeURIComponent(jobId));
+        const job = await response.json();
+        if (!response.ok) throw new Error(job.error || 'Не удалось получить состояние задачи.');
+        renderJob(entry, job);
+        if (job.state === 'completed') return job.result;
+        if (job.state === 'failed') throw new Error(job.error || 'Gemini не смог обработать видео.');
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }
+    }
+
+    start.addEventListener('click', async () => {
+      const urls = tokens(input.value);
+      if (!urls.length) return;
+      if (urls.length > 20) {
+        apiStatus.classList.add('missing');
+        apiStatus.querySelector('strong').textContent = 'За один раз можно добавить не более 20 ссылок.';
+        return;
+      }
+
+      start.disabled = true;
+      queue.replaceChildren();
+      const entries = urls.map((url) => {
+        const entry = itemFor(url);
+        queue.append(entry.li);
+        return entry;
+      });
+      let completed = 0;
+      count.textContent = '0 / ' + entries.length;
+
+      for (let index = 0; index < entries.length; index++) {
+        const entry = entries[index];
+        try {
+          const response = await fetch('/api/generate', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ url: urls[index] }),
+          });
+          const job = await response.json();
+          if (!response.ok) throw new Error(job.error || 'Не удалось запустить обработку.');
+          const lesson = await waitForJob(job.jobId, entry);
+          entry.title.textContent = 'Урок ' + lesson.number + ' · ' + lesson.title;
+          entry.message.textContent = 'Проверен и сохранён в lessons.json.';
+          const link = document.createElement('a');
+          link.href = '/#/lesson/' + encodeURIComponent(lesson.id);
+          link.textContent = 'Открыть урок';
+          link.className = 'item-detail';
+          entry.body.append(link);
+        } catch (error) {
+          entry.li.dataset.state = 'error';
+          entry.status.textContent = 'Ошибка';
+          entry.message.textContent = error.message;
+          entry.progress.hidden = true;
+        }
+        completed++;
+        count.textContent = completed + ' / ' + entries.length;
+      }
+      start.disabled = false;
+    });
+
     checkStatus();
   </script>
 </body>
@@ -464,6 +755,11 @@ function createServer(port) {
     ['/index.html', ['index.html', 'text/html; charset=utf-8']],
     ['/styles.css', ['styles.css', 'text/css; charset=utf-8']],
     ['/js/app.js', ['js/app.js', 'text/javascript; charset=utf-8']],
+    ['/site.webmanifest', ['site.webmanifest', 'application/manifest+json; charset=utf-8']],
+    ['/assets/app-icon.svg', ['assets/app-icon.svg', 'image/svg+xml']],
+    ['/assets/icon-192.png', ['assets/icon-192.png', 'image/png']],
+    ['/assets/icon-512.png', ['assets/icon-512.png', 'image/png']],
+    ['/assets/apple-touch-icon.png', ['assets/apple-touch-icon.png', 'image/png']],
     ['/data/lessons.json', ['data/lessons.json', 'application/json; charset=utf-8']],
     ['/data/SCHEMA.md', ['data/SCHEMA.md', 'text/markdown; charset=utf-8']],
   ]);
@@ -499,6 +795,17 @@ function createServer(port) {
       return;
     }
 
+    const jobMatch = /^\/api\/jobs\/([0-9a-f-]+)$/.exec(pathname);
+    if (request.method === 'GET' && jobMatch) {
+      const job = jobs.get(jobMatch[1]);
+      if (!job) {
+        sendJson(response, 404, { error: 'Задача обработки не найдена.' });
+        return;
+      }
+      sendJson(response, 200, publicJob(job));
+      return;
+    }
+
     if (request.method === 'POST' && pathname === '/api/generate') {
       if (request.headers.origin && request.headers.origin !== origin) {
         sendJson(response, 403, { error: 'Источник запроса не разрешён.' });
@@ -508,8 +815,12 @@ function createServer(port) {
         const body = await readJsonRequest(request);
         const url = body && body.url;
         if (typeof url !== 'string') throw new AdminError('Передайте одну ссылку YouTube в поле url.');
-        const lesson = await enqueueGeneration(url);
-        sendJson(response, 200, lesson);
+        if (!GEMINI_API_KEY) {
+          throw new AdminError('Не задан GEMINI_API_KEY. Добавьте ключ в .env и перезапустите сервер.', 503);
+        }
+        extractYoutubeId(url);
+        const job = enqueueGeneration(url);
+        sendJson(response, 202, { jobId: job.id });
       } catch (error) {
         const status = error instanceof AdminError ? error.status : 500;
         if (status >= 500) console.error('Ошибка локальной админки:', error.message);
@@ -562,5 +873,8 @@ module.exports = {
   createServer,
   extractYoutubeId,
   nextLessonNumber,
+  parseLessonResponse,
+  textFromInteraction,
   validateLesson,
+  waitForInteraction,
 };

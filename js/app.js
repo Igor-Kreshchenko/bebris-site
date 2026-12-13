@@ -130,19 +130,27 @@
     );
   }
 
-  /* ---------- Роутинг: #/lesson/<id> ---------- */
+  /* ---------- Роутинг: главная и #/lesson/<id> ---------- */
 
   function route() {
     const m = location.hash.match(/^#\/lesson\/(.+)$/);
-    let id = m ? decodeURIComponent(m[1]) : null;
-
-    if (!id || !state.byId.has(id)) {
-      id = state.lessons[0] && state.lessons[0].id;
-      if (!id) {
-        $('#view').replaceChildren(h('p', { class: 'muted' }, 'В lessons.json пока нет уроков.'));
-        return;
+    let id = null;
+    if (m) {
+      try {
+        id = decodeURIComponent(m[1]);
+      } catch {
+        id = null;
       }
-      history.replaceState(null, '', '#/lesson/' + encodeURIComponent(id));
+    }
+
+    if (!location.hash || location.hash === '#/' || location.hash === '#/home') {
+      renderHome();
+      return;
+    }
+    if (!id || !state.byId.has(id)) {
+      history.replaceState(null, '', '#/');
+      renderHome();
+      return;
     }
 
     state.currentId = id;
@@ -164,6 +172,92 @@
     } else {
       window.scrollTo(0, 0);
     }
+  }
+
+  function renderHome() {
+    state.currentId = null;
+    state.pendingAnchor = null;
+    document.title = 'English Lessons — английский по шагам';
+    document.querySelectorAll('#lesson-list a[aria-current]').forEach((a) => a.removeAttribute('aria-current'));
+    closeSidebar();
+
+    const first = state.lessons[0];
+    const recent = state.lessons.slice(-3).reverse();
+    const topics = new Set(state.lessons.map((lesson) => lesson.topic).filter(Boolean));
+    const vocabularyCount = state.lessons.reduce((count, lesson) => count + (lesson.vocabulary || []).length, 0);
+
+    $('#view').replaceChildren(
+      h('div', { class: 'home' },
+        h('section', { class: 'home-hero', 'aria-labelledby': 'home-title' },
+          h('div', { class: 'home-copy' },
+            h('p', { class: 'home-eyebrow' }, 'Понятный английский — шаг за шагом'),
+            h('h1', { id: 'home-title' }, 'Английская грамматика без хаоса'),
+            h('p', { class: 'home-lead' },
+              'Разбирайте правила на наглядных схемах, закрепляйте их примерами из видео и находите нужное через поиск.'),
+            h('div', { class: 'home-actions' },
+              first && h('a', { class: 'btn primary', href: '#/lesson/' + encodeURIComponent(first.id) },
+                `Начать с урока ${first.number} →`),
+              h('button', {
+                class: 'btn home-search-btn',
+                type: 'button',
+                onclick: () => { $('#search').focus(); },
+              }, 'Найти тему')),
+          ),
+          h('div', { class: 'home-visual', 'aria-hidden': 'true' },
+            h('div', { class: 'home-visual-label' }, 'СОБЕРИ ПРЕДЛОЖЕНИЕ'),
+            h('div', { class: 'home-formula' },
+              h('span', { class: 'home-token subject' }, 'КТО?'),
+              h('span', { class: 'home-plus' }, '+'),
+              h('span', { class: 'home-token verb' }, 'ДЕЙСТВИЕ'),
+              h('span', { class: 'home-plus' }, '+'),
+              h('span', { class: 'home-token object' }, 'ЧТО?')),
+            h('div', { class: 'home-visual-example' }, 'I learn English every day.'),
+            h('div', { class: 'home-visual-caption' }, 'простые схемы · живые примеры')),
+          h('div', { class: 'home-stats', 'aria-label': 'О курсе' },
+            h('div', { class: 'home-stat' },
+              h('strong', null, String(state.lessons.length)),
+              h('span', null, 'уроков')),
+            h('div', { class: 'home-stat' },
+              h('strong', null, String(topics.size)),
+              h('span', null, 'тем')),
+            h('div', { class: 'home-stat' },
+              h('strong', null, String(vocabularyCount)),
+              h('span', null, 'слов и выражений')))),
+        h('section', { class: 'home-lessons', 'aria-labelledby': 'home-lessons-title' },
+          h('div', { class: 'home-section-head' },
+            h('div', null,
+              h('p', { class: 'home-eyebrow' }, 'Программа курса'),
+              h('h2', { id: 'home-lessons-title' }, 'Последние уроки')),
+            h('p', { class: 'home-section-hint' }, 'Выберите урок или начните с самого первого')),
+          recent.length
+            ? h('div', { class: 'home-lesson-grid' },
+                recent.map((lesson) =>
+                  h('a', {
+                    class: 'home-lesson-card',
+                    href: '#/lesson/' + encodeURIComponent(lesson.id),
+                    'aria-label': `Урок ${lesson.number}: ${lesson.title}`,
+                  },
+                  h('span', { class: 'home-lesson-number' }, String(lesson.number).padStart(2, '0')),
+                  h('span', { class: 'home-lesson-topic' }, lesson.topic || 'Урок английского'),
+                  h('span', { class: 'home-lesson-title' }, lesson.title),
+                  h('span', { class: 'home-lesson-arrow', 'aria-hidden': 'true' }, '↗')))
+              )
+            : h('p', { class: 'muted' }, 'Уроки скоро появятся.')),
+        h('section', { class: 'home-benefits', 'aria-label': 'Как устроены уроки' },
+          h('article', { class: 'home-benefit' },
+            h('span', { class: 'home-benefit-icon', 'aria-hidden': 'true' }, '01'),
+            h('h3', null, 'Сначала структура'),
+            h('p', null, 'Правила показаны формулами и схемами, а не длинными объяснениями.')),
+          h('article', { class: 'home-benefit' },
+            h('span', { class: 'home-benefit-icon', 'aria-hidden': 'true' }, '02'),
+            h('h3', null, 'Затем примеры'),
+            h('p', null, 'Английские фразы с переводом помогают увидеть правило в контексте.')),
+          h('article', { class: 'home-benefit' },
+            h('span', { class: 'home-benefit-icon', 'aria-hidden': 'true' }, '03'),
+            h('h3', null, 'Нужное — через поиск'),
+            h('p', null, 'Ищите по слову, правилу, тегу или номеру урока в строке сверху.'))))
+    );
+    window.scrollTo(0, 0);
   }
 
   function scrollToAnchor(anchor) {
@@ -190,6 +284,7 @@
   }
 
   function step(delta) {
+    if (!state.currentId || location.hash !== '#/lesson/' + encodeURIComponent(state.currentId)) return;
     const i = state.lessons.findIndex((l) => l.id === state.currentId);
     const target = state.lessons[i + delta];
     if (target) location.hash = '#/lesson/' + encodeURIComponent(target.id);
@@ -635,6 +730,11 @@
 
     document.addEventListener('click', (e) => {
       if (!e.target.closest('.search')) hideResults();
+    });
+
+    $('.brand').addEventListener('click', (e) => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      state.currentId = null;
     });
 
     window.addEventListener('hashchange', route);

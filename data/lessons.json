@@ -4789,6 +4789,1063 @@
           }
         }
       ]
+    },
+    {
+      "id": "011",
+      "number": 11,
+      "title": "Present Simple: смешанная практика вопросов (Do / Does)",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "вопросы",
+        "do и does",
+        "артикли",
+        "инфинитив",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=2K30u8hGee4",
+        "title": "Английский язык по плейлистам. A0_Beginner. Урок 11",
+        "duration": "39:58"
+      },
+      "summary": "Урок посвящён смешанной практике вопросов в Present Simple с **do** и **does**. Разбираются место наречий, выбор артиклей, местоимение **any**, указательные местоимения **this/that/these/those**, а также сложные вопросы с инфинитивом и **can**.",
+      "rules": [
+        {
+          "title": "Вопросы в Present Simple: Do и Does",
+          "note": "Выбор вспомогательного глагола зависит от подлежащего; основной глагол всегда остаётся в начальной форме.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I / we / you / they",
+                  "parts": [
+                    {
+                      "text": "Do",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без изменений"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true,
+                      "op": ""
+                    },
+                    {
+                      "text": "?",
+                      "role": "particle",
+                      "op": ""
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do you know** these people?",
+                      "ru": "Ты знаешь этих людей?"
+                    },
+                    {
+                      "en": "**Do you learn** English online?",
+                      "ru": "Ты учишь английский онлайн?"
+                    }
+                  ]
+                },
+                {
+                  "label": "he / she / it",
+                  "parts": [
+                    {
+                      "text": "Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true,
+                      "op": ""
+                    },
+                    {
+                      "text": "?",
+                      "role": "particle",
+                      "op": ""
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Does she live** in that house?",
+                      "ru": "Она живёт в том доме?"
+                    },
+                    {
+                      "en": "**Does it work** better?",
+                      "ru": "Это работает лучше?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Наречия частоты в вопросах",
+          "note": "Наречия **often**, **sometimes** и **usually** ставятся после подлежащего перед основным глаголом.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вопрос с наречием",
+                  "parts": [
+                    {
+                      "text": "Do / Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often / sometimes / usually",
+                      "role": "modifier",
+                      "hint": "наречие"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true,
+                      "op": ""
+                    },
+                    {
+                      "text": "?",
+                      "role": "particle",
+                      "op": ""
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do you sometimes** call her?",
+                      "ru": "Ты иногда звонишь ей?"
+                    },
+                    {
+                      "en": "**Does he often** visit you?",
+                      "ru": "Он часто посещает тебя?"
+                    },
+                    {
+                      "en": "**Do you usually** come home late?",
+                      "ru": "Ты обычно приходишь домой поздно?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикли в вопросах с see, have и неисчисляемыми",
+          "note": "С исчисляемым существительным в единственном числе по умолчанию ставится **a/an**, а с неисчисляемыми (например, **seafood**) артикль не нужен.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой артикль выбрать перед существительным?",
+              "branches": [
+                {
+                  "label": "Исчисляемое в ед. ч. в конструкциях с see / have (по умолчанию)",
+                  "badge": "a / an",
+                  "formula": "see / have + a/an + существительное",
+                  "example": {
+                    "en": "Do you see **a hotel**?",
+                    "ru": "Ты видишь отель?"
+                  }
+                },
+                {
+                  "label": "Конкретный предмет в значении «этот»",
+                  "badge": "the",
+                  "formula": "see + the + существительное",
+                  "example": {
+                    "en": "Do you see **the hotel**?",
+                    "ru": "Ты видишь этот отель?"
+                  }
+                },
+                {
+                  "label": "Неисчисляемое существительное (food, seafood)",
+                  "badge": "без артикля",
+                  "formula": "глагол + seafood / food",
+                  "example": {
+                    "en": "Do you like **seafood**?",
+                    "ru": "Тебе нравятся морепродукты?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Указательные местоимения и any в вопросах",
+          "note": "В вопросах для значения «какие-либо» используется **any**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Выбор указательного местоимения",
+              "branches": [
+                {
+                  "label": "Единственное число",
+                  "badge": "ед. ч.",
+                  "children": [
+                    {
+                      "label": "Этот (рядом)",
+                      "badge": "this",
+                      "example": {
+                        "en": "Do you see **this man**?",
+                        "ru": "Ты видишь этого мужчину?"
+                      }
+                    },
+                    {
+                      "label": "Тот (дальше)",
+                      "badge": "that",
+                      "example": {
+                        "en": "Does he know **that person**?",
+                        "ru": "Он знает того человека?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "Множественное число",
+                  "badge": "мн. ч.",
+                  "children": [
+                    {
+                      "label": "Эти",
+                      "badge": "these",
+                      "example": {
+                        "en": "Does she see **these people**?",
+                        "ru": "Она видит этих людей?"
+                      }
+                    },
+                    {
+                      "label": "Те",
+                      "badge": "those",
+                      "example": {
+                        "en": "Do you see **those people**?",
+                        "ru": "Ты видишь тех людей?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные вопросы: инфинитив, can и придаточная часть",
+          "note": "Если во второй части вопроса нет подлежащего, используется инфинитив **to + V1**; если есть подлежащее, сохраняется прямой порядок слов.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как построить вторую часть сложного вопроса?",
+              "branches": [
+                {
+                  "label": "Нет подлежащего («что делать / сделать?»)",
+                  "badge": "to + V1",
+                  "formula": "Do/Does + Subject + V1 + where/how + to + V1",
+                  "example": {
+                    "en": "Do you know **where to buy** it?",
+                    "ru": "Ты знаешь, где купить это?"
+                  }
+                },
+                {
+                  "label": "Есть модальный глагол can (без частицы to)",
+                  "badge": "can + V1",
+                  "formula": "Do/Does + Subject + V1 + how + Subject + can + V1",
+                  "example": {
+                    "en": "Do you know **how we can get** to that place?",
+                    "ru": "Ты знаешь, как мы можем добраться до того места?"
+                  }
+                },
+                {
+                  "label": "Есть подлежащее it в Present Simple (глагол с -s)",
+                  "badge": "it + Vs",
+                  "formula": "Do/Does + Subject + V1 + why/how + it + Vs",
+                  "example": {
+                    "en": "Do you understand **why it happens**?",
+                    "ru": "Ты понимаешь, почему это происходит?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "seafood",
+          "pos": "n.",
+          "ipa": "/ˈsiːfuːd/",
+          "translation": "морепродукты",
+          "context": {
+            "en": "Do you like **seafood**?",
+            "ru": "Тебе нравятся морепродукты?"
+          },
+          "note": "Неисчисляемое существительное, используется без артикля a."
+        },
+        {
+          "word": "recommend",
+          "pos": "v.",
+          "ipa": "/ˌrekəˈmend/",
+          "translation": "рекомендовать",
+          "context": {
+            "en": "Do you **recommend** this book?",
+            "ru": "Ты рекомендуешь эту книгу?"
+          },
+          "note": "Ударение падает на последний слог."
+        },
+        {
+          "word": "discuss",
+          "pos": "v.",
+          "ipa": "/dɪˈskʌs/",
+          "translation": "обсуждать",
+          "context": {
+            "en": "Do you often **discuss** these things?",
+            "ru": "Вы часто обсуждаете эти вещи?"
+          }
+        },
+        {
+          "word": "channel",
+          "pos": "n.",
+          "ipa": "/ˈtʃænl/",
+          "translation": "канал",
+          "context": {
+            "en": "Does he recommend this **channel**?",
+            "ru": "Он рекомендует этот канал?"
+          }
+        },
+        {
+          "word": "course",
+          "pos": "n.",
+          "ipa": "/kɔːs/",
+          "translation": "курс",
+          "context": {
+            "en": "Do you recommend this **course**?",
+            "ru": "Ты рекомендуешь этот курс?"
+          }
+        },
+        {
+          "word": "airport",
+          "pos": "n.",
+          "ipa": "/ˈeəpɔːt/",
+          "translation": "аэропорт",
+          "context": {
+            "en": "Do you know how I can get to the **airport**?",
+            "ru": "Ты знаешь, как я могу добраться до аэропорта?"
+          }
+        },
+        {
+          "word": "pet",
+          "pos": "n.",
+          "translation": "домашнее животное",
+          "context": {
+            "en": "Do you have any **pets**?",
+            "ru": "У тебя есть какие-либо домашние животные?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Окончание -s не ставится после does",
+          "explanation": "После **does** основной глагол используется в начальной форме без **-s** (в том числе **have**, а не **has**).",
+          "wrong": "Does he **has** a car?",
+          "right": "Does he **have** a car?",
+          "examples": [
+            {
+              "en": "**Does he have** any ideas?",
+              "ru": "У него есть какие-либо идеи?"
+            }
+          ]
+        },
+        {
+          "title": "После can не ставится частица to",
+          "explanation": "После модального глагола **can** глагол идёт напрямую без **to**.",
+          "wrong": "Do you know how we can **to get** there?",
+          "right": "Do you know how we can **get** there?",
+          "examples": [
+            {
+              "en": "Do you know how I **can get** to the airport?",
+              "ru": "Ты знаешь, как я могу добраться до аэропорта?"
+            }
+          ]
+        },
+        {
+          "title": "come home без предлога to",
+          "explanation": "Устойчивая фраза «приходить домой» строится без предлога.",
+          "wrong": "Do you usually **come to home** late?",
+          "right": "Do you usually **come home** late?",
+          "examples": [
+            {
+              "en": "Does she **come home** early?",
+              "ru": "Она приходит домой рано?"
+            }
+          ]
+        },
+        {
+          "title": "Произношение the перед гласным звуком",
+          "explanation": "Перед словом на гласный звук (например, **airport**) артикль **the** произносится как «зи».",
+          "examples": [
+            {
+              "en": "Do you know how I can get to **the airport**?",
+              "ru": "Ты знаешь, как я могу добраться до аэропорта?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "expression",
+          "phrase": "work from home",
+          "translation": "работать из дома",
+          "example": {
+            "en": "Do you **work from home**?",
+            "ru": "Ты работаешь из дома?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "work at home",
+          "translation": "работать дома",
+          "example": {
+            "en": "Does he **work at home**?",
+            "ru": "Он работает дома?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "have a job",
+          "translation": "иметь работу (оплачиваемую)",
+          "example": {
+            "en": "Do you **have a job**?",
+            "ru": "У тебя есть работа?"
+          },
+          "note": "Со словом job в единственном числе обязательно ставится артикль a."
+        },
+        {
+          "kind": "preposition",
+          "phrase": "think about",
+          "translation": "думать о",
+          "example": {
+            "en": "Do you often **think about** it?",
+            "ru": "Ты часто думаешь об этом?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "talk about",
+          "translation": "говорить о",
+          "example": {
+            "en": "Do you often **talk about** it?",
+            "ru": "Вы часто говорите об этом?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "come home",
+          "translation": "приходить домой (без предлога)",
+          "example": {
+            "en": "Do you usually **come home** late?",
+            "ru": "Ты обычно приходишь домой поздно?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "get here / get there",
+          "translation": "добраться сюда / добраться туда",
+          "example": {
+            "en": "Do you know how **to get there**?",
+            "ru": "Ты знаешь, как добраться туда?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "get to + место",
+          "translation": "добраться до какого-либо места",
+          "example": {
+            "en": "Do you know how to **get to this place**?",
+            "ru": "Ты знаешь, как добраться до этого места?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "any + существительное",
+          "translation": "какие-либо (в вопросах)",
+          "example": {
+            "en": "Does he have **any ideas**?",
+            "ru": "У него есть какие-либо идеи?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "number": 12,
+      "title": "Present Simple: специальные вопросы и вопросительные конструкции",
+      "topic": "Грамматика: Present Simple",
+      "tags": [
+        "present simple",
+        "специальный вопрос",
+        "вопросительные слова",
+        "порядок слов",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=1Nwp7mAemxQ",
+        "title": "Английский язык по плейлистам. Практический курс по приложению English Galaxy. A0. Урок 12",
+        "duration": "39:23"
+      },
+      "summary": "Урок посвящён построению специальных вопросов в Present Simple с вопросительными словами и конструкциями. Разбираются порядок слов, выбор вспомогательного глагола do или does, место наречия usually и устойчивые выражения с предлогами.",
+      "rules": [
+        {
+          "title": "Специальный вопрос в Present Simple",
+          "note": "На первом месте ставится вопросительное слово или конструкция, затем **do** или **does**, подлежащее и начальная форма глагола.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "title": "Универсальная формула специального вопроса",
+              "rows": [
+                {
+                  "label": "С I / we / you / they",
+                  "parts": [
+                    {
+                      "text": "Wh-word / конструкция",
+                      "role": "particle",
+                      "hint": "вопрос"
+                    },
+                    {
+                      "text": "do",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "I / we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Where do** you **live**?",
+                      "ru": "Где ты живёшь?"
+                    },
+                    {
+                      "en": "**How do** they **explain** it?",
+                      "ru": "Как они объясняют это?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С he / she / it",
+                  "parts": [
+                    {
+                      "text": "Wh-word / конструкция",
+                      "role": "particle",
+                      "hint": "вопрос"
+                    },
+                    {
+                      "text": "does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Where does** she **live**?",
+                      "ru": "Где она живёт?"
+                    },
+                    {
+                      "en": "**How does** it **work**?",
+                      "ru": "Как это работает?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Повторение: общий вопрос (ответ Yes / No)",
+              "rows": [
+                {
+                  "label": "Общий вопрос",
+                  "parts": [
+                    {
+                      "text": "Do / Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do** you **have** time now?",
+                      "ru": "У тебя есть сейчас время?"
+                    },
+                    {
+                      "en": "**Does** she **live** in America?",
+                      "ru": "Она живёт в Америке?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросительные слова и конструкции",
+          "note": "Вопросительная конструкция состоит из двух и более слов и целиком ставится перед **do** или **does**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Основные вопросительные слова и конструкции",
+              "root": "Что ставим в начало вопроса?",
+              "branches": [
+                {
+                  "label": "Вопросительные слова (одно слово)",
+                  "children": [
+                    {
+                      "label": "что / какой",
+                      "badge": "What",
+                      "formula": "What + do / does + Subject + V1",
+                      "example": {
+                        "en": "**What does** he **recommend**?",
+                        "ru": "Что он рекомендует?"
+                      }
+                    },
+                    {
+                      "label": "где / куда",
+                      "badge": "Where",
+                      "formula": "Where + do / does + Subject + V1",
+                      "example": {
+                        "en": "**Where does** she **study**?",
+                        "ru": "Где она учится?"
+                      }
+                    },
+                    {
+                      "label": "почему / зачем",
+                      "badge": "Why",
+                      "formula": "Why + do / does + Subject + V1",
+                      "example": {
+                        "en": "**Why do** you **learn** English?",
+                        "ru": "Почему ты изучаешь английский?"
+                      }
+                    },
+                    {
+                      "label": "как",
+                      "badge": "How",
+                      "formula": "How + do / does + Subject + V1",
+                      "example": {
+                        "en": "**How do** you **feel**?",
+                        "ru": "Как ты себя чувствуешь?"
+                      }
+                    },
+                    {
+                      "label": "когда",
+                      "badge": "When",
+                      "formula": "When + do / does + Subject + V1",
+                      "example": {
+                        "en": "**When does** it **happen**?",
+                        "ru": "Когда это происходит?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "Вопросительные конструкции (два и более слов)",
+                  "children": [
+                    {
+                      "label": "сколько (как много)",
+                      "badge": "How much",
+                      "formula": "How much + do / does + Subject + V1",
+                      "example": {
+                        "en": "**How much does** it **cost**?",
+                        "ru": "Сколько это стоит?"
+                      }
+                    },
+                    {
+                      "label": "во сколько",
+                      "badge": "What time",
+                      "formula": "What time + do / does + Subject + V1",
+                      "example": {
+                        "en": "**What time do** you **come** home?",
+                        "ru": "Во сколько ты приходишь домой?"
+                      }
+                    },
+                    {
+                      "label": "как часто / как регулярно",
+                      "badge": "How often / How regularly",
+                      "formula": "How often / How regularly + do / does + Subject + V1",
+                      "example": {
+                        "en": "**How often do** you **go** there?",
+                        "ru": "Как часто ты ходишь туда?"
+                      }
+                    },
+                    {
+                      "label": "какие (какой / какая) + существительное",
+                      "badge": "What + noun",
+                      "formula": "What + noun + do / does + Subject + V1",
+                      "example": {
+                        "en": "**What countries do** you **want** to visit?",
+                        "ru": "Какие страны ты хочешь посетить?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Наречие usually и связка want to + V1 в вопросах",
+          "note": "Слово **usually** ставится между подлежащим и основным глаголом, а два глагола после **want** соединяются частицей **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "title": "Место usually в специальном вопросе",
+              "rows": [
+                {
+                  "label": "С usually",
+                  "parts": [
+                    {
+                      "text": "Wh-word",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "do / does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "usually",
+                      "role": "modifier",
+                      "hint": "перед глаголом"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "остальная часть",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "What **do** you **usually do** in your free time?",
+                      "ru": "Что ты обычно делаешь в своё свободное время?"
+                    },
+                    {
+                      "en": "What **does** she **usually say**?",
+                      "ru": "Что она обычно говорит?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Специальный вопрос с want to + V1",
+              "rows": [
+                {
+                  "label": "Два глагола",
+                  "parts": [
+                    {
+                      "text": "Wh-word / конструкция",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "do / does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "want",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "What **do** you **want to say**?",
+                      "ru": "Что ты хочешь сказать?"
+                    },
+                    {
+                      "en": "Where **do** you **want to go**?",
+                      "ru": "Куда ты хочешь пойти?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "explain",
+          "pos": "v.",
+          "ipa": "/ɪkˈspleɪn/",
+          "translation": "объяснять",
+          "context": {
+            "en": "How do they **explain** it?",
+            "ru": "Как они объясняют это?"
+          }
+        },
+        {
+          "word": "recommend",
+          "pos": "v.",
+          "ipa": "/ˌrekəˈmend/",
+          "translation": "рекомендовать",
+          "context": {
+            "en": "What does he **recommend**?",
+            "ru": "Что он рекомендует?"
+          }
+        },
+        {
+          "word": "happen",
+          "pos": "v.",
+          "ipa": "/ˈhæpən/",
+          "translation": "происходить",
+          "context": {
+            "en": "When does it usually **happen**?",
+            "ru": "Когда это обычно происходит?"
+          }
+        },
+        {
+          "word": "cost",
+          "pos": "v.",
+          "ipa": "/kɒst/",
+          "translation": "стоить",
+          "context": {
+            "en": "How much does it **cost**?",
+            "ru": "Сколько это стоит?"
+          }
+        },
+        {
+          "word": "regularly",
+          "pos": "adv.",
+          "ipa": "/ˈreɡjələli/",
+          "translation": "регулярно",
+          "context": {
+            "en": "How **regularly** do you do it?",
+            "ru": "Как регулярно ты это делаешь?"
+          }
+        },
+        {
+          "word": "train",
+          "pos": "v.",
+          "ipa": "/treɪn/",
+          "translation": "тренироваться",
+          "context": {
+            "en": "How regularly do you **train**?",
+            "ru": "Как регулярно ты тренируешься?"
+          },
+          "note": "Как существительное также переводится «поезд»."
+        },
+        {
+          "word": "visit",
+          "pos": "v.",
+          "ipa": "/ˈvɪzɪt/",
+          "translation": "посещать",
+          "context": {
+            "en": "What cities does he want to **visit**?",
+            "ru": "Какие города он хочет посетить?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "В вопросе с does окончание -s к глаголу не добавляется",
+          "explanation": "Окончание **-s** ставится только в утверждении с **he / she / it**, а в вопросе его забирает вспомогательный глагол **does**.",
+          "wrong": "Where does she **lives**?",
+          "right": "Where does she **live**?",
+          "examples": [
+            {
+              "en": "What cities **does** he **want** to visit?",
+              "ru": "Какие города он хочет посетить?"
+            }
+          ]
+        },
+        {
+          "title": "Обязательный вспомогательный глагол do / does",
+          "explanation": "В русском языке после вопросительного слова сразу идёт подлежащее, но в английском вопросе с действием нужен глагол **do** или **does**.",
+          "wrong": "Where **you live**?",
+          "right": "Where **do you live**?",
+          "examples": [
+            {
+              "en": "What **do** you **think** about it?",
+              "ru": "Что ты думаешь об этом?"
+            }
+          ]
+        },
+        {
+          "title": "Частица to между want и вторым глаголом",
+          "explanation": "После **want** перед следующим глаголом необходимо ставить частицу **to**.",
+          "wrong": "What do you **want say**?",
+          "right": "What do you **want to say**?",
+          "examples": [
+            {
+              "en": "Where do you **want to go**?",
+              "ru": "Куда ты хочешь пойти?"
+            }
+          ]
+        },
+        {
+          "title": "Два do в одном вопросе",
+          "explanation": "Первое **do** — вспомогательный глагол (не переводится), а второе **do** — смысловой глагол «делать» или часть фразы **do sport**.",
+          "examples": [
+            {
+              "en": "Why **do** you **do** it?",
+              "ru": "Почему ты это делаешь?"
+            },
+            {
+              "en": "How regularly **do** you **do** sport?",
+              "ru": "Как регулярно ты занимаешься спортом?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "have time for",
+          "translation": "иметь время на (что-то)",
+          "example": {
+            "en": "When do you **have time for** it?",
+            "ru": "Когда у тебя есть время на это?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "pay for",
+          "translation": "платить за (что-то)",
+          "example": {
+            "en": "How much do you **pay for** it?",
+            "ru": "Сколько ты платишь за это?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "think about",
+          "translation": "думать о (чём-то)",
+          "example": {
+            "en": "What do you **think about** it?",
+            "ru": "Что ты думаешь об этом?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "do sport",
+          "translation": "заниматься спортом",
+          "example": {
+            "en": "How regularly do you **do sport**?",
+            "ru": "Как регулярно ты занимаешься спортом?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "learn English",
+          "translation": "изучать английский",
+          "example": {
+            "en": "Why do you **learn English**?",
+            "ru": "Почему ты изучаешь английский?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "come home",
+          "translation": "приходить домой (без предлога to)",
+          "example": {
+            "en": "When do you usually **come home**?",
+            "ru": "Когда ты обычно приходишь домой?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in your free time",
+          "translation": "в (твоё / своё) свободное время",
+          "example": {
+            "en": "What do you usually do **in your free time**?",
+            "ru": "Что ты обычно делаешь в своё свободное время?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "How much does it cost? / How much is it?",
+          "translation": "сколько это стоит?",
+          "example": {
+            "en": "**How much does it cost**?",
+            "ru": "Сколько это стоит?"
+          },
+          "note": "Вариант **How much is it?** в видео упоминается как более короткий способ спросить то же самое."
+        }
+      ]
     }
   ]
 }
