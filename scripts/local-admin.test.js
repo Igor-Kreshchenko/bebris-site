@@ -6,6 +6,7 @@ const {
   extractYoutubeId,
   nextLessonNumber,
   parseLessonResponse,
+  prepareManualLesson,
   textFromInteraction,
   validateLesson,
   waitForInteraction,
@@ -66,6 +67,26 @@ test('reads only the final model output from an agentic interaction', () => {
 test('parses JSON wrapped in a JSON code fence and reports parse details', () => {
   assert.deepEqual(parseLessonResponse('```json\n{"title":"Lesson"}\n```'), { title: 'Lesson' });
   assert.throws(() => parseLessonResponse('{"title":'), /невалидный JSON.*Unexpected/);
+});
+
+test('prepares manual lessons by assigning the next ID and canonical video URL', () => {
+  const lesson = {
+    id: 'AUTO',
+    number: 0,
+    title: 'Lesson title',
+    summary: 'Lesson summary',
+    video: { url: 'https://youtu.be/HJwTaPns-D0?si=share' },
+    vocabulary: Array.from({ length: 5 }, (_, index) => ({
+      word: `word${index}`,
+      translation: 'перевод',
+      context: { en: 'An English example.', ru: 'Пример на русском.' },
+    })),
+  };
+  const prepared = prepareManualLesson(lesson, [{ id: '005', number: 5 }]);
+  assert.equal(prepared.lesson.id, '006');
+  assert.equal(prepared.lesson.number, 6);
+  assert.equal(prepared.lesson.video.url, 'https://www.youtube.com/watch?v=HJwTaPns-D0');
+  assert.equal(lesson.id, 'AUTO');
 });
 
 test('polls a background Gemini interaction until it completes', async () => {

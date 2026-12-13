@@ -8,7 +8,7 @@ const { randomUUID } = require('node:crypto');
 const ROOT = path.resolve(__dirname, '..');
 const HOST = '127.0.0.1';
 const DEFAULT_PORT = 8001;
-const MAX_BODY_BYTES = 16 * 1024;
+const MAX_BODY_BYTES = 256 * 1024;
 const MAX_BATCH_SIZE = 20;
 const GEMINI_POLL_INTERVAL_MS = 5000;
 const GEMINI_MAX_RUNTIME_MS = 90 * 60 * 1000;
@@ -180,6 +180,10 @@ function validateLesson(lesson) {
   for (const key of Object.keys(lesson)) {
     if (!LESSON_KEYS.has(key)) throw new Error(`Неизвестное поле урока: ${key}.`);
   }
+  assertText(lesson.id, 'id');
+  if (!Number.isInteger(lesson.number) || lesson.number < 1) {
+    throw new Error('number должен быть положительным целым числом.');
+  }
   assertText(lesson.title, 'title');
   assertText(lesson.summary, 'summary');
   assertObject(lesson.video, 'video');
@@ -224,6 +228,27 @@ function validateLesson(lesson) {
     });
   }
   return lesson;
+}
+
+function prepareManualLesson(input, lessons) {
+  try {
+    assertObject(input, 'Урок');
+    assertObject(input.video, 'video');
+    assertText(input.video.url, 'video.url');
+    const videoId = extractYoutubeId(input.video.url);
+    const number = nextLessonNumber(lessons);
+    const lesson = {
+      ...input,
+      id: String(number).padStart(3, '0'),
+      number,
+      video: { ...input.video, url: `https://www.youtube.com/watch?v=${videoId}` },
+    };
+    validateLesson(lesson);
+    return { lesson, videoId };
+  } catch (error) {
+    if (error instanceof AdminError) throw error;
+    throw new AdminError(error.message, 422);
+  }
 }
 
 async function readLessons() {
@@ -393,18 +418,46 @@ async function atomicWriteLessons(data) {
   }
 }
 
-async function generateAndSave(rawUrl, onProgress = () => {}) {
-  onProgress('checking', 'Проверяю ссылку и наличие этого видео в базе…');
-  const videoId = extractYoutubeId(rawUrl);
-  const videoUrl = `https://www.youtube.com/watch?v=${videoId}`;
-  const data = await readLessons();
-  if (data.lessons.some((lesson) => {
+function lessonHasVideo(lessons, videoId) {
+  return lessons.some((lesson) => {
     try {
       return extractYoutubeId(lesson.video && lesson.video.url) === videoId;
     } catch {
       return false;
     }
-  })) {
+  });
+}
+
+let lessonWriteQueue = Promise.resolve();
+
+function saveLesson(lesson, videoId) {
+  const task = lessonWriteQueue.then(async () => {
+    const data = await readLessons();
+    if (lessonHasVideo(data.lessons, videoId)) {
+      throw new AdminError('Урок с этой ссылкой уже есть в lessons.json.', 409);
+    }
+    const number = nextLessonNumber(data.lessons);
+    const savedLesson = {
+      ...lesson,
+      id: String(number).padStart(3, '0'),
+      number,
+      video: { ...lesson.video, url: `https://www.youtube.com/watch?v=${videoId}` },
+    };
+    data.lessons.push(savedLesson);
+    data.lessons.sort((a, b) => Number(a.number) - Number(b.number));
+    await atomicWriteLessons(data);
+    return { id: savedLesson.id, number: savedLesson.number, title: savedLesson.title };
+  });
+  lessonWriteQueue = task.then(() => undefined, () => undefined);
+  return task;
+}
+
+async function generateAndSave(rawUrl, onProgress = () => {}) {
+  onProgress('checking', 'Проверяю ссылку и наличие этого видео в базе…');
+  const videoId = extractYoutubeId(rawUrl);
+  const videoUrl = `https://www.youtube.com/watch?v=${videoId}`;
+  const data = await readLessons();
+  if (lessonHasVideo(data.lessons, videoId)) {
     throw new AdminError('Урок с этой ссылкой уже есть в lessons.json.', 409);
   }
 
@@ -432,25 +485,8 @@ async function generateAndSave(rawUrl, onProgress = () => {}) {
     throw new AdminError(`${error.message} Урок не добавлен.`, 422);
   }
 
-  const latest = await readLessons();
-  if (latest.lessons.some((lesson) => {
-    try {
-      return extractYoutubeId(lesson.video && lesson.video.url) === videoId;
-    } catch {
-      return false;
-    }
-  })) {
-    throw new AdminError('Пока Gemini обрабатывал видео, этот урок уже был добавлен.', 409);
-  }
-
-  const latestNumber = nextLessonNumber(latest.lessons);
-  generated.id = String(latestNumber).padStart(3, '0');
-  generated.number = latestNumber;
-  latest.lessons.push(generated);
-  latest.lessons.sort((a, b) => Number(a.number) - Number(b.number));
   onProgress('saving', 'Проверка пройдена. Сохраняю урок в lessons.json…');
-  await atomicWriteLessons(latest);
-  return { id: generated.id, number: generated.number, title: generated.title };
+  return saveLesson(generated, videoId);
 }
 
 let generationQueue = Promise.resolve();
@@ -531,7 +567,7 @@ function adminPage() {
     textarea:focus{outline:2px solid color-mix(in srgb,var(--accent) 50%,transparent);border-color:var(--accent)}.hint{margin:.55rem 0 1rem;font-size:.83rem}
     button{min-height:2.9rem;padding:.7rem 1rem;border:0;border-radius:.8rem;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer}
     button:disabled{opacity:.55;cursor:not-allowed}.api-status{display:flex;gap:.55rem;align-items:flex-start;margin-top:1rem;padding:.8rem .9rem;border-radius:.75rem;background:var(--bg);font-size:.86rem}
-    .dot{flex:0 0 .55rem;width:.55rem;height:.55rem;margin-top:.35rem;border-radius:50%;background:var(--good)}.api-status.missing .dot{background:var(--bad)}
+    .api-status[hidden]{display:none}.dot{flex:0 0 .55rem;width:.55rem;height:.55rem;margin-top:.35rem;border-radius:50%;background:var(--good)}.api-status.missing .dot{background:var(--bad)}
     .setup{display:none;margin-top:.45rem}.missing .setup{display:block}.setup code{padding:.12rem .3rem;border-radius:.3rem;background:var(--surface)}
     .queue-head{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;margin:1.8rem 0 .6rem}.queue-head h2{margin:0;font-size:1.1rem}.count{color:var(--muted);font-size:.82rem}
     ol{display:grid;gap:.55rem;margin:0;padding:0;list-style:none}.item{display:flex;gap:.7rem;align-items:flex-start;padding:.8rem .9rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface)}
@@ -550,8 +586,8 @@ function adminPage() {
   <header><div class="brand"><span class="mark">EN</span><span>English Lessons</span></div><span class="local">ТОЛЬКО НА ЭТОМ КОМПЬЮТЕРЕ</span></header>
   <main>
     <div class="eyebrow">Локальная админка</div>
-    <h1>Новые уроки — без ручного JSON</h1>
-    <p>Вставьте YouTube-ссылки. Gemini разберёт каждое видео отдельно, а здесь будут видны этап обработки и время ожидания.</p>
+    <h1>Добавление новых уроков</h1>
+    <p>Обрабатывайте YouTube-видео через Gemini или вставляйте готовый JSON. Созданные уроки сохраняются локально.</p>
     <section class="card" aria-labelledby="links-label">
       <label id="links-label" for="links">Ссылки на уроки</label>
       <textarea id="links" placeholder="https://youtu.be/…&#10;https://www.youtube.com/watch?v=…" spellcheck="false"></textarea>
@@ -561,6 +597,16 @@ function adminPage() {
       <div class="queue-head"><h2>Очередь обработки</h2><span id="count" class="count"></span></div>
       <ol id="queue" aria-live="polite"></ol>
     </section>
+    <section class="card" aria-labelledby="manual-heading">
+      <h2 id="manual-heading">Добавить готовый урок вручную</h2>
+      <p class="hint">Вставьте один JSON-объект. Перед сохранением сайт проверит его и сам назначит id и номер урока.</p>
+      <label for="manual-json">JSON урока</label>
+      <textarea id="manual-json" placeholder='{"id":"AUTO","number":0,"title":"..."}' spellcheck="false"></textarea>
+      <button id="manual-add" type="button">Проверить и добавить</button>
+      <div id="manual-status" class="api-status" role="status" aria-live="polite" hidden>
+        <span class="dot"></span><div><strong></strong></div>
+      </div>
+    </section>
     <a class="back" href="/">← Вернуться к урокам</a>
   </main>
   <script>
@@ -569,6 +615,9 @@ function adminPage() {
     const queue = document.querySelector('#queue');
     const count = document.querySelector('#count');
     const apiStatus = document.querySelector('#api-status');
+    const manualInput = document.querySelector('#manual-json');
+    const manualButton = document.querySelector('#manual-add');
+    const manualStatus = document.querySelector('#manual-status');
 
     function itemFor(url) {
       const li = document.createElement('li');
@@ -712,6 +761,32 @@ function adminPage() {
       start.disabled = false;
     });
 
+    manualButton.addEventListener('click', async () => {
+      manualButton.disabled = true;
+      manualStatus.hidden = false;
+      manualStatus.classList.remove('missing');
+      manualStatus.querySelector('strong').textContent = 'Проверяю JSON и сохраняю урок…';
+      try {
+        const lesson = JSON.parse(manualInput.value);
+        const response = await fetch('/api/lessons/manual', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ lesson }),
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'Не удалось сохранить урок.');
+        manualInput.value = '';
+        manualStatus.querySelector('strong').textContent = 'Урок ' + result.number + ' · ' + result.title + ' добавлен.';
+      } catch (error) {
+        manualStatus.classList.add('missing');
+        manualStatus.querySelector('strong').textContent = error instanceof TypeError
+          ? 'Не удалось связаться с локальным сервером. Проверьте, что он запущен, и откройте админку: ' + location.origin + '/admin.'
+          : error.message;
+      } finally {
+        manualButton.disabled = false;
+      }
+    });
+
     checkStatus();
   </script>
 </body>
@@ -806,6 +881,25 @@ function createServer(port) {
       return;
     }
 
+    if (request.method === 'POST' && pathname === '/api/lessons/manual') {
+      if (request.headers.origin && request.headers.origin !== origin) {
+        sendJson(response, 403, { error: 'Источник запроса не разрешён.' });
+        return;
+      }
+      try {
+        const body = await readJsonRequest(request);
+        const data = await readLessons();
+        const { lesson, videoId } = prepareManualLesson(body && body.lesson, data.lessons);
+        const result = await saveLesson(lesson, videoId);
+        sendJson(response, 201, result);
+      } catch (error) {
+        const status = error instanceof AdminError ? error.status : 500;
+        if (status >= 500) console.error('Ошибка локальной админки:', error.message);
+        sendJson(response, status, { error: error.message });
+      }
+      return;
+    }
+
     if (request.method === 'POST' && pathname === '/api/generate') {
       if (request.headers.origin && request.headers.origin !== origin) {
         sendJson(response, 403, { error: 'Источник запроса не разрешён.' });
@@ -874,6 +968,7 @@ module.exports = {
   extractYoutubeId,
   nextLessonNumber,
   parseLessonResponse,
+  prepareManualLesson,
   textFromInteraction,
   validateLesson,
   waitForInteraction,

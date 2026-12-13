@@ -5846,6 +5846,1677 @@
           "note": "Вариант **How much is it?** в видео упоминается как более короткий способ спросить то же самое."
         }
       ]
+    },
+    {
+      "id": "013",
+      "number": 13,
+      "title": "Глагол to be в Present Simple: базовые утверждения",
+      "topic": "Грамматика: глагол to be",
+      "tags": [
+        "to be",
+        "present simple",
+        "артикли",
+        "прилагательные",
+        "возраст",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=OGNadrsVLLg",
+        "title": "Английский язык с нуля до продвинутого уровня. Практический курс по приложению English Galaxy. А0. Урок 13",
+        "duration": "57:05"
+      },
+      "summary": "Урок посвящён утвердительным предложениям с глаголом **to be** (**am**, **is**, **are**) в Present Simple, когда в предложении нет обычного глагола. Разбираются прилагательные с усилителями (**very**, **really**, **so**, **too**), выбор артикля перед существительными, указание возраста, страны и сложные предложения с **I think** и **I see**.",
+      "rules": [
+        {
+          "title": "Глагол to be в Present Simple (I, he, she, it, we, you, they)",
+          "note": "Если в предложении нет обычного глагола, в Present Simple обязательно ставится форма **to be**: **am**, **is** или **are**. В этом уроке отрабатывается полная форма.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I (1-е лицо ед. ч.)",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "am",
+                      "role": "verb",
+                      "hint": "форма to be"
+                    },
+                    {
+                      "text": "прилагательное / существительное / место",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **am** ready.",
+                      "ru": "Я готов."
+                    },
+                    {
+                      "en": "I **am** busy.",
+                      "ru": "Я занят."
+                    },
+                    {
+                      "en": "I **am** at home.",
+                      "ru": "Я дома."
+                    }
+                  ]
+                },
+                {
+                  "label": "He / she / it (3-е лицо ед. ч.)",
+                  "parts": [
+                    {
+                      "text": "He / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "is",
+                      "role": "verb",
+                      "hint": "форма to be"
+                    },
+                    {
+                      "text": "прилагательное / существительное / место",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **is** my friend.",
+                      "ru": "Он мой друг."
+                    },
+                    {
+                      "en": "She **is** happy.",
+                      "ru": "Она счастлива."
+                    },
+                    {
+                      "en": "It **is** interesting.",
+                      "ru": "Это интересно."
+                    }
+                  ]
+                },
+                {
+                  "label": "We / you / they",
+                  "parts": [
+                    {
+                      "text": "We / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "are",
+                      "role": "verb",
+                      "hint": "форма to be"
+                    },
+                    {
+                      "text": "прилагательное / существительное / место",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "We **are** happy.",
+                      "ru": "Мы счастливы."
+                    },
+                    {
+                      "en": "You **are** right.",
+                      "ru": "Ты прав."
+                    },
+                    {
+                      "en": "They **are** students.",
+                      "ru": "Они студенты."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Прилагательные и слова-усилители с to be",
+          "note": "С формой **to be** используется прилагательное (а не наречие), перед которым можно поставить усилитель **very**, **really**, **so** или **too**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "am / is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "very / really / so / too",
+                      "role": "modifier",
+                      "optional": true,
+                      "hint": "усилитель"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **is very good**.",
+                      "ru": "Это очень хорошо."
+                    },
+                    {
+                      "en": "It **is really difficult**.",
+                      "ru": "Это действительно трудно."
+                    },
+                    {
+                      "en": "You **are so hospitable**.",
+                      "ru": "Ты такой гостеприимный."
+                    },
+                    {
+                      "en": "It **is too expensive**.",
+                      "ru": "Это слишком дорого."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a / an и неисчисляемые существительные с to be",
+          "note": "Перед профессиями и исчисляемыми существительными в единственном числе ставится **a / an**, а перед неисчисляемыми и во множественном числе артикль **a / an** не нужен.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "title": "Выбор артикля после to be",
+              "root": "Какое существительное стоит после to be?",
+              "branches": [
+                {
+                  "label": "Профессия, род деятельности или исчисляемое в ед. ч.",
+                  "badge": "a / an",
+                  "formula": "to be + a / an + Noun (ед. ч.)",
+                  "example": {
+                    "en": "I **am a student**, and it **is a problem**.",
+                    "ru": "Я студент, и это проблема."
+                  }
+                },
+                {
+                  "label": "Неисчисляемое существительное",
+                  "badge": "без артикля",
+                  "formula": "to be + Noun (неисчисл.)",
+                  "example": {
+                    "en": "It **is freedom** and **independence**.",
+                    "ru": "Это свобода и независимость."
+                  }
+                },
+                {
+                  "label": "Существительное во множественном числе",
+                  "badge": "без a / an",
+                  "formula": "to be + Noun (мн. ч.)",
+                  "example": {
+                    "en": "They **are students**.",
+                    "ru": "Они студенты."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Страна происхождения и возраст",
+          "note": "Страна вводится предлогом **from**, а возраст передаётся через личное местоимение и форму **to be**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Страна происхождения",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "am / is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "from",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "страна",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **am from Russia**.",
+                      "ru": "Я из России."
+                    },
+                    {
+                      "en": "He **is from England**.",
+                      "ru": "Он из Англии."
+                    },
+                    {
+                      "en": "She **is from the United States**.",
+                      "ru": "Она из Соединённых Штатов."
+                    }
+                  ]
+                },
+                {
+                  "label": "Возраст",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "am / is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "число",
+                      "role": "object"
+                    },
+                    {
+                      "text": "years old",
+                      "role": "modifier",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **am 30 years old**.",
+                      "ru": "Мне 30 лет."
+                    },
+                    {
+                      "en": "He **is 18**.",
+                      "ru": "Ему 18."
+                    },
+                    {
+                      "en": "She **is 50**.",
+                      "ru": "Ей 50."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с I think и I see",
+          "note": "В первой части с обычным глаголом (**I think**, **I see**) **to be** не ставится, а во второй части без глагола он обязателен.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Сложное предложение",
+                  "parts": [
+                    {
+                      "text": "I think / I see",
+                      "role": "subject",
+                      "hint": "главная часть"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "am / is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **think** you **are** right.",
+                      "ru": "Я думаю, ты прав."
+                    },
+                    {
+                      "en": "I **think that** he **is** busy now.",
+                      "ru": "Я думаю, что он занят сейчас."
+                    },
+                    {
+                      "en": "I **see that** it **is** expensive.",
+                      "ru": "Я вижу, что это дорого."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "hospitable",
+          "pos": "adj.",
+          "translation": "гостеприимный",
+          "context": {
+            "en": "You are so **hospitable**.",
+            "ru": "Ты такой гостеприимный."
+          }
+        },
+        {
+          "word": "independence",
+          "pos": "n.",
+          "ipa": "/ˌɪndɪˈpendəns/",
+          "translation": "независимость",
+          "context": {
+            "en": "It is **independence**.",
+            "ru": "Это независимость."
+          },
+          "note": "Однокоренное слово: **depend** — зависеть."
+        },
+        {
+          "word": "freedom",
+          "pos": "n.",
+          "ipa": "/ˈfriːdəm/",
+          "translation": "свобода",
+          "context": {
+            "en": "It is **freedom**.",
+            "ru": "Это свобода."
+          }
+        },
+        {
+          "word": "happiness",
+          "pos": "n.",
+          "ipa": "/ˈhæpinəs/",
+          "translation": "счастье",
+          "context": {
+            "en": "It is **happiness**.",
+            "ru": "Это счастье."
+          }
+        },
+        {
+          "word": "wonderful",
+          "pos": "adj.",
+          "ipa": "/ˈwʌndəfl/",
+          "translation": "прекрасный, чудесный",
+          "context": {
+            "en": "It is really **wonderful**.",
+            "ru": "Это действительно прекрасно."
+          }
+        },
+        {
+          "word": "absolutely",
+          "pos": "adv.",
+          "ipa": "/ˌæbsəˈluːtli/",
+          "translation": "совершенно, абсолютно",
+          "context": {
+            "en": "You are **absolutely** right.",
+            "ru": "Ты совершенно прав."
+          }
+        },
+        {
+          "word": "designer",
+          "pos": "n.",
+          "ipa": "/dɪˈzaɪnə/",
+          "translation": "дизайнер",
+          "context": {
+            "en": "She is a **designer**.",
+            "ru": "Она дизайнер."
+          }
+        },
+        {
+          "word": "assistant",
+          "pos": "n.",
+          "ipa": "/əˈsɪstənt/",
+          "translation": "помощник, ассистент",
+          "context": {
+            "en": "She is a shop **assistant**.",
+            "ru": "Она продавец в магазине."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Нельзя пропускать to be, когда нет глагола",
+          "explanation": "По-русски глагол «есть» обычно опускается, но в английском в Present Simple при отсутствии глагола действия связка **am / is / are** обязательна.",
+          "wrong": "I **ready**.",
+          "right": "I **am ready**.",
+          "examples": [
+            {
+              "en": "He **is my friend**.",
+              "ru": "Он мой друг."
+            }
+          ]
+        },
+        {
+          "title": "После to be ставится прилагательное, а не наречие (good vs well)",
+          "explanation": "Даже если по-русски слово звучит как наречие («хорошо», «дёшево», «дорого», «легко»), после **to be** используется прилагательное (**good**, **cheap**, **expensive**, **easy**).",
+          "wrong": "It **is well**.",
+          "right": "It **is good**.",
+          "examples": [
+            {
+              "en": "It **is cheap**, and it **is so easy**.",
+              "ru": "Это дёшево, и это так легко."
+            }
+          ]
+        },
+        {
+          "title": "Возраст: нельзя говорить years без old",
+          "explanation": "Возраст можно назвать просто числом или добавить целиком **years old**, но оставлять одно слово **years** без **old** грамматически неверно.",
+          "wrong": "I **am 30 years**.",
+          "right": "I **am 30 years old**.",
+          "examples": [
+            {
+              "en": "I **am 30**, and she **is 50**.",
+              "ru": "Мне 30, а ей 50."
+            }
+          ]
+        },
+        {
+          "title": "Артикль с профессиями и неисчисляемыми существительными",
+          "explanation": "Перед профессиями и исчисляемыми существительными в единственном числе нужен артикль **a / an**, а перед неисчисляемыми (*love, freedom, independence, happiness*) артикль не ставится.",
+          "wrong": "I **am student**.",
+          "right": "I **am a student**.",
+          "examples": [
+            {
+              "en": "It **is a fact**, and it **is love**.",
+              "ru": "Это факт, и это любовь."
+            }
+          ]
+        },
+        {
+          "title": "the United States употребляется с артиклем the",
+          "explanation": "Названия стран вроде *Russia* или *England* используются без артикля, а *the United States* — с определённым артиклем **the**.",
+          "wrong": "She **is from United States**.",
+          "right": "She **is from the United States**."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at home",
+          "translation": "дома",
+          "example": {
+            "en": "I **am at home** now.",
+            "ru": "Я дома сейчас."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at work",
+          "translation": "на работе",
+          "example": {
+            "en": "He **is at work** now.",
+            "ru": "Он на работе сейчас."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at school",
+          "translation": "в школе",
+          "example": {
+            "en": "She **is at school**.",
+            "ru": "Она в школе."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at the moment",
+          "translation": "в данный момент",
+          "example": {
+            "en": "She **is free at the moment**.",
+            "ru": "Она свободна в данный момент."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "from + страна",
+          "translation": "из (какой-то страны)",
+          "example": {
+            "en": "I **am from Russia**.",
+            "ru": "Я из России."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in America",
+          "translation": "в Америке",
+          "example": {
+            "en": "We **are in America** now.",
+            "ru": "Мы в Америке сейчас."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "absolutely right",
+          "translation": "совершенно прав",
+          "example": {
+            "en": "You **are absolutely right**.",
+            "ru": "Ты совершенно прав."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "years old",
+          "translation": "лет (при указании возраста)",
+          "example": {
+            "en": "I **am 30 years old**.",
+            "ru": "Мне 30 лет."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "shop assistant",
+          "translation": "продавец в магазине",
+          "example": {
+            "en": "She **is a shop assistant**.",
+            "ru": "Она продавец в магазине."
+          }
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "number": 14,
+      "title": "Краткая форма глагола to be, усилители и артикли",
+      "topic": "Грамматика: глагол to be",
+      "tags": [
+        "to be",
+        "краткая форма",
+        "усилители",
+        "прилагательные",
+        "артикли",
+        "a0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=znXi4zipIMQ",
+        "title": "Английский язык по плейлистам. A0_Beginner. Урок 14",
+        "duration": "26:57"
+      },
+      "summary": "Урок посвящён кратким формам глагола to be, которые носители языка чаще всего используют в речи. Разбираются конструкция to be + прилагательное, обозначение возраста, слова-усилители, сложные предложения и употребление артикля a после It's.",
+      "rules": [
+        {
+          "title": "Краткие формы глагола to be в настоящем времени",
+          "note": "В разговорной речи вместо полных форм **I am**, **he/she/it is**, **we/you/they are** обычно используют краткие формы.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I am → I'm",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'m",
+                      "role": "verb",
+                      "op": "",
+                      "hint": "am"
+                    },
+                    {
+                      "text": "дополнение / прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I'm** at work now.",
+                      "ru": "Я на работе сейчас."
+                    },
+                    {
+                      "en": "**I'm** ready.",
+                      "ru": "Я готов."
+                    }
+                  ]
+                },
+                {
+                  "label": "He / She / It is → 's",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'s",
+                      "role": "verb",
+                      "op": "",
+                      "hint": "is"
+                    },
+                    {
+                      "text": "дополнение / прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**He's** my friend.",
+                      "ru": "Он мой друг."
+                    },
+                    {
+                      "en": "**She's** married.",
+                      "ru": "Она замужем."
+                    },
+                    {
+                      "en": "**It's** better.",
+                      "ru": "Это лучше."
+                    }
+                  ]
+                },
+                {
+                  "label": "We / You / They are → 're",
+                  "parts": [
+                    {
+                      "text": "We / You / They",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'re",
+                      "role": "verb",
+                      "op": "",
+                      "hint": "are"
+                    },
+                    {
+                      "text": "дополнение / прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**We're** at home.",
+                      "ru": "Мы дома."
+                    },
+                    {
+                      "en": "**You're** right.",
+                      "ru": "Ты прав."
+                    },
+                    {
+                      "en": "**They're** my friends.",
+                      "ru": "Они мои друзья."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Глагол to be + прилагательное",
+          "note": "После **to be** всегда ставится прилагательное, даже если на русский язык оно переводится наречием.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'m / 's / 're",
+                      "role": "verb",
+                      "op": ""
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "modifier",
+                      "hint": "не наречие"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**It's effective**.",
+                      "ru": "Это эффективно."
+                    },
+                    {
+                      "en": "**It's dangerous**.",
+                      "ru": "Это опасно."
+                    },
+                    {
+                      "en": "**It's easy**.",
+                      "ru": "Это легко."
+                    },
+                    {
+                      "en": "**It's good**.",
+                      "ru": "Это хорошо."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Возраст с краткой формой to be",
+          "note": "При указании возраста используется личное местоимение и краткая форма **to be**. Фраза **years old** может опускаться.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Возраст",
+                  "parts": [
+                    {
+                      "text": "I / He / She",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'m / 's",
+                      "role": "verb",
+                      "op": ""
+                    },
+                    {
+                      "text": "число",
+                      "role": "object"
+                    },
+                    {
+                      "text": "years old",
+                      "role": "modifier",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I'm 40 years old**.",
+                      "ru": "Мне 40 лет."
+                    },
+                    {
+                      "en": "**He's 18**.",
+                      "ru": "Ему 18."
+                    },
+                    {
+                      "en": "**She's 55**.",
+                      "ru": "Ей 55."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Усилители перед прилагательным",
+          "note": "Усилительные слова ставятся между формой **to be** и прилагательным.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой усилитель выбрать?",
+              "branches": [
+                {
+                  "label": "«Очень»",
+                  "badge": "very",
+                  "formula": "to be + very + прилагательное",
+                  "example": {
+                    "en": "It's **very important**.",
+                    "ru": "Это очень важно."
+                  }
+                },
+                {
+                  "label": "«Действительно, реально»",
+                  "badge": "really",
+                  "formula": "to be + really + прилагательное",
+                  "example": {
+                    "en": "It's **really wonderful**.",
+                    "ru": "Это действительно прекрасно."
+                  }
+                },
+                {
+                  "label": "«Так»",
+                  "badge": "so",
+                  "formula": "to be + so + прилагательное",
+                  "example": {
+                    "en": "It's **so interesting**.",
+                    "ru": "Это так интересно."
+                  }
+                },
+                {
+                  "label": "«Слишком» (обычно негативный оттенок)",
+                  "badge": "too",
+                  "formula": "to be + too + прилагательное",
+                  "example": {
+                    "en": "It's **too difficult**.",
+                    "ru": "Это слишком трудно."
+                  }
+                },
+                {
+                  "label": "«Абсолютно, совершенно»",
+                  "badge": "absolutely",
+                  "formula": "to be + absolutely + прилагательное",
+                  "example": {
+                    "en": "You're **absolutely right**.",
+                    "ru": "Ты совершенно прав."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с think, know, says",
+          "note": "В первой части есть свой глагол, поэтому **to be** не нужен, а во второй глагола нет — там используется краткая форма **to be**. Союз **that** часто опускается.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "С I",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "think / know",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "it's / you're ...",
+                      "role": "object",
+                      "hint": "часть с to be"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **think it's** possible.",
+                      "ru": "Я думаю, это возможно."
+                    },
+                    {
+                      "en": "I **think that you're** right.",
+                      "ru": "Я думаю, что ты прав."
+                    }
+                  ]
+                },
+                {
+                  "label": "С He",
+                  "parts": [
+                    {
+                      "text": "He",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "thinks / says",
+                      "role": "verb",
+                      "hint": "+ -s"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "it's ...",
+                      "role": "object",
+                      "hint": "часть с to be"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **thinks it's** possible.",
+                      "ru": "Он думает, это возможно."
+                    },
+                    {
+                      "en": "He **says that it's** a mistake.",
+                      "ru": "Он говорит, что это ошибка."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a с существительными после It's",
+          "note": "Перед исчисляемым существительным в единственном числе нужен артикль **a**, а перед неисчисляемым артикль не ставится.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое существительное стоит после It's?",
+              "branches": [
+                {
+                  "label": "Исчисляемое в единственном числе (problem, mistake)",
+                  "badge": "a",
+                  "formula": "It's + a + существительное",
+                  "example": {
+                    "en": "It's **a problem**.",
+                    "ru": "Это проблема."
+                  }
+                },
+                {
+                  "label": "Неисчисляемое существительное (money)",
+                  "badge": "без артикля",
+                  "formula": "It's + существительное",
+                  "example": {
+                    "en": "It's **money**.",
+                    "ru": "Это деньги."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "married",
+          "pos": "adj.",
+          "ipa": "/ˈmærid/",
+          "translation": "женат, замужем",
+          "context": {
+            "en": "She's **married**.",
+            "ru": "Она замужем."
+          }
+        },
+        {
+          "word": "dangerous",
+          "pos": "adj.",
+          "ipa": "/ˈdeɪndʒərəs/",
+          "translation": "опасный",
+          "context": {
+            "en": "It's **dangerous**.",
+            "ru": "Это опасно."
+          }
+        },
+        {
+          "word": "effective",
+          "pos": "adj.",
+          "ipa": "/ɪˈfektɪv/",
+          "translation": "эффективный",
+          "context": {
+            "en": "It's really **effective**.",
+            "ru": "Это действительно эффективно."
+          }
+        },
+        {
+          "word": "possible",
+          "pos": "adj.",
+          "ipa": "/ˈpɒsəbl/",
+          "translation": "возможный",
+          "context": {
+            "en": "I think it's **possible**.",
+            "ru": "Я думаю, это возможно."
+          }
+        },
+        {
+          "word": "wonderful",
+          "pos": "adj.",
+          "ipa": "/ˈwʌndəfl/",
+          "translation": "прекрасный",
+          "context": {
+            "en": "It's really **wonderful**.",
+            "ru": "Это действительно прекрасно."
+          }
+        },
+        {
+          "word": "cheap",
+          "pos": "adj.",
+          "ipa": "/tʃiːp/",
+          "translation": "дешёвый",
+          "context": {
+            "en": "It's really **cheap**.",
+            "ru": "Это действительно дёшево."
+          }
+        },
+        {
+          "word": "difficult",
+          "pos": "adj.",
+          "ipa": "/ˈdɪfɪkəlt/",
+          "translation": "трудный",
+          "context": {
+            "en": "It's too **difficult**.",
+            "ru": "Это слишком трудно."
+          }
+        },
+        {
+          "word": "absolutely",
+          "pos": "adv.",
+          "ipa": "/ˌæbsəˈluːtli/",
+          "translation": "абсолютно, совершенно",
+          "context": {
+            "en": "It's **absolutely** free.",
+            "ru": "Это совершенно бесплатно."
+          }
+        },
+        {
+          "word": "mistake",
+          "pos": "n.",
+          "ipa": "/mɪˈsteɪk/",
+          "translation": "ошибка",
+          "context": {
+            "en": "I know that it's a **mistake**.",
+            "ru": "Я знаю, что это ошибка."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Возраст: years old, а не просто years",
+          "explanation": "При указании возраста можно сказать просто число или добавить **years old**, но нельзя оставлять только слово **years**.",
+          "wrong": "I'm 40 **years**.",
+          "right": "I'm 40 **years old**.",
+          "examples": [
+            {
+              "en": "I'm **40**.",
+              "ru": "Мне 40."
+            }
+          ]
+        },
+        {
+          "title": "Ударение в числительном eighteen",
+          "explanation": "В слове **eighteen** основное ударение падает на второй слог (**-teen**).",
+          "examples": [
+            {
+              "en": "He's **18**.",
+              "ru": "Ему 18."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед problem и mistake, но не перед money",
+          "explanation": "Слово **money** в английском языке неисчисляемое, поэтому артикль **a** перед ним не ставится, а перед **problem** и **mistake** в единственном числе артикль **a** обязателен.",
+          "wrong": "It's **problem**.",
+          "right": "It's **a problem**.",
+          "examples": [
+            {
+              "en": "It's **money**.",
+              "ru": "Это деньги."
+            }
+          ]
+        },
+        {
+          "title": "Глагол say (says) для передачи слов",
+          "explanation": "В конструкции «он говорит, что...» используется глагол **say** в форме **says**, а не просто *say*.",
+          "examples": [
+            {
+              "en": "He **says** that it's a mistake.",
+              "ru": "Он говорит, что это ошибка."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at work",
+          "translation": "на работе",
+          "example": {
+            "en": "I'm **at work** now.",
+            "ru": "Я на работе сейчас."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at home",
+          "translation": "дома",
+          "example": {
+            "en": "We're **at home**.",
+            "ru": "Мы дома."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "years old",
+          "translation": "лет (при указании возраста)",
+          "example": {
+            "en": "I'm 40 **years old**.",
+            "ru": "Мне 40 лет."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "You're absolutely right",
+          "translation": "Ты совершенно прав",
+          "example": {
+            "en": "**You're absolutely right**.",
+            "ru": "Ты совершенно прав."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "It's absolutely free",
+          "translation": "Это совершенно бесплатно",
+          "example": {
+            "en": "**It's absolutely free**.",
+            "ru": "Это совершенно бесплатно."
+          }
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "number": 15,
+      "title": "Глагол to be: отрицания, приставки и артикли",
+      "topic": "Грамматика: глагол to be",
+      "tags": [
+        "to be",
+        "отрицания",
+        "краткие формы",
+        "прилагательные",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=EWxo4XaViNk",
+        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 15",
+        "duration": "32:29"
+      },
+      "summary": "Урок курса А0 по построению отрицательных предложений с глаголом **to be** в Present Simple с помощью кратких форм (**I'm not**, **isn't**, **aren't**). Разбираются усилители **so** и **really**, выбор между отрицанием и словами с отрицательными приставками, превосходная степень **the best** и слова-ловушки **tired** и **afraid**.",
+      "rules": [
+        {
+          "title": "Отрицательные формы глагола to be",
+          "note": "Когда в предложении нет основного глагола, в отрицании используются формы **to be**, причём в речи по умолчанию берётся краткая форма.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "title": "Краткие и полные формы отрицания",
+              "rows": [
+                {
+                  "label": "1-е лицо ед. ч.",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'m not",
+                      "role": "verb",
+                      "hint": "полн. am not"
+                    },
+                    {
+                      "text": "прилагательное / место",
+                      "role": "modifier"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I'm not** at home.",
+                      "ru": "Я не дома."
+                    },
+                    {
+                      "en": "**I'm not** sure.",
+                      "ru": "Я не уверен."
+                    }
+                  ]
+                },
+                {
+                  "label": "Множ. число и you",
+                  "parts": [
+                    {
+                      "text": "We / You / They",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "aren't",
+                      "role": "verb",
+                      "hint": "полн. are not"
+                    },
+                    {
+                      "text": "прилагательное / место",
+                      "role": "modifier"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "We **aren't** in the city now.",
+                      "ru": "Мы не в городе сейчас."
+                    },
+                    {
+                      "en": "They **aren't** here.",
+                      "ru": "Они не здесь."
+                    }
+                  ]
+                },
+                {
+                  "label": "3-е лицо ед. ч.",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "isn't",
+                      "role": "verb",
+                      "hint": "полн. is not"
+                    },
+                    {
+                      "text": "прилагательное / место",
+                      "role": "modifier"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **isn't** married.",
+                      "ru": "Он не женат."
+                    },
+                    {
+                      "en": "She **isn't** busy now.",
+                      "ru": "Она не занята сейчас."
+                    },
+                    {
+                      "en": "It **isn't** easy.",
+                      "ru": "Это нелегко."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Усилители so, really и прилагательные после to be",
+          "note": "После **to be** всегда используется прилагательное, а усилитель **so** («так») ставится перед ним в отрицаниях.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Отрицание с so",
+                  "parts": [
+                    {
+                      "text": "It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "isn't",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "so",
+                      "role": "modifier",
+                      "hint": "так"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "modifier"
+                    },
+                    {
+                      "text": "for me",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **isn't so** easy.",
+                      "ru": "Это не так легко."
+                    },
+                    {
+                      "en": "It **isn't so** interesting **for me**.",
+                      "ru": "Это не так интересно мне."
+                    }
+                  ]
+                },
+                {
+                  "label": "Прилагательное с really",
+                  "parts": [
+                    {
+                      "text": "It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'s / isn't",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier",
+                      "optional": true,
+                      "hint": "действительно"
+                    },
+                    {
+                      "text": "obvious / effective / real / so",
+                      "role": "modifier",
+                      "hint": "прилагательное"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It's **really obvious**.",
+                      "ru": "Это действительно очевидно."
+                    },
+                    {
+                      "en": "It **isn't really so**.",
+                      "ru": "Это в действительности не так."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Отрицание с to be или антоним / приставка",
+          "note": "Одну мысль можно передать через отрицательную форму **to be** либо через утверждение со словом противоположного значения.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как выразить отрицательный признак?",
+              "branches": [
+                {
+                  "label": "Через отрицание глагола to be",
+                  "badge": "isn't + слово",
+                  "formula": "It isn't + effective / possible / real / right / correct",
+                  "example": {
+                    "en": "It **isn't effective** and it **isn't possible**.",
+                    "ru": "Это неэффективно и это невозможно."
+                  }
+                },
+                {
+                  "label": "Через приставку (in-, im-, un-) или антоним",
+                  "badge": "'s + антоним",
+                  "formula": "It's + ineffective / impossible / unreal / wrong / incorrect",
+                  "example": {
+                    "en": "It's **wrong** and it's **incorrect**.",
+                    "ru": "Это неправильно и это неверно."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикли в конструкциях с to be и the best",
+          "note": "Превосходная степень требует артикля **the**, если перед ней нет притяжательного местоимения; с исчисляемым существительным в единственном числе ставится **a**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой артикль нужен перед существительным?",
+              "branches": [
+                {
+                  "label": "Превосходная степень «лучший»",
+                  "badge": "the",
+                  "formula": "the best + существительное",
+                  "example": {
+                    "en": "It's **the best song** and **the best decision**.",
+                    "ru": "Это лучшая песня и лучшее решение."
+                  }
+                },
+                {
+                  "label": "Есть притяжательное местоимение (my)",
+                  "badge": "без артикля",
+                  "formula": "my + best + существительное",
+                  "example": {
+                    "en": "He is **my best friend**.",
+                    "ru": "Он мой лучший друг."
+                  }
+                },
+                {
+                  "label": "Исчисляемое существительное в ед. числе",
+                  "badge": "a",
+                  "formula": "It isn't + a + существительное",
+                  "example": {
+                    "en": "I think it **isn't a mistake**.",
+                    "ru": "Я думаю, это не ошибка."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с I think / I know / She thinks",
+          "note": "В конструкциях мнения и знания союз **that** («что») можно как использовать, так и опускать.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Сложное предложение",
+                  "parts": [
+                    {
+                      "text": "I / She",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "think(s) / know",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "optional": true,
+                      "hint": "можно опустить"
+                    },
+                    {
+                      "text": "часть с to be",
+                      "role": "result",
+                      "hint": "he is / it isn't..."
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **know that** he **is** at work now.",
+                      "ru": "Я знаю, что он на работе сейчас."
+                    },
+                    {
+                      "en": "She **thinks** it's **very good**.",
+                      "ru": "Она думает, это очень хорошо."
+                    },
+                    {
+                      "en": "I **think that** it **isn't a problem**.",
+                      "ru": "Я думаю, что это не проблема."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "obvious",
+          "pos": "adj.",
+          "ipa": "/ˈɒbviəs/",
+          "translation": "очевидный",
+          "context": {
+            "en": "It's really **obvious**.",
+            "ru": "Это действительно очевидно."
+          }
+        },
+        {
+          "word": "ineffective",
+          "pos": "adj.",
+          "ipa": "/ˌɪnɪˈfektɪv/",
+          "translation": "неэффективный",
+          "context": {
+            "en": "It's **ineffective**.",
+            "ru": "Это неэффективно."
+          }
+        },
+        {
+          "word": "unreal",
+          "pos": "adj.",
+          "ipa": "/ˌʌnˈrɪəl/",
+          "translation": "нереальный",
+          "context": {
+            "en": "It's **unreal**.",
+            "ru": "Это нереально."
+          }
+        },
+        {
+          "word": "incorrect",
+          "pos": "adj.",
+          "ipa": "/ˌɪnkəˈrekt/",
+          "translation": "неверный, неправильный",
+          "context": {
+            "en": "It's **incorrect**.",
+            "ru": "Это неверно."
+          }
+        },
+        {
+          "word": "decision",
+          "pos": "n.",
+          "ipa": "/dɪˈsɪʒn/",
+          "translation": "решение",
+          "context": {
+            "en": "I think it's the best **decision**.",
+            "ru": "Я думаю, это лучшее решение."
+          }
+        },
+        {
+          "word": "choice",
+          "pos": "n.",
+          "ipa": "/tʃɔɪs/",
+          "translation": "выбор",
+          "context": {
+            "en": "It's the best **choice**.",
+            "ru": "Это лучший выбор."
+          }
+        },
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "ipa": "/ɪkˈspensɪv/",
+          "translation": "дорогой (по цене)",
+          "context": {
+            "en": "It isn't **expensive**.",
+            "ru": "Это недорого."
+          }
+        },
+        {
+          "word": "afraid",
+          "pos": "adj.",
+          "ipa": "/əˈfreɪd/",
+          "translation": "боящийся, испуганный",
+          "context": {
+            "en": "He is **afraid**, and I'm not **afraid**.",
+            "ru": "Он боится, а я не боюсь."
+          },
+          "note": "В русском «боится» — глагол, но в английском **afraid** является прилагательным и требует формы **to be**."
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "tired — прилагательное, требует to be",
+          "explanation": "По-русски «устал» звучит как глагол, но в английском **tired** — это прилагательное, поэтому обязательно нужна форма **to be**.",
+          "wrong": "I **tired**.",
+          "right": "I'm **tired**.",
+          "examples": [
+            {
+              "en": "**I'm not tired**.",
+              "ru": "Я не устал."
+            }
+          ]
+        },
+        {
+          "title": "afraid — прилагательное, требует to be",
+          "explanation": "Как и **tired**, слово **afraid** («боится») является прилагательным и употребляется с **to be**.",
+          "wrong": "He **afraid**.",
+          "right": "He **is afraid**.",
+          "examples": [
+            {
+              "en": "**I'm not afraid**.",
+              "ru": "Я не боюсь."
+            }
+          ]
+        },
+        {
+          "title": "Прилагательное вместо наречия после to be",
+          "explanation": "Когда по-русски говорится «очевидно», «неэффективно», «нереально» или «очень хорошо», после **to be** ставятся прилагательные **obvious**, **effective**, **real**, **good**.",
+          "examples": [
+            {
+              "en": "It's **obvious**, and it **isn't effective**.",
+              "ru": "Это очевидно, и это неэффективно."
+            },
+            {
+              "en": "She thinks it's **very good**.",
+              "ru": "Она думает, это очень хорошо."
+            }
+          ]
+        },
+        {
+          "title": "my best friend без артикля the",
+          "explanation": "Обычно с **best** нужен артикль **the** (*the best song*), но после притяжательного местоимения (**my**) артикль не ставится.",
+          "examples": [
+            {
+              "en": "He is **my best friend**.",
+              "ru": "Он мой лучший друг."
+            }
+          ]
+        },
+        {
+          "title": "Смягчение фразы You aren't right",
+          "explanation": "Прямое *You aren't right* («Ты не прав») может звучать грубо, поэтому в речи её смягчают с помощью *I think that...*.",
+          "examples": [
+            {
+              "en": "**I think that** you **aren't right**.",
+              "ru": "Я думаю, что ты не прав."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "interesting for me",
+          "translation": "интересно мне (дословно «для меня»)",
+          "example": {
+            "en": "It isn't so **interesting for me**.",
+            "ru": "Это не так интересно мне."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "a problem for me",
+          "translation": "проблема для меня",
+          "example": {
+            "en": "It isn't **a problem for me**.",
+            "ru": "Это не проблема для меня."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at home / at work / at school",
+          "translation": "дома / на работе / в школе",
+          "example": {
+            "en": "They aren't **at home**, and he is **at work** now.",
+            "ru": "Они не дома, а он сейчас на работе."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in the city",
+          "translation": "в городе (устойчивая фраза с артиклем the)",
+          "example": {
+            "en": "We aren't **in the city** now.",
+            "ru": "Мы не в городе сейчас."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "It isn't really so",
+          "translation": "Это в действительности не так",
+          "example": {
+            "en": "**It isn't really so**.",
+            "ru": "Это в действительности не так."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the best choice / the best decision",
+          "translation": "лучший выбор / лучшее решение",
+          "example": {
+            "en": "It's **the best choice**, and I think it's **the best decision**.",
+            "ru": "Это лучший выбор, и я думаю, это лучшее решение."
+          }
+        }
+      ]
     }
   ]
 }
