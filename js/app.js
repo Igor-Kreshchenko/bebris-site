@@ -85,15 +85,6 @@
     return frag;
   }
 
-  function safeUrl(url) {
-    try {
-      const u = new URL(url, location.href);
-      return u.protocol === 'http:' || u.protocol === 'https:' ? u.href : null;
-    } catch {
-      return null;
-    }
-  }
-
   /* ---------- Загрузка ---------- */
 
   async function init() {
@@ -358,16 +349,12 @@
   }
 
   function renderHead(l) {
-    const videoUrl = l.video && safeUrl(l.video.url);
     return h('header', { class: 'lesson-head', id: 'top' },
       h('div', { class: 'lesson-num', 'aria-hidden': 'true' }, String(l.number).padStart(2, '0')),
       h('div', null,
         h('h1', null, l.title),
         l.topic && h('p', { class: 'topic' }, l.topic)),
-      l.summary && h('p', { class: 'summary' }, rich(l.summary)),
       h('div', { class: 'head-actions' },
-        videoUrl && h('a', { class: 'btn primary', href: videoUrl, target: '_blank', rel: 'noopener noreferrer' },
-          '▶ Смотреть на YouTube', l.video.duration && ` (${l.video.duration})`),
         (l.tags || []).map((t) =>
           h('button', { class: 'chip', type: 'button', onclick: () => searchFor(t) }, '#' + t)))
     );
@@ -536,9 +523,8 @@
         h('article', { class: 'exc item', id: 'exc-' + i },
           h('h3', null, e.title),
           e.explanation && h('p', { class: 'note' }, rich(e.explanation)),
-          (e.wrong || e.right) && h('div', { class: 'pair', lang: 'en' },
-            e.wrong && h('div', { class: 'wrong' }, h('span', null, rich(e.wrong))),
-            e.right && h('div', { class: 'right' }, rich(e.right))),
+          e.right && h('div', { class: 'pair', lang: 'en' },
+            h('div', { class: 'right' }, rich(e.right))),
           (e.examples || []).map(renderExample),
           e.note && h('p', { class: 'aside' }, rich(e.note)))));
   }
@@ -588,7 +574,7 @@
         if (text) idx.push({ lessonId: l.id, number: l.number, section, label: stripRich(label), anchor, text, norm: norm(text) });
       };
 
-      add('Урок', l.title, 'top', [l.title, l.topic, l.summary, (l.tags || []).join(' ')]);
+      add('Урок', l.title, 'top', [l.title, l.topic, (l.tags || []).join(' ')]);
 
       (l.rules || []).forEach((r, i) =>
         add('Правило', r.title, 'rule-' + i, [r.title, r.note, collectStrings(r.diagrams || [], [])]));
@@ -599,7 +585,7 @@
 
       (l.exceptions || []).forEach((e, i) =>
         add('Исключение', e.title, 'exc-' + i,
-          [e.title, e.explanation, e.wrong, e.right, collectStrings(e.examples || [], []), e.note]));
+          [e.title, e.explanation, e.right, collectStrings(e.examples || [], []), e.note]));
 
       (l.prepositions || []).forEach((p, i) =>
         add('Предлог / выражение', `${p.phrase} — ${p.translation}`, 'prep-' + i,

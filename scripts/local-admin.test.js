@@ -32,7 +32,6 @@ test('validates required vocabulary context and grammar diagram roles', () => {
     id: '002',
     number: 2,
     title: 'Lesson title',
-    summary: 'Lesson summary',
     tags: ['tag one', 'tag two', 'tag three'],
     video: { url: 'https://www.youtube.com/watch?v=HJwTaPns-D0' },
     vocabulary: Array.from({ length: 5 }, (_, index) => ({
@@ -54,14 +53,37 @@ test('validates required vocabulary context and grammar diagram roles', () => {
 });
 
 test('describes lesson constraints in the Gemini structured-output schema', () => {
-  assert.deepEqual(LESSON_RESPONSE_SCHEMA.required, ['id', 'number', 'title', 'video', 'summary', 'vocabulary']);
+  assert.deepEqual(LESSON_RESPONSE_SCHEMA.required, ['id', 'number', 'title', 'vocabulary']);
+  assert.equal('video' in LESSON_RESPONSE_SCHEMA.properties, false);
+  assert.equal('summary' in LESSON_RESPONSE_SCHEMA.properties, false);
   assert.equal(LESSON_RESPONSE_SCHEMA.properties.vocabulary.minItems, 5);
   assert.equal(LESSON_RESPONSE_SCHEMA.properties.vocabulary.maxItems, 10);
+  assert.equal(
+    'wrong' in LESSON_RESPONSE_SCHEMA.properties.exceptions.items.properties,
+    false
+  );
   const formulaSchema = LESSON_RESPONSE_SCHEMA.properties.rules.items.properties.diagrams.items.anyOf[0];
   assert.deepEqual(formulaSchema.required, ['type', 'rows']);
   assert.deepEqual(formulaSchema.properties.rows.items.properties.parts.items.properties.role.enum, [
     'subject', 'aux', 'verb', 'object', 'modifier', 'particle', 'condition', 'result', 'other',
   ]);
+});
+
+test('allows correct exception forms but rejects incorrect variants', () => {
+  const lesson = {
+    id: '002',
+    number: 2,
+    title: 'Lesson title',
+    vocabulary: Array.from({ length: 5 }, (_, index) => ({
+      word: `word${index}`,
+      translation: 'перевод',
+      context: { en: 'An English example.', ru: 'Пример на русском.' },
+    })),
+    exceptions: [{ title: 'Irregular form', right: 'I **were** ready.' }],
+  };
+  assert.equal(validateLesson(lesson), lesson);
+  lesson.exceptions[0].wrong = 'I was ready.';
+  assert.throws(() => validateLesson(lesson), /неправильные варианты не сохраняются/);
 });
 
 test('reads only the final model output from an agentic interaction', () => {

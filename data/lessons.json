@@ -14,11 +14,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/HJwTaPns-D0?si=TECq4jjPPzv8cPLN](https://youtu.be/HJwTaPns-D0?si=TECq4jjPPzv8cPLN)",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 1",
-        "duration": "1:29:02"
+        "url": "[https://youtu.be/HJwTaPns-D0?si=TECq4jjPPzv8cPLN](https://youtu.be/HJwTaPns-D0?si=TECq4jjPPzv8cPLN)"
       },
-      "summary": "Первый урок практического курса А0 по построению базовых утверждений в Present Simple. Разбираются порядок слов, место наречий частоты и обстоятельств, а также частые устойчивые выражения и ловушки перевода.",
       "rules": [
         {
           "title": "Базовое утверждение в Present Simple",
@@ -246,7 +243,6 @@
         {
           "title": "go без предлога to",
           "explanation": "После **go** обычно ставится **to** (например, *go to work*), но перед **home**, **back**, **here**, **there** предлог **to** не используется.",
-          "wrong": "I **go to there**.",
           "right": "I **go there**.",
           "examples": [
             {
@@ -258,7 +254,6 @@
         {
           "title": "«очень» перед глаголом — really, а не very",
           "explanation": "Перед глаголом для усиления используется **really** («действительно / реально / очень»), а не **very**.",
-          "wrong": "I **very want** it.",
           "right": "I **really want** it.",
           "examples": [
             {
@@ -270,7 +265,6 @@
         {
           "title": "this перед существительным, it по умолчанию отдельно",
           "explanation": "Когда есть конкретное существительное («это место», «эта идея»), используется **this**; когда «это» стоит само по себе как дополнение, по умолчанию используется **it**.",
-          "wrong": "I like **it place**.",
           "right": "I like **this place**.",
           "examples": [
             {
@@ -282,7 +276,6 @@
         {
           "title": "this (ед. ч.) и these (мн. ч.)",
           "explanation": "**this** используется в единственном числе, а **these** — во множественном числе.",
-          "wrong": "I like **this videos**.",
           "right": "I like **these videos**.",
           "examples": [
             {
@@ -381,11 +374,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/dN5KiZOGFyY?si=fdffD_qeOtLyHO5t](https://youtu.be/dN5KiZOGFyY?si=fdffD_qeOtLyHO5t)",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 2",
-        "duration": "1:36:30"
+        "url": "[https://youtu.be/dN5KiZOGFyY?si=fdffD_qeOtLyHO5t](https://youtu.be/dN5KiZOGFyY?si=fdffD_qeOtLyHO5t)"
       },
-      "summary": "Второй урок практического курса А0 о построении утверждений в Present Simple с he, she и it, правописании и произношении окончаний -s/-es, объектных и притяжательных местоимениях, а также устойчивых выражениях.",
       "rules": [
         {
           "title": "Present Simple: he / she / it + глагол с окончанием",
@@ -578,7 +568,6 @@
         {
           "title": "Модальные глаголы без -s",
           "explanation": "После **he / she / it** модальные глаголы (например, **can**) не получают окончание **-s**.",
-          "wrong": "He **cans** speak English.",
           "right": "He **can** speak English.",
           "examples": [
             {
@@ -590,7 +579,6 @@
         {
           "title": "do и make в устойчивых выражениях",
           "explanation": "По умолчанию «делать» — **do**, но в сочетании **make mistakes** («делать ошибки») используется **make**.",
-          "wrong": "He often **does mistakes**.",
           "right": "He often **makes mistakes**.",
           "examples": [
             {
@@ -602,7 +590,6 @@
         {
           "title": "Объектные и притяжательные местоимения",
           "explanation": "Местоимения **him / their** ставятся отдельно («его / их»), а **his / their** — перед существительным («его / их [что-то]»).",
-          "wrong": "I see **him friend**.",
           "right": "I see **his friend**.",
           "examples": [
             {
@@ -614,7 +601,6 @@
         {
           "title": "that / those («тот / те»)",
           "explanation": "**that** используется для единственного числа («тот, та, то»), а **those** — для множественного («те»).",
-          "wrong": "I understand **that people**.",
           "right": "I understand **those people**.",
           "examples": [
             {
@@ -717,11 +703,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/BbmUlE3K6Bg?si=qBbqkO4wHxmpx4KS](https://youtu.be/BbmUlE3K6Bg?si=qBbqkO4wHxmpx4KS)",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 3",
-        "duration": "1:09:15"
+        "url": "[https://youtu.be/BbmUlE3K6Bg?si=qBbqkO4wHxmpx4KS](https://youtu.be/BbmUlE3K6Bg?si=qBbqkO4wHxmpx4KS)"
       },
-      "summary": "Третий урок практического курса А0 посвящён употреблению неопределённого артикля a / an и случаям, когда артикль не ставится. Также разбираются конструкции have / has, исчисляемые и неисчисляемые существительные и частые словосочетания.",
       "rules": [
         {
           "title": "Когда ставить a, an или не ставить артикль",
@@ -906,7 +889,6 @@
         {
           "title": "a university — несмотря на гласную букву u",
           "explanation": "Слово **university** начинается с гласной буквы, но первый звук согласный, поэтому ставится артикль **a**, а не **an**.",
-          "wrong": "I see **an university**.",
           "right": "I see **a university**.",
           "examples": [
             {
@@ -918,7 +900,6 @@
         {
           "title": "money и time — неисчисляемые в английском",
           "explanation": "Слова **money** («деньги») и **time** («время») в английском языке неисчисляемые, поэтому перед ними не ставится артикль **a / an**.",
-          "wrong": "I have **a money**.",
           "right": "I have **money**.",
           "examples": [
             {
@@ -930,7 +911,6 @@
         {
           "title": "this money — единственное число в английском",
           "explanation": "Слово **money** в английском языке рассматривается как единственное число, поэтому «эти деньги» передаётся как **this money**.",
-          "wrong": "I have **these money**.",
           "right": "I have **this money**.",
           "examples": [
             {
@@ -1024,11 +1004,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=xboNpbNMFDQ",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 4",
-        "duration": "1:18:08"
+        "url": "https://www.youtube.com/watch?v=xboNpbNMFDQ"
       },
-      "summary": "Четвёртый урок курса А0 посвящён выбору артиклей a, an, the и нулевого артикля с исчисляемыми, неисчисляемыми и словами во множественном числе. Также разбираются существительные-исключения во множественном числе, окончание -s в Present Simple, конструкция like + V-ing / to + V1 и порядок слов с усилителями.",
       "rules": [
         {
           "title": "Выбор артикля: a / an, the или без артикля",
@@ -1466,13 +1443,11 @@
         {
           "title": "Артикль a / an не ставится после числительных",
           "explanation": "Если перед существительным стоит цифра (**one, two, three…**), неопределённый артикль **a / an** уже не используется.",
-          "wrong": "I have **a one** brother.",
           "right": "I have **one** brother."
         },
         {
           "title": "Артикль a / an не ставится с неисчисляемыми и во множественном числе",
           "explanation": "С неисчисляемыми существительными (**time, seafood, chocolate**) и во множественном числе артикль **a / an** не употребляется.",
-          "wrong": "I have **a** time.",
           "right": "I have time.",
           "examples": [
             {
@@ -1504,13 +1479,11 @@
         {
           "title": "После like нельзя ставить голый глагол",
           "explanation": "После **like** необходимо использовать **V-ing** или **to + V1**.",
-          "wrong": "I **like swim**.",
           "right": "I **like swimming**."
         },
         {
           "title": "«Очень» при глаголе: really или very much, а не very",
           "explanation": "Слово **very** не ставится перед глаголом; вместо него используют **really** перед глаголом или **very much / so much / a lot** в конце.",
-          "wrong": "I **very like** it.",
           "right": "I **really like** it."
         }
       ],
@@ -1603,11 +1576,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=sKIEVln-rKQ",
-        "title": "Английский язык по плейлистам. A0 Beginner. Урок 5",
-        "duration": "1:01:19"
+        "url": "https://www.youtube.com/watch?v=sKIEVln-rKQ"
       },
-      "summary": "Пятый урок курса A0 посвящён конструкциям **want to** и **'d like to** с глаголами, включая формы с **he / she**. Разбираются объектные и притяжательные местоимения (**him / his**, **her**, **them / their**, **us / our**), артикли с исчисляемыми существительными и профессиями, а также названия стран и устойчивые выражения со словом **abroad** и **speak English**.",
       "rules": [
         {
           "title": "Конструкция want to + глагол",
@@ -1898,7 +1868,6 @@
         {
           "title": "go there и go abroad без предлога to",
           "explanation": "Перед странами, городами и словом *place* после **go** ставится **to**, но с **there** и **abroad** предлог **to** не используется.",
-          "wrong": "I want to **go to abroad**.",
           "right": "I want to **go abroad**.",
           "examples": [
             {
@@ -1910,7 +1879,6 @@
         {
           "title": "this week, next week / month / year без предлога",
           "explanation": "В выражениях «на этой неделе», «на следующей неделе», «в следующем месяце», «в следующем году» предлоги *на* и *в* на английский не переводятся.",
-          "wrong": "I want to do it **on this week**.",
           "right": "I want to do it **this week**.",
           "examples": [
             {
@@ -1922,7 +1890,6 @@
         {
           "title": "the United States всегда с артиклем the",
           "explanation": "Названия стран **England**, **Germany**, **France**, **America** употребляются без артикля, а **the United States** — обязательно с **the**.",
-          "wrong": "I want to visit **United States**.",
           "right": "I want to visit **the United States**.",
           "examples": [
             {
@@ -1934,7 +1901,6 @@
         {
           "title": "Профессия и число один: не забывать и не дублировать a",
           "explanation": "Перед профессией после **be / become** артикль **a** обязателен, а при наличии числительного (**one**, **two**) артикль **a** не ставится.",
-          "wrong": "She wants to **be doctor**.",
           "right": "She wants to **be a doctor**.",
           "examples": [
             {
@@ -1946,7 +1912,6 @@
         {
           "title": "he wants, но he'd like без -s",
           "explanation": "С местоимениями **he / she** у **want** добавляется **-s** (*wants*), а в конструкции **'d like** (**would like**) окончание **-s** не добавляется.",
-          "wrong": "**He'd likes** to live in America.",
           "right": "**He'd like** to live in America.",
           "examples": [
             {
@@ -2036,11 +2001,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=X8X5RCbpV-U",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 6",
-        "duration": "34:33"
+        "url": "https://www.youtube.com/watch?v=X8X5RCbpV-U"
       },
-      "summary": "Шестой урок курса А0 посвящён построению отрицательных предложений в Present Simple с помощью **don't**. Разбираются конструкции с **want to** и **I'd like to**, разница между **another** и **other**, **do** и **make**, **say**, **talk about** и **discuss**, а также употребление артиклей с профессиями и неисчисляемыми словами.",
       "rules": [
         {
           "title": "Отрицание в Present Simple с I / we / you / they",
@@ -2381,7 +2343,6 @@
         {
           "title": "Неисчисляемые time, money, tea, coffee без артикля",
           "explanation": "Слова **time**, **money**, **tea** и **coffee** в английском языке неисчисляемые, поэтому артикль перед ними не ставится.",
-          "wrong": "We don't have **a time**.",
           "right": "We don't have **time**.",
           "examples": [
             {
@@ -2393,7 +2354,6 @@
         {
           "title": "Артикль a перед профессией",
           "explanation": "Перед названием профессии в единственном числе обязательно ставится артикль **a**.",
-          "wrong": "I want to be **manager**.",
           "right": "I want to be **a manager**.",
           "examples": [
             {
@@ -2405,7 +2365,6 @@
         {
           "title": "do и make в устойчивых сочетаниях",
           "explanation": "Со словом *business* используется **do**, а со словом *mistakes* обязательно используется **make**.",
-          "wrong": "I don't **do mistakes**.",
           "right": "I don't **make mistakes**.",
           "examples": [
             {
@@ -2431,7 +2390,6 @@
         {
           "title": "live here без предлога in",
           "explanation": "С указанием места вроде *this place* нужен предлог **in** (*live in this place*), но перед словом **here** предлог не ставится.",
-          "wrong": "I want to **live in here**.",
           "right": "I want to **live here**.",
           "examples": [
             {
@@ -2522,10 +2480,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=oLF6u_4huzc",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 7"
+        "url": "https://www.youtube.com/watch?v=oLF6u_4huzc"
       },
-      "summary": "Седьмой урок курса А0 посвящён отрицательным предложениям в Present Simple с don't и doesn't. Разбираются конструкции с like и have, употребление some и any, устойчивая фраза use the Internet, сложные предложения, местоимения them и their, а также артикль a с исчисляемыми существительными.",
       "rules": [
         {
           "title": "Отрицание в Present Simple: don't и doesn't",
@@ -2904,7 +2860,6 @@
         {
           "title": "Глагол после doesn't пишется без -s",
           "explanation": "Окончание **-s** ставится только в утверждении; в отрицании и вопросе **doesn't** уже берёт его на себя.",
-          "wrong": "He **doesn't works**.",
           "right": "He **doesn't work**.",
           "examples": [
             {
@@ -2916,7 +2871,6 @@
         {
           "title": "Порядок слов в I don't think so",
           "explanation": "В английском **so** («так») ставится в конце фразы после **think**, даже если по-русски мы говорим «я так не думаю».",
-          "wrong": "I **so don't think**.",
           "right": "I **don't think so**.",
           "examples": [
             {
@@ -2928,7 +2882,6 @@
         {
           "title": "Личное местоимение в начале don't like / doesn't like",
           "explanation": "Фразы «мне / ему / им не нравится» строятся с личными местоимениями **I, he, she, they** в роли подлежащего.",
-          "wrong": "**Them don't like** it.",
           "right": "**They don't like** it.",
           "examples": [
             {
@@ -2940,7 +2893,6 @@
         {
           "title": "Не путать them и their",
           "explanation": "**them** используется отдельно после глагола, а **their** — только перед существительным.",
-          "wrong": "I don't see **them friends**.",
           "right": "I don't see **their friends**.",
           "examples": [
             {
@@ -3022,11 +2974,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=-VaWSZk0Wzw",
-        "title": "Английский язык по плейлистам / A0_Beginner / Урок_8",
-        "duration": "55:38"
+        "url": "https://www.youtube.com/watch?v=-VaWSZk0Wzw"
       },
-      "summary": "Урок посвящён построению утверждений и отрицаний с глаголом need, разнице между another и other, also и too, а также глаголам речи say, tell, speak и talk. Разбираются артикли с исчисляемыми и неисчисляемыми существительными и более сложные предложения с союзами because, that и who.",
       "rules": [
         {
           "title": "Конструкция с need в утверждении и отрицании",
@@ -3514,7 +3463,6 @@
         {
           "title": "Артикль с неисчисляемыми и числительными",
           "explanation": "С неисчисляемыми (**help, money, time, free time**) и при наличии числительного (**one**) артикль **a** не ставится, а перед исчисляемым существительным в ед. ч. без числительного он обязателен.",
-          "wrong": "He has **problem**. / They need **a money**.",
           "right": "He has **a problem**. / They need **money**.",
           "examples": [
             {
@@ -3530,7 +3478,6 @@
         {
           "title": "play без предлога",
           "explanation": "После **play** названия игр и видов спорта идут напрямую, без предлога «в».",
-          "wrong": "I don't want to **play in this game**.",
           "right": "I don't want to **play this game**.",
           "examples": [
             {
@@ -3675,11 +3622,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=jLguuGR53Fg",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 9",
-        "duration": "45:39"
+        "url": "https://www.youtube.com/watch?v=jLguuGR53Fg"
       },
-      "summary": "Девятый урок курса А0 посвящён построению вопросов в Present Simple с глаголом для местоимений I, we, you, they. Разбираются базовая формула с Do, альтернативные и сложные вопросы, вопросы с like и want to, а также употребление any и артиклей.",
       "rules": [
         {
           "title": "Общий и альтернативный вопрос с Do",
@@ -4147,11 +4091,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=vWVdiJduI-Q",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 10",
-        "duration": "37:26"
+        "url": "https://www.youtube.com/watch?v=vWVdiJduI-Q"
       },
-      "summary": "Десятый урок курса А0 посвящён построению вопросов в Present Simple с местоимениями he, she, it через вспомогательный глагол does. Разбираются альтернативные вопросы с or, место наречий really и often, конструкция want to + глагол, артикль a, сложные вопросы с that и устойчивые фразы.",
       "rules": [
         {
           "title": "Вопросы в Present Simple с Does (he / she / it)",
@@ -4699,7 +4640,6 @@
         {
           "title": "В вопросе с Does к глаголу не добавляется -s",
           "explanation": "Вспомогательный глагол **Does** уже забирает на себя окончание **-s**, поэтому основной глагол остаётся в начальной форме **V1**.",
-          "wrong": "Does he **works**?",
           "right": "Does he **work**?",
           "examples": [
             {
@@ -4711,7 +4651,6 @@
         {
           "title": "Окончание -s сохраняется во второй части после that",
           "explanation": "Действие **Does** касается только первой части вопроса; после **that** для **he / she / it** к глаголу добавляется **-s**.",
-          "wrong": "Does he know that she **live** there?",
           "right": "Does he know that she **lives** there?",
           "examples": [
             {
@@ -4723,13 +4662,11 @@
         {
           "title": "near без предлога «с»",
           "explanation": "По-русски мы говорим «рядом **с** этим местом», но после **near** никакой предлог не ставится.",
-          "wrong": "Do you live **near with** this place?",
           "right": "Do you live **near** this place?"
         },
         {
           "title": "listen требует предлога to",
           "explanation": "Когда после **listen** указывается объект («слушать музыку»), обязательно используется предлог **to**.",
-          "wrong": "Do you often **listen music**?",
           "right": "Do you often **listen to music**?"
         }
       ],
@@ -4804,11 +4741,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=2K30u8hGee4",
-        "title": "Английский язык по плейлистам. A0_Beginner. Урок 11",
-        "duration": "39:58"
+        "url": "https://www.youtube.com/watch?v=2K30u8hGee4"
       },
-      "summary": "Урок посвящён смешанной практике вопросов в Present Simple с **do** и **does**. Разбираются место наречий, выбор артиклей, местоимение **any**, указательные местоимения **this/that/these/those**, а также сложные вопросы с инфинитивом и **can**.",
       "rules": [
         {
           "title": "Вопросы в Present Simple: Do и Does",
@@ -5169,7 +5103,6 @@
         {
           "title": "Окончание -s не ставится после does",
           "explanation": "После **does** основной глагол используется в начальной форме без **-s** (в том числе **have**, а не **has**).",
-          "wrong": "Does he **has** a car?",
           "right": "Does he **have** a car?",
           "examples": [
             {
@@ -5181,7 +5114,6 @@
         {
           "title": "После can не ставится частица to",
           "explanation": "После модального глагола **can** глагол идёт напрямую без **to**.",
-          "wrong": "Do you know how we can **to get** there?",
           "right": "Do you know how we can **get** there?",
           "examples": [
             {
@@ -5193,7 +5125,6 @@
         {
           "title": "come home без предлога to",
           "explanation": "Устойчивая фраза «приходить домой» строится без предлога.",
-          "wrong": "Do you usually **come to home** late?",
           "right": "Do you usually **come home** late?",
           "examples": [
             {
@@ -5311,11 +5242,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=1Nwp7mAemxQ",
-        "title": "Английский язык по плейлистам. Практический курс по приложению English Galaxy. A0. Урок 12",
-        "duration": "39:23"
+        "url": "https://www.youtube.com/watch?v=1Nwp7mAemxQ"
       },
-      "summary": "Урок посвящён построению специальных вопросов в Present Simple с вопросительными словами и конструкциями. Разбираются порядок слов, выбор вспомогательного глагола do или does, место наречия usually и устойчивые выражения с предлогами.",
       "rules": [
         {
           "title": "Специальный вопрос в Present Simple",
@@ -5723,7 +5651,6 @@
         {
           "title": "В вопросе с does окончание -s к глаголу не добавляется",
           "explanation": "Окончание **-s** ставится только в утверждении с **he / she / it**, а в вопросе его забирает вспомогательный глагол **does**.",
-          "wrong": "Where does she **lives**?",
           "right": "Where does she **live**?",
           "examples": [
             {
@@ -5735,7 +5662,6 @@
         {
           "title": "Обязательный вспомогательный глагол do / does",
           "explanation": "В русском языке после вопросительного слова сразу идёт подлежащее, но в английском вопросе с действием нужен глагол **do** или **does**.",
-          "wrong": "Where **you live**?",
           "right": "Where **do you live**?",
           "examples": [
             {
@@ -5747,7 +5673,6 @@
         {
           "title": "Частица to между want и вторым глаголом",
           "explanation": "После **want** перед следующим глаголом необходимо ставить частицу **to**.",
-          "wrong": "What do you **want say**?",
           "right": "What do you **want to say**?",
           "examples": [
             {
@@ -5861,11 +5786,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=OGNadrsVLLg",
-        "title": "Английский язык с нуля до продвинутого уровня. Практический курс по приложению English Galaxy. А0. Урок 13",
-        "duration": "57:05"
+        "url": "https://www.youtube.com/watch?v=OGNadrsVLLg"
       },
-      "summary": "Урок посвящён утвердительным предложениям с глаголом **to be** (**am**, **is**, **are**) в Present Simple, когда в предложении нет обычного глагола. Разбираются прилагательные с усилителями (**very**, **really**, **so**, **too**), выбор артикля перед существительными, указание возраста, страны и сложные предложения с **I think** и **I see**.",
       "rules": [
         {
           "title": "Глагол to be в Present Simple (I, he, she, it, we, you, they)",
@@ -6287,7 +6209,6 @@
         {
           "title": "Нельзя пропускать to be, когда нет глагола",
           "explanation": "По-русски глагол «есть» обычно опускается, но в английском в Present Simple при отсутствии глагола действия связка **am / is / are** обязательна.",
-          "wrong": "I **ready**.",
           "right": "I **am ready**.",
           "examples": [
             {
@@ -6299,7 +6220,6 @@
         {
           "title": "После to be ставится прилагательное, а не наречие (good vs well)",
           "explanation": "Даже если по-русски слово звучит как наречие («хорошо», «дёшево», «дорого», «легко»), после **to be** используется прилагательное (**good**, **cheap**, **expensive**, **easy**).",
-          "wrong": "It **is well**.",
           "right": "It **is good**.",
           "examples": [
             {
@@ -6311,7 +6231,6 @@
         {
           "title": "Возраст: нельзя говорить years без old",
           "explanation": "Возраст можно назвать просто числом или добавить целиком **years old**, но оставлять одно слово **years** без **old** грамматически неверно.",
-          "wrong": "I **am 30 years**.",
           "right": "I **am 30 years old**.",
           "examples": [
             {
@@ -6323,7 +6242,6 @@
         {
           "title": "Артикль с профессиями и неисчисляемыми существительными",
           "explanation": "Перед профессиями и исчисляемыми существительными в единственном числе нужен артикль **a / an**, а перед неисчисляемыми (*love, freedom, independence, happiness*) артикль не ставится.",
-          "wrong": "I **am student**.",
           "right": "I **am a student**.",
           "examples": [
             {
@@ -6335,7 +6253,6 @@
         {
           "title": "the United States употребляется с артиклем the",
           "explanation": "Названия стран вроде *Russia* или *England* используются без артикля, а *the United States* — с определённым артиклем **the**.",
-          "wrong": "She **is from United States**.",
           "right": "She **is from the United States**."
         }
       ],
@@ -6437,11 +6354,8 @@
         "a0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=znXi4zipIMQ",
-        "title": "Английский язык по плейлистам. A0_Beginner. Урок 14",
-        "duration": "26:57"
+        "url": "https://www.youtube.com/watch?v=znXi4zipIMQ"
       },
-      "summary": "Урок посвящён кратким формам глагола to be, которые носители языка чаще всего используют в речи. Разбираются конструкция to be + прилагательное, обозначение возраста, слова-усилители, сложные предложения и употребление артикля a после It's.",
       "rules": [
         {
           "title": "Краткие формы глагола to be в настоящем времени",
@@ -6907,7 +6821,6 @@
         {
           "title": "Возраст: years old, а не просто years",
           "explanation": "При указании возраста можно сказать просто число или добавить **years old**, но нельзя оставлять только слово **years**.",
-          "wrong": "I'm 40 **years**.",
           "right": "I'm 40 **years old**.",
           "examples": [
             {
@@ -6929,7 +6842,6 @@
         {
           "title": "Артикль a перед problem и mistake, но не перед money",
           "explanation": "Слово **money** в английском языке неисчисляемое, поэтому артикль **a** перед ним не ставится, а перед **problem** и **mistake** в единственном числе артикль **a** обязателен.",
-          "wrong": "It's **problem**.",
           "right": "It's **a problem**.",
           "examples": [
             {
@@ -7011,11 +6923,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://www.youtube.com/watch?v=EWxo4XaViNk",
-        "title": "Английский язык с нуля до продвинутого. Практический курс по приложению English Galaxy. А0. Урок 15",
-        "duration": "32:29"
+        "url": "https://www.youtube.com/watch?v=EWxo4XaViNk"
       },
-      "summary": "Урок курса А0 по построению отрицательных предложений с глаголом **to be** в Present Simple с помощью кратких форм (**I'm not**, **isn't**, **aren't**). Разбираются усилители **so** и **really**, выбор между отрицанием и словами с отрицательными приставками, превосходная степень **the best** и слова-ловушки **tired** и **afraid**.",
       "rules": [
         {
           "title": "Отрицательные формы глагола to be",
@@ -7405,7 +7314,6 @@
         {
           "title": "tired — прилагательное, требует to be",
           "explanation": "По-русски «устал» звучит как глагол, но в английском **tired** — это прилагательное, поэтому обязательно нужна форма **to be**.",
-          "wrong": "I **tired**.",
           "right": "I'm **tired**.",
           "examples": [
             {
@@ -7417,7 +7325,6 @@
         {
           "title": "afraid — прилагательное, требует to be",
           "explanation": "Как и **tired**, слово **afraid** («боится») является прилагательным и употребляется с **to be**.",
-          "wrong": "He **afraid**.",
           "right": "He **is afraid**.",
           "examples": [
             {
@@ -7531,11 +7438,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Урок 16 [проверить]",
-        "duration": "19:36 [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок посвящён построению общих вопросов в Present Simple с глаголом to be (am, are, is) для всех местоимений. Разбираются вопросы с прилагательными, местами, профессиями и артиклями, усилитель really, а также вопросы выбора и уточнения с or и or not.",
       "rules": [
         {
           "title": "Общий вопрос с глаголом to be в Present Simple",
@@ -7829,7 +7733,6 @@
         {
           "title": "Артикль a перед профессией и the перед best",
           "explanation": "Перед профессией в единственном числе необходим артикль **a**, а перед превосходной степенью **best** ставится **the**.",
-          "wrong": "Are you **student**? / Is it **best** price?",
           "right": "Are you **a student**? / Is it **the best** price?"
         },
         {
@@ -7926,11 +7829,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
-        "duration": "27:25–31:15 [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Фрагмент урока посвящён построению специальных вопросов с формой глагола to be (is или are), когда в роли подлежащего выступает существительное или фраза с ним, а не личное местоимение. Разбираются вопросы со словами Where, How much и How far на примерах с предметами, людьми и местами.",
       "rules": [
         {
           "title": "Выбор is или are при существительном в роли подлежащего",
@@ -8189,11 +8089,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
-        "duration": "21:22 [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок посвящён разграничению двух случаев в Present Simple: когда в предложении есть обычный глагол действия (форма to be не нужна) и когда глагола нет (обязательна форма to be). Разбираются примеры с состояниями, местом, происхождением, прилагательными и частыми ловушками перевода.",
       "rules": [
         {
           "title": "Обычный глагол действия vs форма to be в Present Simple",
@@ -8541,11 +8438,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
-        "duration": "31:35 [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок посвящён построению отрицаний в Present Simple при наличии обычного глагола (don't / doesn't + V1) и при отсутствии глагола действия (формы to be: 'm not / isn't / aren't). Разбираются прилагательные после to be, seem и look, артикли, неисчисляемые существительные и сложные предложения.",
       "rules": [
         {
           "title": "Отрицание с обычным глаголом vs отрицание с формой to be",
@@ -8902,13 +8796,11 @@
         {
           "title": "tired и afraid — прилагательные, требуют to be",
           "explanation": "По-русски «устал» и «боится» звучат как глаголы, но в английском **tired** и **afraid** — прилагательные, поэтому с ними употребляется форма **to be**.",
-          "wrong": "I **don't tired**. / He **doesn't afraid**.",
           "right": "I'm not tired. / He **isn't afraid**."
         },
         {
           "title": "agree — глагол, отрицается через don't",
           "explanation": "В русском языке используется краткое прилагательное «согласен», но в английском **agree** — глагол, поэтому для **I** отрицание строится как **I don't agree**.",
-          "wrong": "I'm not agree.",
           "right": "I **don't agree**.",
           "examples": [
             {
@@ -8920,7 +8812,6 @@
         {
           "title": "money и time — неисчисляемые, артикль a не ставится",
           "explanation": "С неисчисляемыми существительными **money** и **time** неопределённый артикль **a** не используется; **money** согласуется как единственное число (**this money**).",
-          "wrong": "I **don't have a time** now.",
           "right": "I **don't have time** now.",
           "examples": [
             {
@@ -8936,7 +8827,6 @@
         {
           "title": "Артикль a перед профессией и mistake в ед. числе",
           "explanation": "Перед исчисляемым существительным в единственном числе (включая профессию и слово *mistake* в уроке) ставится артикль **a**.",
-          "wrong": "He **isn't student**. / It **isn't mistake**.",
           "right": "He **isn't a student**. / It **isn't a mistake**."
         }
       ],
@@ -9011,11 +8901,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
-        "duration": "26:52 [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок посвящён построению вопросов в Present Simple, когда в предложении есть обычный глагол действия (используются do / does + V1) или глагола действия нет (на первое место ставится форма глагола to be: am / are / is). Разбираются общие и специальные вопросы, прилагательные после to be и seem, артикли, наречия и устойчивые фразы.",
       "rules": [
         {
           "title": "Общие вопросы: форма to be vs вспомогательный глагол do / does",
@@ -9327,7 +9214,6 @@
         {
           "title": "agree и worry — глаголы, в вопросах требуют do / does",
           "explanation": "В русском языке «согласна» звучит как краткое прилагательное, а «беспокоишься» — глагол, но в английском оба слова **agree** и **worry** — обычные глаголы, поэтому строятся через **do / does** без **to be**.",
-          "wrong": "Are you **agree**? / Are you **worry** about it?",
           "right": "**Do you agree**? / **Do you worry** about it?"
         },
         {
@@ -9343,13 +9229,11 @@
         {
           "title": "Артикль a перед профессией в вопросе с to be",
           "explanation": "Перед названием профессии в единственном числе (например, *a teacher*, *a student*) ставится неопределённый артикль **a**.",
-          "wrong": "Is she **teacher** or not?",
           "right": "Is she **a teacher** or not?"
         },
         {
           "title": "В вопросе с does глагол ставится без -s",
           "explanation": "Вспомогательный глагол **does** забирает окончание на себя, поэтому смысловой глагол (**cost**, **teach**, **feel**, **agree**) остаётся в начальной форме **V1**.",
-          "wrong": "Does she **teaches** English?",
           "right": "Does she **teach** English?"
         }
       ],
@@ -9424,10 +9308,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок знакомит с употреблением важных английских глаголов на примерах в Present Simple, повелительном наклонении и сочетаниях с would like, could, can и want to. Отдельно разбираются порядок слов, артикли, неисчисляемые существительные и сложные предложения.",
       "rules": [
         {
           "title": "Сочетания с would like, could, can и want to",
@@ -9661,13 +9543,11 @@
         {
           "title": "Артикль a перед профессией, но не перед неисчисляемыми",
           "explanation": "Перед названием профессии в единственном числе (*a businessman*) артикль **a** ставится, а перед неисчисляемыми существительными (*seafood*, *free time*) — нет.",
-          "wrong": "He wants to become **businessman**. / I have **a** free time.",
           "right": "He wants to become **a businessman**. / I have free time."
         },
         {
           "title": "После can и could не ставится частица to",
           "explanation": "После **would like** и **want** ставится **to**, а после модальных **can** и **could** смысловой глагол следует сразу без **to**.",
-          "wrong": "I could **to buy** this thing. / I can **to swim**.",
           "right": "I could **buy** this thing. / I can **swim**."
         },
         {
@@ -9743,10 +9623,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок продолжает разбор важных английских глаголов на примерах в Present Simple, вопросах и сочетаниях с want to, can, should, must и Let's. Также рассматриваются повелительное наклонение, неисчисляемые существительные и устойчивые выражения.",
       "rules": [
         {
           "title": "Модальные глаголы should и must, а также should + be + прилагательное",
@@ -9965,7 +9843,6 @@
         {
           "title": "listen требует предлога to перед объектом",
           "explanation": "После **listen** при указании того, кого или что слушают (*listen to me*, *listen to music*), ставится предлог **to**.",
-          "wrong": "Listen **me**. / I often listen **music**.",
           "right": "**Listen to** me. / I often **listen to** music."
         },
         {
@@ -9985,7 +9862,6 @@
         {
           "title": "time и information — неисчисляемые, артикль a не ставится",
           "explanation": "Перед неисчисляемыми существительными **time** и **information** неопределённый артикль **a** не используется.",
-          "wrong": "I don't want to lose **a** time.",
           "right": "I don't want to lose **time**.",
           "examples": [
             {
@@ -10085,10 +9961,8 @@
         "а0"
       ],
       "video": {
-        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)"
       },
-      "summary": "Урок продолжает разбор важных английских глаголов в Present Simple, повелительном наклонении, вопросах и сочетаниях с want to, can, need to и Let's. Также рассматриваются числительные с сотнями и тысячами, артикли, предлоги и устойчивые фразы.",
       "rules": [
         {
           "title": "Сочетания с want to, need to, can / can't и Let's",
@@ -10385,7 +10259,6 @@
         {
           "title": "hundred и thousand без -s при точном числе",
           "explanation": "При указании количества сотен или тысяч (*two hundred*, *five thousand*) слова **hundred** и **thousand** употребляются без **-s**, а окончание **-s** стоит у **dollars**.",
-          "wrong": "It costs two **hundreds** dollars. / It costs five **thousands** dollars.",
           "right": "It costs two **hundred** dollars. / It costs five **thousand** dollars."
         },
         {
@@ -10401,7 +10274,6 @@
         {
           "title": "Неисчисляемые meat, money, time — без артикля a",
           "explanation": "Перед неисчисляемыми существительными **meat**, **money** и **time** неопределённый артикль **a** не ставится.",
-          "wrong": "He doesn't eat **a** meat.",
           "right": "He doesn't eat **meat**.",
           "examples": [
             {
@@ -10417,7 +10289,6 @@
         {
           "title": "Артикль a перед drive a car и send a message",
           "explanation": "В устойчивых сочетаниях **drive a car** («водить машину») и **send a message** («отправить сообщение») перед существительным в единственном числе ставится артикль **a**.",
-          "wrong": "I can drive **car**. / You can send me **message**.",
           "right": "I can drive **a car**. / You can send me **a message**."
         },
         {
@@ -10511,10 +10382,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
       },
-      "summary": "Урок продолжает разбор важных английских глаголов на примерах в Present Simple, вопросах и повелительном наклонении. Особое внимание уделяется глагольному управлению с предлогами (listen to, wait for, look at, write in), сочетаниям like + V-ing и устойчивым выражениям.",
       "rules": [
         {
           "title": "Сочетания с like + глагол-инфинитив / -ing и конструкции с to / can / Let's",
@@ -10793,13 +10662,11 @@
         {
           "title": "listen to и wait for — с обязательным предлогом",
           "explanation": "При указании объекта после **listen** ставится **to** (*listen to me*, *listen to music*), а после **wait** — **for** (*wait for me*).",
-          "wrong": "Listen me. / Wait me.",
           "right": "**Listen to** me. / **Wait for** me."
         },
         {
           "title": "Артикль a перед исчисляемыми в ед. числе (glass, cup, house)",
           "explanation": "Перед исчисляемыми существительными в единственном числе в выражениях урока ставится неопределённый артикль **a** (*a glass of water*, *a cup of tea*, *a cup of coffee*, *a house*).",
-          "wrong": "I'd like to drink glass of water. / They want to build house.",
           "right": "I'd like to drink **a glass** of water. / They want to build **a house**."
         },
         {
@@ -10902,10 +10769,8 @@
         "а0"
       ],
       "video": {
-        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
-        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
       },
-      "summary": "Урок знакомит с образованием простого будущего времени Future Simple с помощью will / 'll для всех местоимений. Разбираются полные и краткие формы, обязательное наличие глагола (включая be при отсутствии глагола действия), конструкции с try to, местоимение в фразовых глаголах и устойчивые выражения.",
       "rules": [
         {
           "title": "Образование Future Simple: will / 'll + глагол",
@@ -11154,7 +11019,6 @@
         {
           "title": "Местоимение в фразе call you back ставится в середину",
           "explanation": "В выражении «перезвонить кому-то» местоимение (*you*) ставится между **call** и **back**.",
-          "wrong": "I'll **call back you**.",
           "right": "I'll **call you back**."
         },
         {
@@ -11170,7 +11034,6 @@
         {
           "title": "Артикль a перед исчисляемым letter в ед. числе",
           "explanation": "Перед исчисляемым существительным в единственном числе (*a letter*) ставится неопределённый артикль **a**.",
-          "wrong": "I will send her **letter**.",
           "right": "I will send her **a letter**."
         },
         {
@@ -11228,6 +11091,3307 @@
           "example": {
             "en": "I'll **call you back**.",
             "ru": "Я перезвоню тебе."
+          }
+        }
+      ]
+    },
+    {
+      "id": "026",
+      "number": 26,
+      "title": "Future Simple в отрицании: will not и won't",
+      "topic": "Грамматика: Future Simple",
+      "tags": [
+        "future simple",
+        "will not",
+        "won't",
+        "отрицание",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Отрицание в Future Simple: полная форма will not и краткая won't",
+          "note": "Отрицание в будущем времени для любого подлежащего (**I, we, you, they, he, she, it** и существительных) строится по формуле **will not + V1** или с помощью краткой формы **won't + V1** (без **to** и без окончания **-s**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Полная форма (will not + V1)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "will not",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to и -s"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **will not buy** these tickets.",
+                      "ru": "Я не буду покупать эти билеты."
+                    },
+                    {
+                      "en": "He **will not go** to work tomorrow.",
+                      "ru": "Он не пойдёт на работу завтра."
+                    },
+                    {
+                      "en": "She **will not agree**.",
+                      "ru": "Она не согласится."
+                    },
+                    {
+                      "en": "We **will not go** to Spain this year.",
+                      "ru": "Мы не поедем в Испанию в этом году."
+                    },
+                    {
+                      "en": "They **will not understand** it.",
+                      "ru": "Они не поймут это."
+                    }
+                  ]
+                },
+                {
+                  "label": "Краткая форма (won't + V1)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "won't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to и -s"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **won't pay** for it.",
+                      "ru": "Я не буду платить за это."
+                    },
+                    {
+                      "en": "He **won't sign** this document.",
+                      "ru": "Он не подпишет этот документ."
+                    },
+                    {
+                      "en": "We **won't go** to the restaurant tonight.",
+                      "ru": "Мы не пойдём в ресторан сегодня вечером."
+                    },
+                    {
+                      "en": "I **won't have** time for it.",
+                      "ru": "У меня не будет времени на это."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Обязательный глагол после will not / won't, в том числе be",
+          "note": "После **will not** или **won't** нельзя оставить конструкцию без глагола: если нет смыслового глагола действия, ставится **be**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Есть ли в предложении глагол действия?",
+              "branches": [
+                {
+                  "label": "Глагола действия нет (признак, статус, место, событие)",
+                  "badge": "will not / won't + be",
+                  "formula": "Subject + will not / won't + be + прилагательное / сущ. / место",
+                  "example": {
+                    "en": "It **will not be** so cheap. / It **won't be a mistake**.",
+                    "ru": "Это не будет так дёшево. / Это не будет ошибкой."
+                  }
+                },
+                {
+                  "label": "Глагол действия есть",
+                  "badge": "will not / won't + V1",
+                  "formula": "Subject + will not / won't + V1",
+                  "example": {
+                    "en": "It **will not help** you. / This situation **will not change** immediately.",
+                    "ru": "Это не поможет тебе. / Эта ситуация не изменится немедленно."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с refuse to и agree to",
+          "note": "После глаголов **refuse** («отказываться») и **agree** («соглашаться») перед следующим глаголом действия ставится частица **to** (**refuse to + V1**, **agree to + V1**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "refuse / agree + to + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "won't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "refuse / agree",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to help us, to do it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It seems to me she **won't refuse to help** us.",
+                      "ru": "Мне кажется, она не откажется помочь нам."
+                    },
+                    {
+                      "en": "I think that he **won't agree to do** it.",
+                      "ru": "Я думаю, что он не согласится сделать это."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "supermarket",
+          "pos": "n.",
+          "ipa": "/ˈsuːpəmɑːkɪt/",
+          "translation": "супермаркет",
+          "context": {
+            "en": "I will not go to this **supermarket**.",
+            "ru": "Я не пойду в этот супермаркет."
+          }
+        },
+        {
+          "word": "sign",
+          "pos": "v.",
+          "ipa": "/saɪn/",
+          "translation": "подписывать",
+          "context": {
+            "en": "He won't **sign** this document.",
+            "ru": "Он не подпишет этот документ."
+          }
+        },
+        {
+          "word": "tonight",
+          "pos": "adv.",
+          "ipa": "/təˈnaɪt/",
+          "translation": "сегодня вечером",
+          "context": {
+            "en": "We won't go to the restaurant **tonight**.",
+            "ru": "Мы не пойдём в ресторан сегодня вечером."
+          }
+        },
+        {
+          "word": "situation",
+          "pos": "n.",
+          "ipa": "/ˌsɪtʃuˈeɪʃn/",
+          "translation": "ситуация",
+          "context": {
+            "en": "This **situation** will not change immediately.",
+            "ru": "Эта ситуация не изменится немедленно."
+          }
+        },
+        {
+          "word": "successful",
+          "pos": "adj.",
+          "ipa": "/səkˈsesfl/",
+          "translation": "успешный",
+          "context": {
+            "en": "That project won't be so **successful**.",
+            "ru": "Тот проект не будет таким успешным."
+          }
+        },
+        {
+          "word": "change",
+          "pos": "v.",
+          "ipa": "/tʃeɪndʒ/",
+          "translation": "меняться, изменять",
+          "context": {
+            "en": "This situation will not **change** immediately.",
+            "ru": "Эта ситуация не изменится немедленно."
+          }
+        },
+        {
+          "word": "immediately",
+          "pos": "adv.",
+          "ipa": "/ɪˈmiːdiətli/",
+          "translation": "немедленно, сразу же",
+          "context": {
+            "en": "This situation will not change **immediately**.",
+            "ru": "Эта ситуация не изменится немедленно."
+          }
+        },
+        {
+          "word": "refuse",
+          "pos": "v.",
+          "ipa": "/rɪˈfjuːz/",
+          "translation": "отказываться",
+          "context": {
+            "en": "It seems to me she won't **refuse** to help us.",
+            "ru": "Мне кажется, она не откажется помочь нам."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "В отрицании с won't нет частицы to перед глаголом",
+          "explanation": "В отличие от конструкции *I want to pay* («я хочу оплатить»), в отрицании будущего времени **I won't pay** («я не буду платить») частица **to** перед глаголом не ставится.",
+          "right": "I **won't pay** for it."
+        },
+        {
+          "title": "Артикль a сохраняется перед существительными в ед. числе (mistake, problem)",
+          "explanation": "Перед исчисляемыми существительными в единственном числе (*a mistake*, *a problem*) артикль **a** сохраняется и в будущем времени.",
+          "right": "It won't be **a mistake**. / It won't be **a problem**."
+        },
+        {
+          "title": "happen to + местоимение («случиться с кем-то»)",
+          "explanation": "В значении «случиться с нами» используется предлог **to** (*happen to us*), а не *with*.",
+          "right": "I think it won't happen **to** us."
+        },
+        {
+          "title": "this year без предлога в",
+          "explanation": "В выражении «в этом году» по-английски используется **this year** без предлога.",
+          "examples": [
+            {
+              "en": "We will not go to Spain **this year**.",
+              "ru": "Мы не поедем в Испанию в этом году."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "go to this shop / go to that party / go to Spain",
+          "translation": "пойти в этот магазин / пойти на ту вечеринку / поехать в Испанию",
+          "example": {
+            "en": "I will not **go to that party**.",
+            "ru": "Я не пойду на ту вечеринку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to work / go to the restaurant",
+          "translation": "пойти на работу / пойти в ресторан",
+          "example": {
+            "en": "We **won't go to the restaurant** tonight.",
+            "ru": "Мы не пойдём в ресторан сегодня вечером."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "happen to + sb",
+          "translation": "случиться с кем-то",
+          "example": {
+            "en": "I think it **won't happen to us**.",
+            "ru": "Я думаю, это не случится с нами."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "this year",
+          "translation": "в этом году",
+          "example": {
+            "en": "We will not go to Spain **this year**.",
+            "ru": "Мы не поедем в Испанию в этом году."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "the best choice / the best decision",
+          "translation": "лучший выбор / лучшее решение",
+          "example": {
+            "en": "It **won't be the best choice**.",
+            "ru": "Это не будет лучшим выбором."
+          }
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "number": 27,
+      "title": "Future Simple в вопросах: порядок слов, глагол be и полезные фразы",
+      "topic": "Грамматика: Future Simple",
+      "tags": [
+        "future simple",
+        "will",
+        "вопросы",
+        "порядок слов",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Общие вопросы в Future Simple: Will + подлежащее + глагол",
+          "note": "В общем вопросе будущего времени на первое место ставится **Will**, затем подлежащее (**you, we, they, he, she, it** или существительное) и начальная форма глагола без **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Will + you",
+                  "parts": [
+                    {
+                      "text": "Will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Will you go** to this party?",
+                      "ru": "Ты пойдёшь на эту вечеринку?"
+                    },
+                    {
+                      "en": "**Will you rent** this apartment?",
+                      "ru": "Ты будешь снимать эту квартиру?"
+                    },
+                    {
+                      "en": "**Will you watch** this match?",
+                      "ru": "Ты будешь смотреть этот матч?"
+                    },
+                    {
+                      "en": "**Will you tell** me about it?",
+                      "ru": "Ты расскажешь мне об этом?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Will + we / they / he / she / it / сущ.",
+                  "parts": [
+                    {
+                      "text": "Will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Will we meet** today?",
+                      "ru": "Мы встретимся сегодня?"
+                    },
+                    {
+                      "en": "**Will they join** us?",
+                      "ru": "Они присоединятся к нам?"
+                    },
+                    {
+                      "en": "**Will he come** to us?",
+                      "ru": "Он придёт к нам?"
+                    },
+                    {
+                      "en": "**Will she go** there with us?",
+                      "ru": "Она пойдёт туда с нами?"
+                    },
+                    {
+                      "en": "**Will it help** me?",
+                      "ru": "Это поможет мне?"
+                    },
+                    {
+                      "en": "**Will my English be** better?",
+                      "ru": "Мой английский будет лучше?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Обязательный глагол be в вопросе при отсутствии глагола действия",
+          "note": "Если в вопросе нет смыслового глагола действия (например, при указании состояния, признака или качества), после подлежащего ставится **be**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Will + подлежащее + be + прилагательное",
+                  "parts": [
+                    {
+                      "text": "Will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "be",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object",
+                      "hint": "free, cheaper, useful, necessary, convenient"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Will you be** free tomorrow?",
+                      "ru": "Ты будешь свободен завтра?"
+                    },
+                    {
+                      "en": "**Will it be** cheaper?",
+                      "ru": "Это будет дешевле?"
+                    },
+                    {
+                      "en": "**Will it be** useful for us?",
+                      "ru": "Это будет полезно для нас?"
+                    },
+                    {
+                      "en": "**Will it be** necessary?",
+                      "ru": "Это будет необходимо?"
+                    },
+                    {
+                      "en": "**Will it be** convenient for her?",
+                      "ru": "Это будет удобно для неё?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Положение слова soon в конце вопроса и to после agree",
+          "note": "Наречие **soon** («скоро») в вопросах ставится в конце предложения, а после **agree** перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой элемент порядка слов или управления отрабатываем?",
+              "branches": [
+                {
+                  "label": "Наречие soon в вопросе",
+                  "badge": "в конце",
+                  "formula": "Will + подлежащее + V1 + soon?",
+                  "example": {
+                    "en": "**Will you come soon**? / **Will they arrive soon**?",
+                    "ru": "Ты скоро придёшь? / Они скоро прибудут?"
+                  }
+                },
+                {
+                  "label": "Согласиться что-то сделать",
+                  "badge": "agree to + V1",
+                  "formula": "Will + подлежащее + agree to + V1?",
+                  "example": {
+                    "en": "**Will she agree to do** it?",
+                    "ru": "Она согласится сделать это?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "rent",
+          "pos": "v.",
+          "ipa": "/rent/",
+          "translation": "снимать, арендовать",
+          "context": {
+            "en": "Will you **rent** this apartment?",
+            "ru": "Ты будешь снимать эту квартиру?"
+          }
+        },
+        {
+          "word": "apartment",
+          "pos": "n.",
+          "ipa": "/əˈpɑːtmənt/",
+          "translation": "квартира",
+          "context": {
+            "en": "Will you rent this **apartment**?",
+            "ru": "Ты будешь снимать эту квартиру?"
+          }
+        },
+        {
+          "word": "join",
+          "pos": "v.",
+          "ipa": "/dʒɔɪn/",
+          "translation": "присоединяться",
+          "context": {
+            "en": "Will they **join** us?",
+            "ru": "Они присоединятся к нам?"
+          }
+        },
+        {
+          "word": "useful",
+          "pos": "adj.",
+          "ipa": "/ˈjuːsfl/",
+          "translation": "полезный",
+          "context": {
+            "en": "Will it be **useful** for us?",
+            "ru": "Это будет полезно для нас?"
+          }
+        },
+        {
+          "word": "necessary",
+          "pos": "adj.",
+          "ipa": "/ˈnesəsəri/",
+          "translation": "необходимый",
+          "context": {
+            "en": "Will it be **necessary**?",
+            "ru": "Это будет необходимо?"
+          }
+        },
+        {
+          "word": "solve",
+          "pos": "v.",
+          "ipa": "/sɒlv/",
+          "translation": "решать (проблему, задачу)",
+          "context": {
+            "en": "Will you **solve** this problem?",
+            "ru": "Ты будешь решать эту проблему?"
+          }
+        },
+        {
+          "word": "convenient",
+          "pos": "adj.",
+          "ipa": "/kənˈviːniənt/",
+          "translation": "удобный",
+          "context": {
+            "en": "Will it be **convenient** for her?",
+            "ru": "Это будет удобно для неё?"
+          }
+        },
+        {
+          "word": "arrive",
+          "pos": "v.",
+          "ipa": "/əˈraɪv/",
+          "translation": "прибывать",
+          "context": {
+            "en": "Will they **arrive** soon?",
+            "ru": "Они скоро прибудут?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "join, go there и go shopping без предлога в английском",
+          "explanation": "В выражениях **join us / join me** («присоединиться к нам / ко мне»), **go there** («пойти туда») и **go shopping** («пойти за покупками») предлог не ставится, даже если по-русски он есть.",
+          "right": "Will they **join us**? / Will you **go there**?",
+          "examples": [
+            {
+              "en": "**Will you go shopping** now?",
+              "ru": "Ты пойдёшь за покупками сейчас?"
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед исчисляемыми в ед. числе (car, house)",
+          "explanation": "Перед исчисляемым существительным в единственном числе в вопросах о покупке или аренде (*a car*, *a house*) ставится артикль **a**.",
+          "right": "Will you buy **a car**? / Will he buy **a house**?"
+        },
+        {
+          "title": "say без указания адресата vs tell при указании кому",
+          "explanation": "Когда просто говорят что-то без указания адресата (*say it*), используется **say**; когда указано, кому говорят или рассказывают (*tell me*), используется **tell**.",
+          "examples": [
+            {
+              "en": "**Will you say** it?",
+              "ru": "Ты скажешь это?"
+            },
+            {
+              "en": "**Will you tell** me about it?",
+              "ru": "Ты расскажешь мне об этом?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "stay in this hotel / stay at this hotel",
+          "translation": "остановиться в этом отеле",
+          "example": {
+            "en": "**Will you stay in this hotel**?",
+            "ru": "Ты остановишься в этом отеле?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to the sea / go to the park / go to the restaurant",
+          "translation": "поехать на море / пойти в парк / пойти в ресторан",
+          "example": {
+            "en": "**Will you go to the sea** now?",
+            "ru": "Ты поедешь на море сейчас?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "useful for us / convenient for her / convenient for you",
+          "translation": "полезно для нас / удобно для неё / удобно для тебя",
+          "example": {
+            "en": "**Will this time be convenient for you**?",
+            "ru": "Это время будет удобным для тебя?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "join us / join me",
+          "translation": "присоединиться к нам / ко мне (без предлога)",
+          "example": {
+            "en": "**Will you join me**?",
+            "ru": "Ты присоединишься ко мне?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "go there / go shopping",
+          "translation": "пойти туда / пойти за покупками (без предлога)",
+          "example": {
+            "en": "**Will you go there** with me?",
+            "ru": "Ты пойдёшь туда со мной?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the best decision / the best choice",
+          "translation": "лучшее решение / лучший выбор",
+          "example": {
+            "en": "**Will it be the best decision**?",
+            "ru": "Это будет лучшим решением?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "number": 28,
+      "title": "Future Simple в специальных вопросах: вопросительные слова и фразы",
+      "topic": "Грамматика: Future Simple",
+      "tags": [
+        "future simple",
+        "will",
+        "специальные вопросы",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Общая формула специальных вопросов в Future Simple",
+          "note": "В специальном вопросе на первом месте стоит вопросительное слово или конструкция, затем вспомогательный глагол **will**, далее подлежащее и смысловой глагол (или **be** при отсутствии глагола действия).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вопр. слово + will + подлежащее + V1",
+                  "parts": [
+                    {
+                      "text": "Where / What / When / Why / How",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Where will you go** now?",
+                      "ru": "Куда ты пойдёшь сейчас?"
+                    },
+                    {
+                      "en": "**What will you do** tomorrow?",
+                      "ru": "Что ты будешь делать завтра?"
+                    },
+                    {
+                      "en": "**When will you come back**?",
+                      "ru": "Когда ты вернёшься?"
+                    },
+                    {
+                      "en": "**How will you do** it?",
+                      "ru": "Как ты это сделаешь?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Вопр. слово + will + подлежащее + be",
+                  "parts": [
+                    {
+                      "text": "When / Why / Where / What time",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "be",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "прилагательное / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**When will you be** ready?",
+                      "ru": "Когда ты будешь готов?"
+                    },
+                    {
+                      "en": "**Why will it be** necessary?",
+                      "ru": "Почему это будет необходимо?"
+                    },
+                    {
+                      "en": "**Where will it be**?",
+                      "ru": "Где это будет?"
+                    },
+                    {
+                      "en": "**What time will it be**?",
+                      "ru": "В какое время это будет?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросительные конструкции How often, What time и How much",
+          "note": "Для вопросов о частоте, времени и стоимости используются конструкции **How often**, **What time** и **How much**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Как часто / Во сколько",
+                  "parts": [
+                    {
+                      "text": "How often / What time",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How often will you go** there?",
+                      "ru": "Как часто ты будешь ходить туда?"
+                    },
+                    {
+                      "en": "**What time will you come back**?",
+                      "ru": "Во сколько ты вернёшься?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Сколько это будет стоить / будет",
+                  "parts": [
+                    {
+                      "text": "How much",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "cost / be",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How much will it cost**?",
+                      "ru": "Сколько это будет стоить?"
+                    },
+                    {
+                      "en": "**How much will it be**?",
+                      "ru": "Сколько это будет?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после tell sb и agree",
+          "note": "После **tell + кому-то** и после **agree** перед следующим глаголом действия ставится **to + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "tell sb to + V1 / agree to + V1",
+                  "parts": [
+                    {
+                      "text": "When / Why",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "tell him / agree",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to do it, to come"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**When will you tell him to do** it?",
+                      "ru": "Когда ты скажешь ему сделать это?"
+                    },
+                    {
+                      "en": "**Why will he agree to come**?",
+                      "ru": "Почему он согласится прийти?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "necessary",
+          "pos": "adj.",
+          "ipa": "/ˈnesəsəri/",
+          "translation": "необходимый",
+          "context": {
+            "en": "Why will it be **necessary**?",
+            "ru": "Почему это будет необходимо?"
+          }
+        },
+        {
+          "word": "possible",
+          "pos": "adj.",
+          "ipa": "/ˈpɒsəbl/",
+          "translation": "возможный",
+          "context": {
+            "en": "When will it be **possible**?",
+            "ru": "Когда это будет возможно?"
+          }
+        },
+        {
+          "word": "graduate",
+          "pos": "v.",
+          "ipa": "/ˈɡrædʒueɪt/",
+          "translation": "оканчивать (университет)",
+          "context": {
+            "en": "When will you **graduate** from university?",
+            "ru": "Когда ты окончишь университет?"
+          }
+        },
+        {
+          "word": "finish",
+          "pos": "v.",
+          "ipa": "/ˈfɪnɪʃ/",
+          "translation": "заканчивать, оканчивать (школу)",
+          "context": {
+            "en": "When will he **finish** school?",
+            "ru": "Когда он окончит школу?"
+          }
+        },
+        {
+          "word": "minute",
+          "pos": "n.",
+          "ipa": "/ˈmɪnɪt/",
+          "translation": "минута",
+          "context": {
+            "en": "I'll call you back in five **minutes**.",
+            "ru": "Я перезвоню тебе через 5 минут."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Местоимение в фразе call me back / call you back ставится в середину",
+          "explanation": "В выражении «перезвонить кому-то» местоимение (*me*, *you*) ставится между **call** и **back**.",
+          "right": "When will you **call me back**? / I'll **call you back** soon."
+        },
+        {
+          "title": "graduate from university vs finish school",
+          "explanation": "Для окончания университета используется **graduate from university**, а для окончания школы — **finish school**.",
+          "examples": [
+            {
+              "en": "When will you **graduate from university**?",
+              "ru": "Когда ты окончишь университет?"
+            },
+            {
+              "en": "When will he **finish school**?",
+              "ru": "Когда он окончит школу?"
+            }
+          ]
+        },
+        {
+          "title": "say без указания адресата vs tell при указании кому",
+          "explanation": "Когда просто говорят что-то (*say it*), употребляется **say**; когда указано, кому говорят (*tell me*, *tell him*), употребляется **tell**.",
+          "examples": [
+            {
+              "en": "When will he **say** it?",
+              "ru": "Когда он скажет это?"
+            },
+            {
+              "en": "When will you **tell him** to do it?",
+              "ru": "Когда ты скажешь ему сделать это?"
+            }
+          ]
+        },
+        {
+          "title": "Предлог for перед приёмами пищи (breakfast, lunch, dinner)",
+          "explanation": "В вопросах «Что будет на завтрак / обед / ужин?» используется предлог **for** (**for breakfast**, **for lunch**, **for dinner**).",
+          "examples": [
+            {
+              "en": "What will be **for breakfast**?",
+              "ru": "Что будет на завтрак?"
+            },
+            {
+              "en": "What will be **for lunch**?",
+              "ru": "Что будет на обед?"
+            },
+            {
+              "en": "What will be **for dinner**?",
+              "ru": "Что будет на ужин?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "go to America / go to the beach",
+          "translation": "поехать в Америку / пойти на пляж",
+          "example": {
+            "en": "When will you **go to the beach**?",
+            "ru": "Когда ты пойдёшь на пляж?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "for breakfast / for lunch / for dinner",
+          "translation": "на завтрак / на обед / на ужин",
+          "example": {
+            "en": "What will be **for dinner**?",
+            "ru": "Что будет на ужин?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "graduate from university",
+          "translation": "окончить университет",
+          "example": {
+            "en": "When will you **graduate from university**?",
+            "ru": "Когда ты окончишь университет?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "get to this place / get to that place",
+          "translation": "добраться до этого места / добраться до того места",
+          "example": {
+            "en": "When will she **get to that place**?",
+            "ru": "Когда она доберётся до того места?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in five minutes / in ten minutes",
+          "translation": "через 5 минут / через 10 минут",
+          "example": {
+            "en": "I'll call you back **in five minutes**.",
+            "ru": "Я перезвоню тебе через 5 минут."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "come back",
+          "translation": "вернуться",
+          "example": {
+            "en": "What time will you **come back**?",
+            "ru": "Во сколько ты вернёшься?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "number": 29,
+      "title": "Future Simple: смешанная практика (утверждение, отрицание, вопросы)",
+      "topic": "Грамматика: Future Simple",
+      "tags": [
+        "future simple",
+        "will",
+        "won't",
+        "вопросы",
+        "who",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Утверждение, отрицание и общий вопрос в Future Simple",
+          "note": "В утверждении по умолчанию используется краткая форма **'ll + V1** (полная — **will + V1**), в отрицании — **won't + V1** (полная — **will not + V1**), а в общем вопросе **Will** ставится перед подлежащим.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение ('ll / will + V1)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'ll / will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I**'ll call** her tonight.",
+                      "ru": "Я позвоню ей сегодня вечером."
+                    },
+                    {
+                      "en": "He**'ll buy** a car this year.",
+                      "ru": "Он купит машину в этом году."
+                    },
+                    {
+                      "en": "I**'ll invite** my friends.",
+                      "ru": "Я приглашу своих друзей."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание (won't / will not + V1)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "won't / will not",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **won't have** this opportunity.",
+                      "ru": "У него не будет этой возможности."
+                    },
+                    {
+                      "en": "I **won't do** it again.",
+                      "ru": "Я не буду делать это снова."
+                    },
+                    {
+                      "en": "It **won't surprise** him.",
+                      "ru": "Это не удивит его."
+                    },
+                    {
+                      "en": "This situation **will not change** immediately.",
+                      "ru": "Эта ситуация не изменится немедленно."
+                    }
+                  ]
+                },
+                {
+                  "label": "Общий вопрос (Will + подлежащее + V1)",
+                  "parts": [
+                    {
+                      "text": "Will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Will you call** her?",
+                      "ru": "Ты позвонишь ей?"
+                    },
+                    {
+                      "en": "**Will you close** the door?",
+                      "ru": "Ты закроешь дверь?"
+                    },
+                    {
+                      "en": "**Will it like** it [проверить]?",
+                      "ru": "Ей понравится это?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Обязательный глагол be и прилагательные в Future Simple",
+          "note": "Если в предложении или вопросе нет смыслового глагола действия, после **will / 'll / won't** ставится глагол **be**, а после него употребляется прилагательное.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "will / 'll / won't + be + прилагательное",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "will / won't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "be",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "less / so",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **will be less effective**.",
+                      "ru": "Это будет менее эффективно."
+                    },
+                    {
+                      "en": "It **won't be so easy** for them.",
+                      "ru": "Это не будет так легко для них."
+                    },
+                    {
+                      "en": "It **won't be so effective**.",
+                      "ru": "Это не будет так эффективно."
+                    },
+                    {
+                      "en": "These things **will be more expensive** [проверить].",
+                      "ru": "Эти вещи будут дороже."
+                    }
+                  ]
+                },
+                {
+                  "label": "Вопрос с be",
+                  "parts": [
+                    {
+                      "text": "Will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "be",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "место / прилагательное",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Will you be at home** tomorrow?",
+                      "ru": "Ты будешь дома завтра?"
+                    },
+                    {
+                      "en": "**Will your brother be at home** tomorrow?",
+                      "ru": "Твой брат будет дома завтра?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Специальные вопросы и два значения Who («кто» и «кого»)",
+          "note": "В специальных вопросах на первом месте стоит вопросительное слово, затем **will**; при **Who** в значении «кто» после **will** сразу идёт глагол, а в значении «кого» — подлежащее и глагол.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой вопрос задаём?",
+              "branches": [
+                {
+                  "label": "Who в значении «кто»",
+                  "badge": "Who will + V1",
+                  "formula": "Who + will + V1 + дополнение",
+                  "example": {
+                    "en": "**Who will do** it?",
+                    "ru": "Кто это будет делать?"
+                  }
+                },
+                {
+                  "label": "Who в значении «кого»",
+                  "badge": "Who will + subj + V1",
+                  "formula": "Who + will + подлежащее + V1",
+                  "example": {
+                    "en": "**Who will you invite**?",
+                    "ru": "Кого ты пригласишь?"
+                  }
+                },
+                {
+                  "label": "Другие вопросительные слова (How, When)",
+                  "badge": "Q-word + will + subj + V1",
+                  "formula": "How / When + will + подлежащее + V1",
+                  "example": {
+                    "en": "**How will it help** me? / **When will you come back**?",
+                    "ru": "Как это поможет мне? / Когда ты вернёшься?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после try",
+          "note": "После глагола **try** («стараться / пытаться») перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I'll try to + V1",
+                  "parts": [
+                    {
+                      "text": "I'll",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "try",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to train more intensively, to learn English"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I**'ll try to train** more intensively.",
+                      "ru": "Я буду стараться тренироваться более интенсивно."
+                    },
+                    {
+                      "en": "I**'ll try to learn** English every day.",
+                      "ru": "Я буду стараться учить английский каждый день."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "another",
+          "pos": "det.",
+          "ipa": "/əˈnʌðə/",
+          "translation": "другой, другая, другое",
+          "context": {
+            "en": "I'll do **another** exercise.",
+            "ru": "Я сделаю другое упражнение."
+          },
+          "note": "Используется с исчисляемым существительным в единственном числе."
+        },
+        {
+          "word": "invite",
+          "pos": "v.",
+          "ipa": "/ɪnˈvaɪt/",
+          "translation": "приглашать",
+          "context": {
+            "en": "I'll **invite** my friends to this party.",
+            "ru": "Я приглашу своих друзей на эту вечеринку."
+          }
+        },
+        {
+          "word": "opportunity",
+          "pos": "n.",
+          "ipa": "/ˌɒpəˈtjuːnəti/",
+          "translation": "возможность",
+          "context": {
+            "en": "He won't have this **opportunity**.",
+            "ru": "У него не будет этой возможности."
+          }
+        },
+        {
+          "word": "surprise",
+          "pos": "v., n.",
+          "ipa": "/səˈpraɪz/",
+          "translation": "удивлять; сюрприз, удивление",
+          "context": {
+            "en": "It won't **surprise** him.",
+            "ru": "Это не удивит его."
+          }
+        },
+        {
+          "word": "return",
+          "pos": "v.",
+          "ipa": "/rɪˈtɜːn/",
+          "translation": "возвращаться, вернуться (более формально)",
+          "context": {
+            "en": "I'll **return** in the evening.",
+            "ru": "Я вернусь вечером."
+          }
+        },
+        {
+          "word": "lose",
+          "pos": "v.",
+          "ipa": "/luːz/",
+          "translation": "проигрывать, терять",
+          "context": {
+            "en": "He thinks they'll **lose**.",
+            "ru": "Он думает, они проиграют."
+          }
+        },
+        {
+          "word": "offer",
+          "pos": "n.",
+          "ipa": "/ˈɒfə/",
+          "translation": "предложение",
+          "context": {
+            "en": "I think he won't like this **offer**.",
+            "ru": "Я думаю, ему не понравится это предложение."
+          }
+        },
+        {
+          "word": "prepare",
+          "pos": "v.",
+          "ipa": "/prɪˈpeə/",
+          "translation": "готовиться, готовить",
+          "context": {
+            "en": "I'll **prepare** for this exam.",
+            "ru": "Я буду готовиться к этому экзамену."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль a перед исчисляемыми в ед. числе (car, exercise)",
+          "explanation": "Перед исчисляемыми существительными в единственном числе в утверждениях (*a car*, *another exercise*) ставится неопределённый артикль **a** / местоимение **another**.",
+          "right": "He'll buy **a car** this year. / I'll do **another** exercise."
+        },
+        {
+          "title": "Варианты «вернуться»: come back, be back, get back, return",
+          "explanation": "В значении «вернуться» по умолчанию используется **come back**, также употребляются **be back**, **get back** и более формальный **return**.",
+          "examples": [
+            {
+              "en": "I'll **come back** soon. / I'll **be back** in two hours.",
+              "ru": "Я скоро вернусь. / Я вернусь через 2 часа."
+            }
+          ]
+        },
+        {
+          "title": "Обязательные предлоги в устойчивых выражениях урока",
+          "explanation": "В выражениях урока используются предлоги **at** (*at home*, *on time*), **for** (*go for a walk*, *prepare for*), **to** (*invite to*) и **at** (*look at*).",
+          "examples": [
+            {
+              "en": "I'll **go for a walk**. / I'll **look at** this photo.",
+              "ru": "Я пойду на прогулку. / Я посмотрю на это фото."
+            },
+            {
+              "en": "I'll **invite** my friends **to** this party.",
+              "ru": "Я приглашу своих друзей на эту вечеринку."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at home",
+          "translation": "дома",
+          "example": {
+            "en": "**Will you be at home** tomorrow?",
+            "ru": "Ты будешь дома завтра?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the evening",
+          "translation": "вечером",
+          "example": {
+            "en": "I'll return **in the evening**.",
+            "ru": "Я вернусь вечером."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "on time",
+          "translation": "вовремя",
+          "example": {
+            "en": "I'll **come there on time**. / I'll **be there on time**.",
+            "ru": "Я приду туда вовремя. / Я буду там вовремя."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go for a walk",
+          "translation": "пойти на прогулку",
+          "example": {
+            "en": "I'll **go for a walk**. / **When will you go for a walk**?",
+            "ru": "Я пойду на прогулку. / Когда ты пойдёшь на прогулку?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "invite + sb + to + sth",
+          "translation": "пригласить кого-то куда-то",
+          "example": {
+            "en": "I'll **invite** my friends **to this party**.",
+            "ru": "Я приглашу своих друзей на эту вечеринку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "look at + sth",
+          "translation": "смотреть / посмотреть на что-то",
+          "example": {
+            "en": "I'll **look at** this photo.",
+            "ru": "Я посмотрю на это фото."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "prepare for + sth",
+          "translation": "готовиться к чему-то",
+          "example": {
+            "en": "I'll **prepare for** this exam.",
+            "ru": "Я буду готовиться к этому экзамену."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "one more time",
+          "translation": "ещё раз",
+          "example": {
+            "en": "I'll do it **one more time**.",
+            "ru": "Я сделаю это ещё раз."
+          }
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "number": 30,
+      "title": "Past Simple: правильные и неправильные глаголы, глагол be",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "правильные глаголы",
+        "неправильные глаголы",
+        "was и were",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Правильные глаголы в Past Simple: V1 + -ed и произношение окончания",
+          "note": "У правильных глаголов прошедшее время образуется добавлением **-ed**; в зависимости от конечного звука оно произносится как **/t/**, **/d/** или **/ɪd/**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как произносится -ed у правильного глагола?",
+              "branches": [
+                {
+                  "label": "После глухих согласных (кроме /t/)",
+                  "badge": "/t/",
+                  "formula": "V1 + -ed → /t/",
+                  "example": {
+                    "en": "I **worked** yesterday. / It really **helped** me.",
+                    "ru": "Я работал вчера. / Это действительно помогло мне."
+                  }
+                },
+                {
+                  "label": "После звонких согласных и гласных",
+                  "badge": "/d/",
+                  "formula": "V1 + -ed → /d/",
+                  "example": {
+                    "en": "We **played** different games. / We **compared** these prices.",
+                    "ru": "Мы играли в разные игры. / Мы сравнили эти цены."
+                  }
+                },
+                {
+                  "label": "После звуков /t/ или /d/",
+                  "badge": "/ɪd/",
+                  "formula": "V1 + -ed → /ɪd/",
+                  "example": {
+                    "en": "I **wanted** more. / I **visited** France last year.",
+                    "ru": "Я хотел большего. / Я посетил Францию в прошлом году."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Неправильные глаголы в Past Simple: вторая форма глагола",
+          "note": "У неправильных глаголов в утверждении Past Simple используется вторая форма (например, **did**, **got**, **made**, **had**, **bought**, **told**, **saw**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Подлежащее + V2",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2",
+                      "role": "verb",
+                      "hint": "вторая форма неправильного глагола"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "They **did** it very well.",
+                      "ru": "Они сделали это очень хорошо."
+                    },
+                    {
+                      "en": "I **got** your message [проверить].",
+                      "ru": "Я получил твоё сообщение."
+                    },
+                    {
+                      "en": "He **made** some mistakes. / He **made a mistake**.",
+                      "ru": "Он сделал несколько ошибок. / Он сделал ошибку."
+                    },
+                    {
+                      "en": "I **had** some questions. / I **bought a ticket**.",
+                      "ru": "У меня было несколько вопросов. / Я купил билет."
+                    },
+                    {
+                      "en": "He **told** me this story. / I **saw** a hotel.",
+                      "ru": "Он рассказал мне эту историю. / Я увидел отель."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Глагол be в Past Simple: was и were",
+          "note": "Когда глагола действия нет, в прошедшем времени используется **was** (для **I, he, she, it**) или **were** (для **we, you, they**).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое подлежащее стоит с формой be в Past Simple?",
+              "branches": [
+                {
+                  "label": "I / he / she / it",
+                  "badge": "was",
+                  "formula": "I / he / she / it + was + прилагательное",
+                  "example": {
+                    "en": "I **was** very busy. / It **was** free.",
+                    "ru": "Я был очень занят. / Это было бесплатно."
+                  }
+                },
+                {
+                  "label": "we / you / they",
+                  "badge": "were",
+                  "formula": "we / you / they + were + прилагательное",
+                  "example": {
+                    "en": "We **were** very happy. / You **were** right.",
+                    "ru": "Мы были очень счастливы. / Ты был прав."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с when в Past Simple",
+          "note": "В придаточном предложении со словом **when** («когда») в английском обязательно ставится подлежащее и глагол в форме Past Simple.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Главная часть + when + подлежащее + V2/-ed",
+                  "parts": [
+                    {
+                      "text": "главная часть (Past Simple)",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "when",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2 / V-ed",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I often **saw** her **when I worked** there.",
+                      "ru": "Я часто видел её, когда я там работал."
+                    },
+                    {
+                      "en": "I often **visited** this place **when I lived** there.",
+                      "ru": "Я часто посещал это место, когда жил там."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "trip",
+          "pos": "n.",
+          "ipa": "/trɪp/",
+          "translation": "поездка",
+          "context": {
+            "en": "I really liked this **trip**.",
+            "ru": "Мне действительно понравилась эта поездка."
+          }
+        },
+        {
+          "word": "app",
+          "pos": "n.",
+          "ipa": "/æp/",
+          "translation": "приложение (разг., от application)",
+          "context": {
+            "en": "I really liked this **app**.",
+            "ru": "Мне действительно понравилось это приложение."
+          }
+        },
+        {
+          "word": "compare",
+          "pos": "v.",
+          "ipa": "/kəmˈpeə/",
+          "translation": "сравнивать",
+          "context": {
+            "en": "We **compared** these prices.",
+            "ru": "Мы сравнили эти цены."
+          }
+        },
+        {
+          "word": "price",
+          "pos": "n.",
+          "ipa": "/praɪs/",
+          "translation": "цена",
+          "context": {
+            "en": "We compared these **prices**.",
+            "ru": "Мы сравнили эти цены."
+          }
+        },
+        {
+          "word": "correct",
+          "pos": "v.",
+          "ipa": "/kəˈrekt/",
+          "translation": "исправлять",
+          "context": {
+            "en": "I **corrected** this mistake.",
+            "ru": "Я исправил эту ошибку."
+          }
+        },
+        {
+          "word": "hotel",
+          "pos": "n.",
+          "ipa": "/həʊˈtel/",
+          "translation": "отель",
+          "context": {
+            "en": "I saw **a hotel**.",
+            "ru": "Я увидел отель."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Три варианта произношения окончания -ed",
+          "explanation": "Окончание **-ed** произносится как **/t/** после глухих (кроме *t*), как **/d/** после звонких и гласных, и как **/ɪd/** после звуков *t* и *d*.",
+          "examples": [
+            {
+              "en": "I **worked** (/t/) yesterday. / We **played** (/d/) different games. / I **visited** (/ɪd/) France last year.",
+              "ru": "Я работал вчера. / Мы играли в разные игры. / Я посетил Францию в прошлом году."
+            }
+          ]
+        },
+        {
+          "title": "Неправильные глаголы: формы V1 — V2 — V3",
+          "explanation": "В уроке приведены три формы ряда неправильных глаголов: **do — did — done**, **make — made — made**, **have — had — had**, **buy — bought — bought**, **be — was/were — been**.",
+          "examples": [
+            {
+              "en": "They **did** it very well. / I **bought** some food.",
+              "ru": "Они сделали это очень хорошо. / Я купил немного еды."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед исчисляемыми в ед. числе (mistake, ticket, question, hotel)",
+          "explanation": "Перед исчисляемыми существительными в единственном числе в утверждениях (*a mistake*, *a ticket*, *a question*, *a hotel*) ставится артикль **a**.",
+          "right": "He made **a mistake**. / I bought **a ticket**."
+        },
+        {
+          "title": "last year без предлога в",
+          "explanation": "В сочетании «в прошлом году» по-английски используется **last year** без предлога.",
+          "examples": [
+            {
+              "en": "I visited France **last year**.",
+              "ru": "Я посетил Францию в прошлом году."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "collocation",
+          "phrase": "make mistakes / make a mistake",
+          "translation": "делать ошибки / сделать ошибку",
+          "example": {
+            "en": "He **made some mistakes**.",
+            "ru": "Он сделал несколько ошибок."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "last year",
+          "translation": "в прошлом году",
+          "example": {
+            "en": "I visited France **last year**.",
+            "ru": "Я посетил Францию в прошлом году."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "different games",
+          "translation": "разные игры",
+          "example": {
+            "en": "We played **different games**.",
+            "ru": "Мы играли в разные игры."
+          }
+        }
+      ]
+    },
+    {
+      "id": "031",
+      "number": 31,
+      "title": "Past Simple в отрицании: didn't + начальная форма глагола",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "didn't",
+        "отрицание",
+        "инфинитив",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Отрицание в Past Simple с обычным глаголом: didn't + V1",
+          "note": "Для любого подлежащего (**I, we, you, they, he, she, it** и существительных) в отрицании Past Simple используется краткая форма **didn't** (или полная **did not**) и начальная форма глагола **V1** (вторая форма здесь не нужна).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "didn't + V1 (для всех подлежащих)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "didn't / did not",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "начальная форма, без V2 и -s"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **didn't like** this place.",
+                      "ru": "Мне не понравилось это место."
+                    },
+                    {
+                      "en": "I **didn't go** there yesterday.",
+                      "ru": "Я не ходил туда вчера."
+                    },
+                    {
+                      "en": "We **didn't have** any questions.",
+                      "ru": "У нас не было каких-либо вопросов."
+                    },
+                    {
+                      "en": "They **didn't get** this letter.",
+                      "ru": "Они не получили это письмо."
+                    },
+                    {
+                      "en": "He **didn't have** money.",
+                      "ru": "У него не было денег."
+                    },
+                    {
+                      "en": "She **didn't say** it. / She **didn't see** him yesterday.",
+                      "ru": "Она не говорила этого. / Она не видела его вчера."
+                    },
+                    {
+                      "en": "It **didn't help** me. / It **didn't happen**.",
+                      "ru": "Это не помогло мне. / Это не произошло."
+                    },
+                    {
+                      "en": "Her words **didn't surprise** me.",
+                      "ru": "Её слова не удивили меня."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после want, try и forget в отрицании",
+          "note": "После глаголов **want**, **try** и **forget** перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "didn't want / try / forget + to + V1",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "didn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "want / try / forget",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to talk, to wait, to do"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **didn't want to talk** about it.",
+                      "ru": "Я не хотел говорить об этом."
+                    },
+                    {
+                      "en": "I **didn't want to wait** for it.",
+                      "ru": "Я не хотел ждать этого."
+                    },
+                    {
+                      "en": "I **didn't try to do** it.",
+                      "ru": "Я не пытался сделать это."
+                    },
+                    {
+                      "en": "I **didn't forget to do** it.",
+                      "ru": "Я не забыл сделать это."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросительные слова what и how + to + глагол после didn't know / understand",
+          "note": "Для передачи значения «что сделать / сказать» или «как лучше сделать» используется вопросительное слово (**what**, **how**) и инфинитив **to + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "What to + V1 / How to + V1 + better",
+                  "parts": [
+                    {
+                      "text": "I didn't know / understand",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "what / how",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "to do, to say, to tell him"
+                    },
+                    {
+                      "text": "дополнение / better",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **didn't know what to do**.",
+                      "ru": "Я не знал, что делать."
+                    },
+                    {
+                      "en": "I **didn't know what to say**. / I **didn't know what to tell him**.",
+                      "ru": "Я не знал, что сказать. / Я не знал, что сказать ему."
+                    },
+                    {
+                      "en": "I **didn't understand how to do it better**.",
+                      "ru": "Я не понял, как это лучше сделать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "explain",
+          "pos": "v.",
+          "ipa": "/ɪkˈspleɪn/",
+          "translation": "объяснять",
+          "context": {
+            "en": "He didn't **explain** his decision.",
+            "ru": "Он не объяснил своё решение."
+          }
+        },
+        {
+          "word": "decision",
+          "pos": "n.",
+          "ipa": "/dɪˈsɪʒn/",
+          "translation": "решение",
+          "context": {
+            "en": "He didn't explain his **decision**.",
+            "ru": "Он не объяснил своё решение."
+          }
+        },
+        {
+          "word": "thursday",
+          "pos": "n.",
+          "ipa": "/ˈθɜːzdeɪ/",
+          "translation": "четверг",
+          "context": {
+            "en": "I didn't go to work on **Thursday**.",
+            "ru": "Я не ходил на работу в четверг."
+          }
+        },
+        {
+          "word": "friday",
+          "pos": "n.",
+          "ipa": "/ˈfraɪdeɪ/",
+          "translation": "пятница",
+          "context": {
+            "en": "We didn't discuss it on **Friday**.",
+            "ru": "Мы не обсуждали это в пятницу."
+          }
+        },
+        {
+          "word": "understand",
+          "pos": "v.",
+          "ipa": "/ˌʌndəˈstænd/",
+          "translation": "понимать, понять",
+          "context": {
+            "en": "I think that you didn't **understand** it.",
+            "ru": "Я думаю, что ты не понял это."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "В отрицании с didn't используется первая форма глагола, не вторая",
+          "explanation": "Вторая форма неправильного глагола употребляется только в утверждении; в отрицании с **didn't** ставится начальная форма (**go**, **have**, **get**, **buy**, **make**).",
+          "right": "I didn't **go** there yesterday. / He didn't **have** money."
+        },
+        {
+          "title": "Временные указатели: last year / last week без предлога vs on + день недели",
+          "explanation": "С выражениями **last year** («в прошлом году») и **last week** предлог не ставится, а перед днями недели (*on Thursday*, *on Friday*) используется предлог **on**.",
+          "examples": [
+            {
+              "en": "I didn't go to Spain **last year**.",
+              "ru": "Я не ездил в Испанию в прошлом году."
+            },
+            {
+              "en": "We didn't discuss it **on Friday**.",
+              "ru": "Мы не обсуждали это в пятницу."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед исчисляемыми в ед. числе (car, mistake)",
+          "explanation": "Перед исчисляемыми существительными в единственном числе (*a car*, *a mistake*) в выражениях урока ставится неопределённый артикль **a**.",
+          "right": "He didn't buy **a car**. / He didn't make **a mistake**."
+        },
+        {
+          "title": "money — неисчисляемое в ед. числе (this money)",
+          "explanation": "Существительное **money** («деньги») в английском согласуется как единственное число (**this money**).",
+          "examples": [
+            {
+              "en": "It seems that it didn't cost **this money** [проверить].",
+              "ru": "Мне кажется, что это не стоило этих денег."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "go to that party / go to work / go to Spain",
+          "translation": "пойти на ту вечеринку / пойти на работу / поехать в Испанию",
+          "example": {
+            "en": "I didn't **go to that party**.",
+            "ru": "Я не пошёл на ту вечеринку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "listen to it",
+          "translation": "слушать это",
+          "example": {
+            "en": "He didn't **listen to it**.",
+            "ru": "Он не слушал это."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "on Thursday / on Friday",
+          "translation": "в четверг / в пятницу",
+          "example": {
+            "en": "I didn't go to work **on Thursday**.",
+            "ru": "Я не ходил на работу в четверг."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "wait for it",
+          "translation": "ждать этого",
+          "example": {
+            "en": "I didn't want to **wait for it**.",
+            "ru": "Я не хотел ждать этого."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "last year / last week / last night",
+          "translation": "в прошлом году / на прошлой неделе [проверить] / прошлой ночью",
+          "example": {
+            "en": "He didn't go to the party **last night**.",
+            "ru": "Он не ходил на вечеринку прошлой ночью."
+          }
+        }
+      ]
+    },
+    {
+      "id": "032",
+      "number": 32,
+      "title": "Past Simple в вопросах: Did + подлежащее + начальная форма глагола",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "did",
+        "вопросы",
+        "инфинитив",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Общие вопросы в Past Simple с обычным глаголом: Did + подлежащее + V1",
+          "note": "Для любого подлежащего (**you, they, he, she, it, we, I**) в вопросе Past Simple на первое место ставится **Did**, а смысловой глагол употребляется в начальной форме **V1** (вторая форма здесь не нужна).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Did you + V1",
+                  "parts": [
+                    {
+                      "text": "Did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "начальная форма, без V2"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did you understand** it?",
+                      "ru": "Ты понял это?"
+                    },
+                    {
+                      "en": "**Did you agree**? / **Did you get** my message?",
+                      "ru": "Ты согласился? / Ты получил моё сообщение?"
+                    },
+                    {
+                      "en": "**Did you finish** your work?",
+                      "ru": "Ты закончил свою работу?"
+                    },
+                    {
+                      "en": "**Did you go** to work yesterday?",
+                      "ru": "Ты ходил на работу вчера?"
+                    },
+                    {
+                      "en": "**Did you invite** your friends?",
+                      "ru": "Ты пригласил своих друзей?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Did + they / he / she / it + V1",
+                  "parts": [
+                    {
+                      "text": "Did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "they / he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "начальная форма, без V2 и -s"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did they speak** English? / **Did they come**?",
+                      "ru": "Они говорили по-английски? / Они пришли?"
+                    },
+                    {
+                      "en": "**Did he win**? / **Did he help** you?",
+                      "ru": "Он выиграл? / Он помог тебе?"
+                    },
+                    {
+                      "en": "**Did she answer** you?",
+                      "ru": "Она тебе ответила?"
+                    },
+                    {
+                      "en": "**Did it cost** much more? / **Did it happen** yesterday?",
+                      "ru": "Это стоило намного больше? / Это случилось вчера?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Уточнение «…или нет» в вопросе: or not в конце",
+          "note": "Для уточнения в конце вопроса добавляется оборот **or not**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Did + подлежащее + V1 + ... + or not?",
+                  "parts": [
+                    {
+                      "text": "Did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "it / he",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "happen / say it",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "or not",
+                      "role": "particle"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did it happen or not**?",
+                      "ru": "Это случилось или нет?"
+                    },
+                    {
+                      "en": "**Did he say it or not**?",
+                      "ru": "Он сказал это или нет?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после need, want и how в вопросах Past Simple",
+          "note": "После **need** и **want**, а также после вопросительного слова **how** перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Did you need / want + to + V1",
+                  "parts": [
+                    {
+                      "text": "Did you",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "need / want",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to find it, to see it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did you need to find** it urgently [проверить]?",
+                      "ru": "Тебе нужно было найти это срочно?"
+                    },
+                    {
+                      "en": "**Did you want to see** it?",
+                      "ru": "Ты хотел это увидеть?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Did you know + how to + V1",
+                  "parts": [
+                    {
+                      "text": "Did you know",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "how",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "to do it better"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did you know how to do it better**?",
+                      "ru": "Ты знал, как сделать это лучше?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "answer",
+          "pos": "v.",
+          "ipa": "/ˈɑːnsə/",
+          "translation": "отвечать, ответить",
+          "context": {
+            "en": "Did she **answer** you?",
+            "ru": "Она тебе ответила?"
+          }
+        },
+        {
+          "word": "beginning",
+          "pos": "n.",
+          "ipa": "/bɪˈɡɪnɪŋ/",
+          "translation": "начало",
+          "context": {
+            "en": "Did you see it in the **beginning**?",
+            "ru": "Ты видел это в начале?"
+          }
+        },
+        {
+          "word": "end",
+          "pos": "n.",
+          "ipa": "/end/",
+          "translation": "конец",
+          "context": {
+            "en": "Did you read about it in the **end**?",
+            "ru": "Ты читал об этом в конце?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "В вопросе с Did используется начальная форма глагола, а не вторая",
+          "explanation": "Вторая форма неправильного глагола используется только в утверждении; в вопросе с **Did** ставится первая форма (**understand**, **get**, **come**, **win**, **see**).",
+          "right": "Did you **understand** it? / Did they **come**?"
+        },
+        {
+          "title": "news — единственное число в английском (this news)",
+          "explanation": "Слово **news** («новость / новости») в английском согласуется как единственное число (**this news**).",
+          "examples": [
+            {
+              "en": "**Did you hear this news**?",
+              "ru": "Ты слышал эту новость?"
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед исчисляемым message в ед. числе",
+          "explanation": "Перед исчисляемым существительным в единственном числе (*a message*) в вопросе ставится неопределённый артикль **a**.",
+          "right": "Did you send her **a message**?"
+        },
+        {
+          "title": "Прилагательное strange после seem в вопросе",
+          "explanation": "После глагола **seem** используется прилагательное **strange**, даже если по-русски вопрос звучит как «очень странно».",
+          "examples": [
+            {
+              "en": "**Did it seem very strange**?",
+              "ru": "Это казалось очень странным?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in the beginning / in the end",
+          "translation": "в начале / в конце",
+          "example": {
+            "en": "Did you read about it **in the end**?",
+            "ru": "Ты читал об этом в конце?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to work",
+          "translation": "ходить на работу",
+          "example": {
+            "en": "**Did you go to work** yesterday?",
+            "ru": "Ты ходил на работу вчера?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "much more",
+          "translation": "намного больше",
+          "example": {
+            "en": "**Did it cost much more**?",
+            "ru": "Это стоило намного больше?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "or not",
+          "translation": "или нет",
+          "example": {
+            "en": "**Did it happen or not**?",
+            "ru": "Это случилось или нет?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "033",
+      "number": 33,
+      "title": "Past Simple в специальных вопросах: вопросительные слова и конструкции",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "did",
+        "специальные вопросы",
+        "how many и how much",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Общая формула специальных вопросов в Past Simple с обычным глаголом",
+          "note": "В специальном вопросе на первом месте стоит вопросительное слово или конструкция, затем вспомогательный глагол **did**, подлежащее (**you, it, he** и др.) и начальная форма смыслового глагола **V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вопр. слово + did + подлежащее + V1",
+                  "parts": [
+                    {
+                      "text": "What / When / Why / How / Where",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "начальная форма"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**What did you do** yesterday? / **What did you see**?",
+                      "ru": "Что ты делал вчера? / Что ты увидел?"
+                    },
+                    {
+                      "en": "**What did he answer** you [проверить]?",
+                      "ru": "Что он ответил тебе?"
+                    },
+                    {
+                      "en": "**When did it happen**? / **When did you see** him last time?",
+                      "ru": "Когда это произошло? / Когда ты видел его в последний раз?"
+                    },
+                    {
+                      "en": "**Why did you do** it? / **Why did you buy** this thing?",
+                      "ru": "Почему ты сделал это? / Почему ты купил эту вещь?"
+                    },
+                    {
+                      "en": "**How did it help** you? / **How did he know** about it?",
+                      "ru": "Как это помогло тебе? / Как он узнал об этом?"
+                    },
+                    {
+                      "en": "**Where did you go** yesterday? / **Where did you buy** it?",
+                      "ru": "Куда ты ходил вчера? / Где ты купил это?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросительные конструкции: What time, How much, How often, What + сущ.",
+          "note": "В вопросах с устойчивыми вопросительными конструкциями вся конструкция стоит в начале перед **did** и подлежащим.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "What time / How much / How often",
+                  "parts": [
+                    {
+                      "text": "What time / How much / How often",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**What time did you come home**? / **What time did you get up**?",
+                      "ru": "Во сколько ты пришёл домой? / Во сколько ты встал?"
+                    },
+                    {
+                      "en": "**How much did you pay**? / **How much did it cost**?",
+                      "ru": "Сколько ты заплатил? / Сколько это стоило?"
+                    },
+                    {
+                      "en": "**How often did you do** it? / **How often did you go** there?",
+                      "ru": "Как часто ты делал это? / Как часто ты ходил туда?"
+                    }
+                  ]
+                },
+                {
+                  "label": "What + существительное",
+                  "parts": [
+                    {
+                      "text": "What",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "существительное",
+                      "role": "object",
+                      "hint": "countries, hotel"
+                    },
+                    {
+                      "text": "did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**What countries did you visit**?",
+                      "ru": "Какие страны ты посетил?"
+                    },
+                    {
+                      "en": "**What hotel did you choose**?",
+                      "ru": "Какой отель ты выбрал?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How many + мн. число vs How much + неисчисляемое, и инфинитив after decide / want",
+          "note": "Перед исчисляемым существительным во множественном числе ставится **How many**, перед неисчисляемым — **How much**; после **decide** и **want** используется **to + V1**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую конструкцию или форму глагола выбираем?",
+              "branches": [
+                {
+                  "label": "Сколько + исчисляемое во мн. числе (mistakes)",
+                  "badge": "How many + мн. ч.",
+                  "formula": "How many + сущ. (мн. ч.) + did + подлежащее + V1",
+                  "example": {
+                    "en": "**How many mistakes did you make**?",
+                    "ru": "Сколько ошибок ты сделал?"
+                  }
+                },
+                {
+                  "label": "Сколько + неисчисляемое (time)",
+                  "badge": "How much + неисч.",
+                  "formula": "How much + неисч. сущ. + did + подлежащее + V1",
+                  "example": {
+                    "en": "**How much time did you spend** on it?",
+                    "ru": "Сколько времени ты потратил на это?"
+                  }
+                },
+                {
+                  "label": "Решить / хотеть что-то сделать",
+                  "badge": "decide / want + to + V1",
+                  "formula": "What did you decide / want + to + V1?",
+                  "example": {
+                    "en": "**What did you decide to do**? / **What did you want to do**?",
+                    "ru": "Что ты решил делать? / Что ты хотел сделать?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "choose",
+          "pos": "v.",
+          "ipa": "/tʃuːz/",
+          "translation": "выбирать, выбрать",
+          "context": {
+            "en": "What hotel did you **choose**?",
+            "ru": "Какой отель ты выбрал?"
+          }
+        },
+        {
+          "word": "decide",
+          "pos": "v.",
+          "ipa": "/dɪˈsaɪd/",
+          "translation": "решать, решить",
+          "context": {
+            "en": "What did you **decide** to do?",
+            "ru": "Что ты решил делать?"
+          }
+        },
+        {
+          "word": "country",
+          "pos": "n.",
+          "ipa": "/ˈkʌntri/",
+          "translation": "страна",
+          "context": {
+            "en": "What **countries** did you visit?",
+            "ru": "Какие страны ты посетил?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "How many с исчисляемыми во мн. числе vs How much с неисчисляемыми",
+          "explanation": "Со словом *mistakes* (множественное число) употребляется **How many**, а с неисчисляемым *time* — **How much**.",
+          "right": "**How many** mistakes did you make? / **How much** time did you spend on it?"
+        },
+        {
+          "title": "В вопросе с did смысловой глагол стоит в начальной форме",
+          "explanation": "Вспомогательный глагол **did** указывает на прошедшее время, поэтому основной глагол (**do**, **buy**, **know**, **choose**, **make**) употребляется в первой форме.",
+          "right": "Why did you **buy** this thing? / What hotel did you **choose**?"
+        },
+        {
+          "title": "make mistakes («делать ошибки»)",
+          "explanation": "В значении «делать ошибки» используется глагол **make** в устойчивом сочетании **make mistakes**.",
+          "examples": [
+            {
+              "en": "**How many mistakes did you make**?",
+              "ru": "Сколько ошибок ты сделал?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "spend time on + sth",
+          "translation": "тратить время на что-то",
+          "example": {
+            "en": "How much time did you **spend on it**?",
+            "ru": "Сколько времени ты потратил на это?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "last time",
+          "translation": "в последний раз",
+          "example": {
+            "en": "When did you see him **last time**?",
+            "ru": "Когда ты видел его в последний раз?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "come home / get up",
+          "translation": "прийти домой / встать",
+          "example": {
+            "en": "What time did you **come home**?",
+            "ru": "Во сколько ты пришёл домой?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "034",
+      "number": 34,
+      "title": "Past Simple: практика с правильными глаголами, предлогами и конструкциями",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "правильные глаголы",
+        "предлоги",
+        "инфинитив",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn"
+      },
+      "rules": [
+        {
+          "title": "Правильные глаголы в Past Simple: утверждение, отрицание и вопрос",
+          "note": "В утверждении к правильному глаголу добавляется **-ed** (в некоторых случаях согласная удваивается, как в *controlled*), а в отрицании и вопросе с **didn't / did** используется начальная форма глагола **V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение (V1 + -ed)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 + -ed",
+                      "role": "verb",
+                      "hint": "например, saved, moved, seemed, turned"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **saved** this document. / They **saved** his life.",
+                      "ru": "Я сохранил этот документ. / Они спасли его жизнь."
+                    },
+                    {
+                      "en": "They **moved** to America. / He **moved** to England.",
+                      "ru": "Они переехали в Америку. / Он переехал в Англию."
+                    },
+                    {
+                      "en": "He **turned** right. / We **turned** left.",
+                      "ru": "Он повернул направо. / Мы повернули налево."
+                    },
+                    {
+                      "en": "He **earned** enough money.",
+                      "ru": "Он заработал достаточно денег."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание и вопрос (didn't + V1 / вопр. слово + did + subj + V1)",
+                  "parts": [
+                    {
+                      "text": "Вопр. слово",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "Subject / did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "didn't / subj",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "начальная форма без -ed"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **didn't explain** this thing. / **How did he explain** it?",
+                      "ru": "Она не объяснила эту вещь. / Как он объяснил это?"
+                    },
+                    {
+                      "en": "It **didn't interest** me. / These things **didn't interest** me.",
+                      "ru": "Это не интересовало меня. / Эти вещи не интересовали меня."
+                    },
+                    {
+                      "en": "**What did they produce**? / **How much money did you earn** there?",
+                      "ru": "Что они производили? / Сколько денег ты заработал там?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после decide и want в Past Simple",
+          "note": "После глаголов **decide** («решить») и **want** («хотеть») перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "decided / wanted / didn't want + to + V1",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "didn't",
+                      "role": "aux",
+                      "optional": true
+                    },
+                    {
+                      "text": "decided / wanted / want",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to stay at home, to visit, to train, to dance"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **decided to stay** at home.",
+                      "ru": "Я решил остаться дома."
+                    },
+                    {
+                      "en": "I **wanted to visit** this place. / I **wanted to train** more intensively.",
+                      "ru": "Я хотел посетить это место. / Я хотел тренироваться более интенсивно."
+                    },
+                    {
+                      "en": "I **didn't want to dance**.",
+                      "ru": "Я не хотел танцевать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Глагол seem и вводная конструкция it seemed (to me) that",
+          "note": "Глагол **seem** («казаться») в прошедшем времени имеет форму **seemed**; после него употребляются прилагательные, а в придаточном предложении после **that** сохраняется полный порядок слов.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Подлежащее + seemed + прилагательное",
+                  "parts": [
+                    {
+                      "text": "This test / Everything / This offer",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "seemed",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "so / very",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "This test **seemed** so easy. / Everything **seemed** so difficult.",
+                      "ru": "Этот тест казался таким лёгким. / Всё казалось таким сложным."
+                    },
+                    {
+                      "en": "This offer **seemed** very interesting.",
+                      "ru": "Это предложение казалось очень интересным."
+                    }
+                  ]
+                },
+                {
+                  "label": "It seemed to me that + предложение",
+                  "parts": [
+                    {
+                      "text": "It seemed to me",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "подлежащее + was / V2",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**It seemed to me that** I was right.",
+                      "ru": "Мне казалось, что я был прав."
+                    },
+                    {
+                      "en": "**It seemed to me that** it was a mistake.",
+                      "ru": "Мне казалось, что это была ошибка."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "save",
+          "pos": "v.",
+          "ipa": "/seɪv/",
+          "translation": "сохранять, спасать",
+          "context": {
+            "en": "I **saved** this document. / They **saved** his life.",
+            "ru": "Я сохранил этот документ. / Они спасли его жизнь."
+          }
+        },
+        {
+          "word": "marry",
+          "pos": "v.",
+          "ipa": "/ˈmæri/",
+          "translation": "жениться, выходить замуж",
+          "context": {
+            "en": "He **married** her. / She **married** him.",
+            "ru": "Он женился на ней. / Она вышла замуж за него."
+          }
+        },
+        {
+          "word": "difficult",
+          "pos": "adj.",
+          "ipa": "/ˈdɪfɪkəlt/",
+          "translation": "сложный, трудный",
+          "context": {
+            "en": "Everything seemed so **difficult**.",
+            "ru": "Всё казалось таким сложным."
+          }
+        },
+        {
+          "word": "earn",
+          "pos": "v.",
+          "ipa": "/ɜːn/",
+          "translation": "зарабатывать",
+          "context": {
+            "en": "He **earned** enough money.",
+            "ru": "Он заработал достаточно денег."
+          }
+        },
+        {
+          "word": "produce",
+          "pos": "v.",
+          "ipa": "/prəˈdjuːs/",
+          "translation": "производить",
+          "context": {
+            "en": "They **produced** clothes.",
+            "ru": "Они производили одежду."
+          }
+        },
+        {
+          "word": "include",
+          "pos": "v.",
+          "ipa": "/ɪnˈkluːd/",
+          "translation": "включать, содержать",
+          "context": {
+            "en": "They **included** my name. / The price **included** this service.",
+            "ru": "Они включили моё имя. / Цена включала эту услугу."
+          }
+        },
+        {
+          "word": "fail",
+          "pos": "v.",
+          "ipa": "/feɪl/",
+          "translation": "проваливать, заваливать (экзамен, тест)",
+          "context": {
+            "en": "She **failed** the exam.",
+            "ru": "Она завалила экзамен."
+          }
+        },
+        {
+          "word": "share",
+          "pos": "v.",
+          "ipa": "/ʃeə/",
+          "translation": "делиться",
+          "context": {
+            "en": "I **shared** this information with her.",
+            "ru": "Я поделился этой информацией с ней."
+          }
+        },
+        {
+          "word": "happily",
+          "pos": "adv.",
+          "ipa": "/ˈhæpɪli/",
+          "translation": "счастливо",
+          "context": {
+            "en": "We lived very **happily**.",
+            "ru": "Мы жили очень счастливо."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "marry и ask без предлога в английском («жениться на / спросить у»)",
+          "explanation": "После **marry** (*marry her*, *marry him*) и **ask** (*ask you*) предлоги «на / за / у» не переводятся.",
+          "right": "He **married her**. / What did she **ask you**?"
+        },
+        {
+          "title": "Обязательные предлоги в выражениях урока (move to, listen to, share with, prepare for, arrive in)",
+          "explanation": "В сочетаниях урока используются предлоги **to** (*move to America*, *listen to him*), **with** (*share ... with her*), **for** (*prepare for this test*) и **in** (*arrive in the United States* перед страной/городом, но *arrive home* без предлога).",
+          "examples": [
+            {
+              "en": "I **shared** this link **with** him. / We **arrived in** the United States.",
+              "ru": "Я поделился этой ссылкой с ним. / Мы прибыли в Соединённые Штаты."
+            }
+          ]
+        },
+        {
+          "title": "Артикли и неисчисляемые / множественные существительные (clothes, money, exam, question)",
+          "explanation": "Слово **clothes** («одежда») употребляется во множественном числе без артикля, **money** — неисчисляемое (*how much money*), а перед *a question*, *the exam*, *the price* ставятся соответствующие артикли.",
+          "right": "They **produced clothes**. / I asked her **a question**."
+        },
+        {
+          "title": "Местоимение в фразе call me / her back ставится посередине",
+          "explanation": "В сочетании «перезвонить кому-то» местоимение (*me*, *her*) ставится между **call** и **back**.",
+          "right": "She **called me back**."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "move to America / move to England",
+          "translation": "переехать в Америку / переехать в Англию",
+          "example": {
+            "en": "They **moved to America**.",
+            "ru": "Они переехали в Америку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "listen to him / listen to music",
+          "translation": "слушать его / слушать музыку",
+          "example": {
+            "en": "I **listened to** him. / I often **listened to** music.",
+            "ru": "Я слушал его. / Я часто слушал музыку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "look at him / look at this slide",
+          "translation": "посмотреть на него / посмотреть на этот слайд",
+          "example": {
+            "en": "I **looked at** him. / I **looked at** this slide.",
+            "ru": "Я посмотрел на него. / Я посмотрел на этот слайд."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "talk about politics / talk about different things",
+          "translation": "говорить о политике / говорить о разных вещах",
+          "example": {
+            "en": "We **talked about** politics.",
+            "ru": "Мы говорили о политике."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "share + sth + with + sb",
+          "translation": "поделиться чем-то с кем-то",
+          "example": {
+            "en": "I **shared** this information **with** her.",
+            "ru": "Я поделился этой информацией с ней."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "prepare for this test / prepare for this exam",
+          "translation": "готовиться к этому тесту / готовиться к этому экзамену",
+          "example": {
+            "en": "How **did you prepare for** this exam?",
+            "ru": "Как ты готовился к этому экзамену?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "arrive in the United States / arrive home",
+          "translation": "прибыть в Соединённые Штаты / приехать домой",
+          "example": {
+            "en": "We **arrived in** the United States. / He **arrived home** earlier.",
+            "ru": "Мы прибыли в Соединённые Штаты. / Он приехал домой раньше."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "turn right / turn left",
+          "translation": "повернуть направо / повернуть налево",
+          "example": {
+            "en": "He **turned right**. / We **turned left**.",
+            "ru": "Он повернул направо. / Мы повернули налево."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "fail the exam / fail the test",
+          "translation": "завалить экзамен / провалить тест",
+          "example": {
+            "en": "She **failed the exam**.",
+            "ru": "Она завалила экзамен."
           }
         }
       ]
