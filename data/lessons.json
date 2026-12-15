@@ -7517,6 +7517,3720 @@
           }
         }
       ]
+    },
+    {
+      "id": "016",
+      "number": 16,
+      "title": "Глагол to be в Present Simple: общие вопросы",
+      "topic": "Грамматика: глагол to be",
+      "tags": [
+        "to be",
+        "вопросы",
+        "present simple",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Урок 16 [проверить]",
+        "duration": "19:36 [проверить]"
+      },
+      "summary": "Урок посвящён построению общих вопросов в Present Simple с глаголом to be (am, are, is) для всех местоимений. Разбираются вопросы с прилагательными, местами, профессиями и артиклями, усилитель really, а также вопросы выбора и уточнения с or и or not.",
+      "rules": [
+        {
+          "title": "Общий вопрос с глаголом to be в Present Simple",
+          "note": "В вопросе форма **to be** (**am, are, is**) ставится на первое место перед подлежащим.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "С I",
+                  "parts": [
+                    {
+                      "text": "Am",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "прилагательное / место",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Am I** right?",
+                      "ru": "Я прав?"
+                    },
+                    {
+                      "en": "**Am I** in the right place?",
+                      "ru": "Я в правильном месте?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С we / you / they",
+                  "parts": [
+                    {
+                      "text": "Are",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "we / you / they",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "прилагательное / место / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Are you** here?",
+                      "ru": "Ты здесь?"
+                    },
+                    {
+                      "en": "**Are you** busy now?",
+                      "ru": "Ты занят сейчас?"
+                    },
+                    {
+                      "en": "**Are we** right?",
+                      "ru": "Мы правы?"
+                    },
+                    {
+                      "en": "**Are they** your colleagues [проверить]?",
+                      "ru": "Они твои коллеги?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С he / she / it",
+                  "parts": [
+                    {
+                      "text": "Is",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "прилагательное / место / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Is he** your friend?",
+                      "ru": "Он твой друг?"
+                    },
+                    {
+                      "en": "**Is she** in the kitchen?",
+                      "ru": "Она на кухне?"
+                    },
+                    {
+                      "en": "**Is it** cheaper?",
+                      "ru": "Это дешевле?"
+                    },
+                    {
+                      "en": "**Is it** better?",
+                      "ru": "Это лучше?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Усилитель really в вопросах с to be",
+          "note": "Слово **really** ставится между подлежащим и прилагательным.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вопрос с really",
+                  "parts": [
+                    {
+                      "text": "Are / Is",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier",
+                      "hint": "действительно"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Are you really** sure?",
+                      "ru": "Ты действительно уверен?"
+                    },
+                    {
+                      "en": "**Is it really** possible?",
+                      "ru": "Это действительно возможно?"
+                    },
+                    {
+                      "en": "**Is it really** important?",
+                      "ru": "Это действительно важно?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросы выбора и уточнения: or и or not",
+          "note": "Для вопроса с выбором между двумя прилагательными используется **or**, а для вопроса «…или нет» — **or not** в конце.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой вопрос задаём?",
+              "branches": [
+                {
+                  "label": "Выбор между двумя признаками («…или…»)",
+                  "badge": "or",
+                  "formula": "Is it + прилагательное 1 + or + прилагательное 2?",
+                  "example": {
+                    "en": "**Is it** cheap **or** expensive?",
+                    "ru": "Это дёшево или дорого?"
+                  }
+                },
+                {
+                  "label": "Уточнение («…или нет»)",
+                  "badge": "or not",
+                  "formula": "Am / Are / Is + подлежащее + прилагательное + or not?",
+                  "example": {
+                    "en": "**Are you** ready **or not**?",
+                    "ru": "Ты готов или нет?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a и the в вопросах с to be",
+          "note": "Перед профессией или родом деятельности в единственном числе ставится **a**, а перед превосходной степенью **best** — **the**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое существительное идёт после to be?",
+              "branches": [
+                {
+                  "label": "Профессия / род деятельности в ед. ч.",
+                  "badge": "a",
+                  "formula": "Are / Is + подлежащее + a + профессия",
+                  "example": {
+                    "en": "**Are you a** student?",
+                    "ru": "Ты студент / студентка?"
+                  }
+                },
+                {
+                  "label": "Превосходная степень best",
+                  "badge": "the",
+                  "formula": "Is it + the best + существительное?",
+                  "example": {
+                    "en": "**Is it the best** price?",
+                    "ru": "Это лучшая цена?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "colleague",
+          "pos": "n.",
+          "translation": "коллега",
+          "context": {
+            "en": "Are they your **colleagues** [проверить]?",
+            "ru": "Они твои коллеги?"
+          },
+          "note": "В расшифровке автосубтитров записано «colleges» [проверить]."
+        },
+        {
+          "word": "together",
+          "pos": "adv.",
+          "ipa": "/təˈɡeðə/",
+          "translation": "вместе",
+          "context": {
+            "en": "Are you **together** now?",
+            "ru": "Вы вместе сейчас?"
+          }
+        },
+        {
+          "word": "cheap",
+          "pos": "adj.",
+          "ipa": "/tʃiːp/",
+          "translation": "дешёвый",
+          "context": {
+            "en": "Is it **cheap** or expensive?",
+            "ru": "Это дёшево или дорого?"
+          }
+        },
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "ipa": "/ɪkˈspensɪv/",
+          "translation": "дорогой",
+          "context": {
+            "en": "Is it **expensive** or not?",
+            "ru": "Это дорого или нет?"
+          }
+        },
+        {
+          "word": "possible",
+          "pos": "adj.",
+          "ipa": "/ˈpɒsəbl/",
+          "translation": "возможный",
+          "context": {
+            "en": "Is it really **possible**?",
+            "ru": "Это действительно возможно?"
+          }
+        },
+        {
+          "word": "important",
+          "pos": "adj.",
+          "ipa": "/ɪmˈpɔːtənt/",
+          "translation": "важный",
+          "context": {
+            "en": "Is it really **important**?",
+            "ru": "Это действительно важно?"
+          }
+        },
+        {
+          "word": "correct",
+          "pos": "adj.",
+          "ipa": "/kəˈrekt/",
+          "translation": "верный, правильный",
+          "context": {
+            "en": "Is it **correct** or not?",
+            "ru": "Это верно или нет?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль a перед профессией и the перед best",
+          "explanation": "Перед профессией в единственном числе необходим артикль **a**, а перед превосходной степенью **best** ставится **the**.",
+          "wrong": "Are you **student**? / Is it **best** price?",
+          "right": "Are you **a student**? / Is it **the best** price?"
+        },
+        {
+          "title": "«Правильно» / «верно»: right и correct",
+          "explanation": "По умолчанию в значении «правильно» используется **right**, а в значении «верно» — **correct**.",
+          "examples": [
+            {
+              "en": "**Is it right** or not?",
+              "ru": "Это правильно или нет?"
+            },
+            {
+              "en": "**Is it correct** or not?",
+              "ru": "Это верно или нет?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in the city",
+          "translation": "в городе",
+          "example": {
+            "en": "Are you **in the city**?",
+            "ru": "Ты в городе?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the right place",
+          "translation": "в правильном месте",
+          "example": {
+            "en": "Am I **in the right place**?",
+            "ru": "Я в правильном месте?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the kitchen",
+          "translation": "на кухне",
+          "example": {
+            "en": "Is she **in the kitchen**?",
+            "ru": "Она на кухне?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "from England",
+          "translation": "из Англии",
+          "example": {
+            "en": "Is she **from England**?",
+            "ru": "Она из Англии?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "far from here",
+          "translation": "далеко отсюда",
+          "example": {
+            "en": "Is it **far from here**?",
+            "ru": "Это далеко отсюда?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "the best price",
+          "translation": "лучшая цена",
+          "example": {
+            "en": "Is it **the best price**?",
+            "ru": "Это лучшая цена?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "or not",
+          "translation": "или нет",
+          "example": {
+            "en": "Am I right **or not**?",
+            "ru": "Я прав или нет?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "number": 17,
+      "title": "Специальные вопросы с глаголом to be и существительными-подлежащими",
+      "topic": "Грамматика: глагол to be",
+      "tags": [
+        "to be",
+        "специальные вопросы",
+        "is и are",
+        "порядок слов",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
+        "duration": "27:25–31:15 [проверить]"
+      },
+      "summary": "Фрагмент урока посвящён построению специальных вопросов с формой глагола to be (is или are), когда в роли подлежащего выступает существительное или фраза с ним, а не личное местоимение. Разбираются вопросы со словами Where, How much и How far на примерах с предметами, людьми и местами.",
+      "rules": [
+        {
+          "title": "Выбор is или are при существительном в роли подлежащего",
+          "note": "Если вместо местоимения стоит существительное, мысленно соотносим его с **he / it** (ставим **is**) или с **they** (ставим **are**).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "К какому местоимению сводится подлежащее?",
+              "branches": [
+                {
+                  "label": "Подлежащее соответствует he или it (ед. число)",
+                  "badge": "is",
+                  "formula": "Вопросительное слово / конструкция + is + подлежащее",
+                  "example": {
+                    "en": "**Where is** your friend?",
+                    "ru": "Где твой друг?"
+                  },
+                  "children": [
+                    {
+                      "label": "your friend → he",
+                      "example": {
+                        "en": "**Where is** your friend?",
+                        "ru": "Где твой друг?"
+                      }
+                    },
+                    {
+                      "label": "this thing / this place → it",
+                      "example": {
+                        "en": "**How much is** this thing?",
+                        "ru": "Сколько стоит эта вещь?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "label": "Подлежащее соответствует they (мн. число)",
+                  "badge": "are",
+                  "formula": "Вопросительное слово / конструкция + are + подлежащее",
+                  "example": {
+                    "en": "**Where are** your parents?",
+                    "ru": "Где твои родители?"
+                  },
+                  "children": [
+                    {
+                      "label": "your parents / these jeans → they",
+                      "example": {
+                        "en": "**How much are** these jeans [проверить]?",
+                        "ru": "Сколько стоят эти джинсы?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Порядок слов в специальных вопросах с to be",
+          "note": "В начале ставится вопросительное слово или конструкция (**Where**, **How much**, **How far**), затем **is** или **are**, а после — подлежащее.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Где + to be + кто/что",
+                  "parts": [
+                    {
+                      "text": "Where",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Where is** your friend?",
+                      "ru": "Где твой друг?"
+                    },
+                    {
+                      "en": "**Where are** your parents?",
+                      "ru": "Где твои родители?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Сколько стоит + to be + что",
+                  "parts": [
+                    {
+                      "text": "How much",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How much is** this thing?",
+                      "ru": "Сколько стоит эта вещь?"
+                    },
+                    {
+                      "en": "**How much are** these jeans [проверить]?",
+                      "ru": "Сколько стоят эти джинсы?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Как далеко + to be + место",
+                  "parts": [
+                    {
+                      "text": "How far",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How far is** this place?",
+                      "ru": "Как далеко это место?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "parent",
+          "pos": "n.",
+          "ipa": "/ˈpeərənt/",
+          "translation": "родитель (во мн. ч. parents — родители)",
+          "context": {
+            "en": "Where are your **parents**?",
+            "ru": "Где твои родители?"
+          }
+        },
+        {
+          "word": "thing",
+          "pos": "n.",
+          "ipa": "/θɪŋ/",
+          "translation": "вещь",
+          "context": {
+            "en": "How much is this **thing**?",
+            "ru": "Сколько стоит эта вещь?"
+          }
+        },
+        {
+          "word": "jeans",
+          "pos": "n.",
+          "ipa": "/dʒiːnz/",
+          "translation": "джинсы",
+          "context": {
+            "en": "How much are these **jeans** [проверить]?",
+            "ru": "Сколько стоят эти джинсы?"
+          },
+          "note": "Употребляется во множественном числе, согласуется с are."
+        },
+        {
+          "word": "place",
+          "pos": "n.",
+          "ipa": "/pleɪs/",
+          "translation": "место",
+          "context": {
+            "en": "How far is this **place**?",
+            "ru": "Как далеко это место?"
+          }
+        },
+        {
+          "word": "friend",
+          "pos": "n.",
+          "ipa": "/frend/",
+          "translation": "друг",
+          "context": {
+            "en": "Where is your **friend**?",
+            "ru": "Где твой друг?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Обязательная форма to be при отсутствии глагола",
+          "explanation": "В вопросах вроде «Где твой друг?» или «Сколько стоит эта вещь?» через форму **to be** в транскрипте нет другого глагола, поэтому **is** или **are** обязательны.",
+          "examples": [
+            {
+              "en": "**Where is** your friend?",
+              "ru": "Где твой друг?"
+            },
+            {
+              "en": "**How much is** this thing?",
+              "ru": "Сколько стоит эта вещь?"
+            }
+          ]
+        },
+        {
+          "title": "Согласование с jeans во множественном числе",
+          "explanation": "Слово **jeans** («джинсы») соответствует местоимению **they**, поэтому в вопросе используется **are**, а не **is**.",
+          "examples": [
+            {
+              "en": "**How much are** these jeans [проверить]?",
+              "ru": "Сколько стоят эти джинсы?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "expression",
+          "phrase": "How much is / are ...?",
+          "translation": "сколько стоит / стоят ...? (с формой глагола to be)",
+          "example": {
+            "en": "**How much is** this thing?",
+            "ru": "Сколько стоит эта вещь?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "How far is ...?",
+          "translation": "как далеко ...?",
+          "example": {
+            "en": "**How far is** this place?",
+            "ru": "Как далеко это место?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "number": 18,
+      "title": "Present Simple: глагол действия или форма to be",
+      "topic": "Грамматика: Present Simple и глагол to be",
+      "tags": [
+        "present simple",
+        "to be",
+        "прилагательные",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
+        "duration": "21:22 [проверить]"
+      },
+      "summary": "Урок посвящён разграничению двух случаев в Present Simple: когда в предложении есть обычный глагол действия (форма to be не нужна) и когда глагола нет (обязательна форма to be). Разбираются примеры с состояниями, местом, происхождением, прилагательными и частыми ловушками перевода.",
+      "rules": [
+        {
+          "title": "Обычный глагол действия vs форма to be в Present Simple",
+          "note": "Если в предложении есть смысловой глагол, форма **to be** не ставится; если глагола нет — используется **am / is / are**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Есть ли в предложении обычный глагол действия?",
+              "branches": [
+                {
+                  "label": "Глагол действия есть (work, interest, seem, look, lie, study, live, agree)",
+                  "badge": "без to be",
+                  "formula": "Subject + V1 / V-s + остальная часть",
+                  "example": {
+                    "en": "I **work** here.",
+                    "ru": "Я работаю здесь."
+                  }
+                },
+                {
+                  "label": "Глагола действия нет (место, состояние, признак, страна)",
+                  "badge": "to be",
+                  "formula": "Subject + am / is / are + дополнение / прилагательное / место",
+                  "example": {
+                    "en": "I **am at work** now.",
+                    "ru": "Я на работе сейчас."
+                  }
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Сопоставление пар в уроке",
+              "rows": [
+                {
+                  "label": "Есть глагол",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 / V-s",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **interests** me.",
+                      "ru": "Это интересует меня."
+                    },
+                    {
+                      "en": "It **seems** very effective.",
+                      "ru": "Это кажется очень эффективным."
+                    },
+                    {
+                      "en": "She **looks** very young.",
+                      "ru": "Она выглядит очень молодо."
+                    },
+                    {
+                      "en": "It **lies** on the sofa.",
+                      "ru": "Это лежит на диване."
+                    },
+                    {
+                      "en": "They **live** together.",
+                      "ru": "Они живут вместе."
+                    },
+                    {
+                      "en": "She **studies** at university [проверить].",
+                      "ru": "Она учится в университете."
+                    }
+                  ]
+                },
+                {
+                  "label": "Нет глагола (нужен to be)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "am / is / are",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "прилагательное / место / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **is** interesting.",
+                      "ru": "Это интересно."
+                    },
+                    {
+                      "en": "It **is** very effective.",
+                      "ru": "Это очень эффективно."
+                    },
+                    {
+                      "en": "She **is** very young.",
+                      "ru": "Она очень молода."
+                    },
+                    {
+                      "en": "It **is on the sofa**.",
+                      "ru": "Это на диване."
+                    },
+                    {
+                      "en": "They **are** together.",
+                      "ru": "Они вместе."
+                    },
+                    {
+                      "en": "She **is at university** [проверить].",
+                      "ru": "Она в университете."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль a и the в фразах с to be и предлогами",
+          "note": "Перед исчисляемым существительным в единственном числе в таких конструкциях ставится **a** (например, в выражении *a mistake* в уроке), а в устойчивых сочетаниях с местом используется **the**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой артикль используется в конструкциях урока?",
+              "branches": [
+                {
+                  "label": "Исчисляемое существительное в ед. ч. (mistake)",
+                  "badge": "a",
+                  "formula": "seem / be + a + сущ. (ед. ч.)",
+                  "example": {
+                    "en": "It seems **a mistake**, and it is **a mistake**.",
+                    "ru": "Это кажется ошибкой, и это ошибка."
+                  }
+                },
+                {
+                  "label": "Устойчивые фразы с предлогом in (in the box)",
+                  "badge": "the",
+                  "formula": "in the + сущ.",
+                  "example": {
+                    "en": "It is **in the box**, and it lies **in the box**.",
+                    "ru": "Это в коробке, и это лежит в коробке."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "effective",
+          "pos": "adj.",
+          "ipa": "/ɪˈfektɪv/",
+          "translation": "эффективный",
+          "context": {
+            "en": "It is very **effective**.",
+            "ru": "Это очень эффективно."
+          }
+        },
+        {
+          "word": "seem",
+          "pos": "v.",
+          "ipa": "/siːm/",
+          "translation": "казаться",
+          "context": {
+            "en": "It **seems** very effective.",
+            "ru": "Это кажется очень эффективным."
+          }
+        },
+        {
+          "word": "young",
+          "pos": "adj.",
+          "ipa": "/jʌŋ/",
+          "translation": "молодой",
+          "context": {
+            "en": "She looks very **young**.",
+            "ru": "Она выглядит очень молодо."
+          }
+        },
+        {
+          "word": "lie",
+          "pos": "v.",
+          "ipa": "/laɪ/",
+          "translation": "лежать",
+          "context": {
+            "en": "It **lies** on the sofa.",
+            "ru": "Это лежит на диване."
+          }
+        },
+        {
+          "word": "enough",
+          "pos": "adj.",
+          "ipa": "/ɪˈnʌf/",
+          "translation": "достаточно",
+          "context": {
+            "en": "It is **enough**.",
+            "ru": "Это достаточно."
+          }
+        },
+        {
+          "word": "tired",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪəd/",
+          "translation": "уставший",
+          "context": {
+            "en": "I am very **tired**.",
+            "ru": "Я очень устал."
+          },
+          "note": "В английском это прилагательное, используется с формой to be."
+        },
+        {
+          "word": "afraid",
+          "pos": "adj.",
+          "ipa": "/əˈfreɪd/",
+          "translation": "боящийся",
+          "context": {
+            "en": "He is **afraid**.",
+            "ru": "Он боится."
+          },
+          "note": "Прилагательное; в английском для значения «бояться» используется форма to be."
+        },
+        {
+          "word": "agree",
+          "pos": "v.",
+          "ipa": "/əˈɡriː/",
+          "translation": "соглашаться",
+          "context": {
+            "en": "I **agree** with you.",
+            "ru": "Я согласен с тобой."
+          },
+          "note": "Глагол; форма to be не нужна."
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "tired и afraid — прилагательные, требуют to be",
+          "explanation": "Хотя по-русски «устал» и «боится» звучат как глаголы, в английском **tired** и **afraid** — прилагательные, поэтому с ними ставится форма **to be**.",
+          "examples": [
+            {
+              "en": "I **am tired**, and he **is afraid**.",
+              "ru": "Я устал, а он боится."
+            },
+            {
+              "en": "She **is really afraid**.",
+              "ru": "Она действительно боится."
+            }
+          ]
+        },
+        {
+          "title": "agree — глагол, форма to be не используется",
+          "explanation": "В русском языке используется краткое прилагательное «согласен», но в английском **agree** — глагол, поэтому ставится без **am / is / are**.",
+          "examples": [
+            {
+              "en": "I **agree**, and I **agree with you**.",
+              "ru": "Я согласен, и я согласен с тобой."
+            }
+          ]
+        },
+        {
+          "title": "the United States с артиклем the",
+          "explanation": "Названия стран вроде *Russia* и *England* употребляются без артикля, а *the United States* — с артиклем **the**.",
+          "examples": [
+            {
+              "en": "She **is from the United States**.",
+              "ru": "Она из Соединённых Штатов."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at work / at school / at university [проверить]",
+          "translation": "на работе / в школе / в университете",
+          "example": {
+            "en": "I **am at work** now.",
+            "ru": "Я на работе сейчас."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "on the sofa",
+          "translation": "на диване",
+          "example": {
+            "en": "It lies **on the sofa**.",
+            "ru": "Это лежит на диване."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the box",
+          "translation": "в коробке",
+          "example": {
+            "en": "It is **in the box**.",
+            "ru": "Это в коробке."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "from + страна",
+          "translation": "из (страны)",
+          "example": {
+            "en": "I **am from Russia**.",
+            "ru": "Я из России."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "agree with you",
+          "translation": "согласен с тобой",
+          "example": {
+            "en": "I **agree with you**.",
+            "ru": "Я согласен с тобой."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in one group",
+          "translation": "в одной группе",
+          "example": {
+            "en": "They **are in one group**, and they **study in one group**.",
+            "ru": "Они в одной группе, и они учатся в одной группе."
+          }
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "number": 19,
+      "title": "Отрицание в Present Simple: don't / doesn't и формы to be",
+      "topic": "Грамматика: Present Simple и глагол to be",
+      "tags": [
+        "present simple",
+        "to be",
+        "отрицание",
+        "прилагательные",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
+        "duration": "31:35 [проверить]"
+      },
+      "summary": "Урок посвящён построению отрицаний в Present Simple при наличии обычного глагола (don't / doesn't + V1) и при отсутствии глагола действия (формы to be: 'm not / isn't / aren't). Разбираются прилагательные после to be, seem и look, артикли, неисчисляемые существительные и сложные предложения.",
+      "rules": [
+        {
+          "title": "Отрицание с обычным глаголом vs отрицание с формой to be",
+          "note": "Если в предложении есть смысловой глагол, используется **don't / doesn't + V1**; если глагола действия нет — отрицательная форма **to be**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Есть ли в предложении обычный глагол действия?",
+              "branches": [
+                {
+                  "label": "Глагол действия есть (work, feel, live, seem, look, interest, study, pay, cost, agree)",
+                  "badge": "don't / doesn't",
+                  "formula": "Subject + don't / doesn't + V1 + остальная часть",
+                  "example": {
+                    "en": "I **don't work** every day.",
+                    "ru": "Я не работаю каждый день."
+                  }
+                },
+                {
+                  "label": "Глагола действия нет (место, состояние, признак, объект)",
+                  "badge": "'m not / isn't / aren't",
+                  "formula": "Subject + 'm not / isn't / aren't + прилагательное / место / существительное",
+                  "example": {
+                    "en": "I'm not at work now.",
+                    "ru": "Я не на работе сейчас."
+                  }
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Сравнение конструкций в уроке",
+              "rows": [
+                {
+                  "label": "Событийный глагол (don't / doesn't)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "don't / doesn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **doesn't feel** happy.",
+                      "ru": "Он не чувствует себя счастливым."
+                    },
+                    {
+                      "en": "She **doesn't live** here.",
+                      "ru": "Она не живёт здесь."
+                    },
+                    {
+                      "en": "It **doesn't seem** difficult.",
+                      "ru": "Это не кажется трудным."
+                    },
+                    {
+                      "en": "It **doesn't interest** me.",
+                      "ru": "Это не интересует меня."
+                    }
+                  ]
+                },
+                {
+                  "label": "Без глагола (to be)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'m not / isn't / aren't",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "усилитель",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "прилагательное / место / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **isn't** happy.",
+                      "ru": "Он несчастлив."
+                    },
+                    {
+                      "en": "She **isn't** here.",
+                      "ru": "Она не здесь."
+                    },
+                    {
+                      "en": "It **isn't** difficult.",
+                      "ru": "Это нетрудно."
+                    },
+                    {
+                      "en": "It **isn't** interesting.",
+                      "ru": "Это неинтересно."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Прилагательное после to be, seem и look",
+          "note": "После **to be**, **seem** и **look** используется прилагательное (а не наречие), даже если по-русски слово звучит как наречие.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "С seem / look",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "seem / look",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "so",
+                      "role": "modifier",
+                      "optional": true,
+                      "hint": "так"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object",
+                      "hint": "например, easy, effective, urgent [проверить]"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **doesn't seem so easy**.",
+                      "ru": "Это не кажется так легко."
+                    },
+                    {
+                      "en": "He **doesn't look** old.",
+                      "ru": "Он не выглядит старым."
+                    },
+                    {
+                      "en": "It **doesn't seem so effective**.",
+                      "ru": "Это не кажется таким эффективным."
+                    }
+                  ]
+                },
+                {
+                  "label": "С to be",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'m not / isn't / aren't",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "very / so",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I'm not very tired.",
+                      "ru": "Я не очень устал."
+                    },
+                    {
+                      "en": "It **isn't urgent** [проверить].",
+                      "ru": "Это не срочно."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения с say, tell и think",
+          "note": "Во второй части сложного предложения выбор отрицания (**doesn't + V1** или форма **to be**) также зависит от наличия обычного глагола.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Событийный глагол во 2-й части",
+                  "parts": [
+                    {
+                      "text": "She says / tells me",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "pay for it",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **says that** she **doesn't pay for it**.",
+                      "ru": "Она говорит, что она не платит за это."
+                    }
+                  ]
+                },
+                {
+                  "label": "Без глагола во 2-й части (to be)",
+                  "parts": [
+                    {
+                      "text": "He says / She tells me / I don't think",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "he / she / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "isn't / 's",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **says that** he **isn't afraid**.",
+                      "ru": "Он говорит, что он не боится."
+                    },
+                    {
+                      "en": "She **tells me that** she **isn't afraid**.",
+                      "ru": "Она говорит мне, что она не боится."
+                    },
+                    {
+                      "en": "I **don't think that it's better**.",
+                      "ru": "Я не думаю, что это лучше."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "seem",
+          "pos": "v.",
+          "ipa": "/siːm/",
+          "translation": "казаться",
+          "context": {
+            "en": "It **doesn't seem** difficult.",
+            "ru": "Это не кажется трудным."
+          }
+        },
+        {
+          "word": "effective",
+          "pos": "adj.",
+          "ipa": "/ɪˈfektɪv/",
+          "translation": "эффективный",
+          "context": {
+            "en": "It doesn't seem so **effective**.",
+            "ru": "Это не кажется таким эффективным."
+          }
+        },
+        {
+          "word": "tired",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪəd/",
+          "translation": "уставший",
+          "context": {
+            "en": "I'm not very **tired**.",
+            "ru": "Я не очень устал."
+          },
+          "note": "Прилагательное; используется с формой to be."
+        },
+        {
+          "word": "afraid",
+          "pos": "adj.",
+          "ipa": "/əˈfreɪd/",
+          "translation": "боящийся",
+          "context": {
+            "en": "I'm not **afraid** of it.",
+            "ru": "Я не боюсь этого."
+          },
+          "note": "Прилагательное; используется с формой to be."
+        },
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "ipa": "/ɪkˈspensɪv/",
+          "translation": "дорогой (по цене)",
+          "context": {
+            "en": "He says it **isn't expensive**.",
+            "ru": "Он говорит, это недорого."
+          }
+        },
+        {
+          "word": "urgent",
+          "pos": "adj.",
+          "ipa": "/ˈɜːdʒənt/",
+          "translation": "срочный",
+          "context": {
+            "en": "It **isn't urgent** [проверить].",
+            "ru": "Это не срочно."
+          },
+          "note": "В расшифровке автосубтитров встречается написание «ent / urent» [проверить]."
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "tired и afraid — прилагательные, требуют to be",
+          "explanation": "По-русски «устал» и «боится» звучат как глаголы, но в английском **tired** и **afraid** — прилагательные, поэтому с ними употребляется форма **to be**.",
+          "wrong": "I **don't tired**. / He **doesn't afraid**.",
+          "right": "I'm not tired. / He **isn't afraid**."
+        },
+        {
+          "title": "agree — глагол, отрицается через don't",
+          "explanation": "В русском языке используется краткое прилагательное «согласен», но в английском **agree** — глагол, поэтому для **I** отрицание строится как **I don't agree**.",
+          "wrong": "I'm not agree.",
+          "right": "I **don't agree**.",
+          "examples": [
+            {
+              "en": "I **don't agree with him**.",
+              "ru": "Я не согласен с ним."
+            }
+          ]
+        },
+        {
+          "title": "money и time — неисчисляемые, артикль a не ставится",
+          "explanation": "С неисчисляемыми существительными **money** и **time** неопределённый артикль **a** не используется; **money** согласуется как единственное число (**this money**).",
+          "wrong": "I **don't have a time** now.",
+          "right": "I **don't have time** now.",
+          "examples": [
+            {
+              "en": "It **doesn't cost this money**.",
+              "ru": "Это не стоит этих денег."
+            },
+            {
+              "en": "It **doesn't cost so much money**.",
+              "ru": "Это не стоит так много денег."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед профессией и mistake в ед. числе",
+          "explanation": "Перед исчисляемым существительным в единственном числе (включая профессию и слово *mistake* в уроке) ставится артикль **a**.",
+          "wrong": "He **isn't student**. / It **isn't mistake**.",
+          "right": "He **isn't a student**. / It **isn't a mistake**."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at work",
+          "translation": "на работе",
+          "example": {
+            "en": "I'm not at work now.",
+            "ru": "Я не на работе сейчас."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "afraid of + sth/sb",
+          "translation": "бояться чего-то / кого-то",
+          "example": {
+            "en": "I'm not afraid of it.",
+            "ru": "Я не боюсь этого."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "agree with + sb",
+          "translation": "соглашаться с кем-то",
+          "example": {
+            "en": "I **don't agree with him**.",
+            "ru": "Я не согласен с ним."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "pay for + sth",
+          "translation": "платить за что-то",
+          "example": {
+            "en": "She says that she **doesn't pay for it**.",
+            "ru": "Она говорит, что она не платит за это."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "the same",
+          "translation": "одно и то же / одинаково",
+          "example": {
+            "en": "It **isn't the same**, and it **doesn't look the same**.",
+            "ru": "Это не одно и то же, и это не выглядит одинаково."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "so much money / so much time",
+          "translation": "так много денег / так много времени",
+          "example": {
+            "en": "It **doesn't cost so much money**.",
+            "ru": "Это не стоит так много денег."
+          }
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "number": 20,
+      "title": "Вопросы в Present Simple: глагол действия или форма to be",
+      "topic": "Грамматика: Present Simple и глагол to be",
+      "tags": [
+        "present simple",
+        "to be",
+        "вопросы",
+        "прилагательные",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]",
+        "duration": "26:52 [проверить]"
+      },
+      "summary": "Урок посвящён построению вопросов в Present Simple, когда в предложении есть обычный глагол действия (используются do / does + V1) или глагола действия нет (на первое место ставится форма глагола to be: am / are / is). Разбираются общие и специальные вопросы, прилагательные после to be и seem, артикли, наречия и устойчивые фразы.",
+      "rules": [
+        {
+          "title": "Общие вопросы: форма to be vs вспомогательный глагол do / does",
+          "note": "Если глагола действия нет, вопрос начинается с **am / are / is**; если есть обычный глагол действия — с **do / does**, а основной глагол остаётся в начальной форме **V1**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Есть ли в вопросе обычный глагол действия?",
+              "branches": [
+                {
+                  "label": "Глагола действия нет (место, состояние, признак, профессия)",
+                  "badge": "am / are / is",
+                  "formula": "Am / Are / Is + подлежащее + дополнение / прилагательное / место",
+                  "example": {
+                    "en": "**Are you** at work?",
+                    "ru": "Ты на работе?"
+                  }
+                },
+                {
+                  "label": "Глагол действия есть (work, study, cost, seem, teach, live, worry, agree)",
+                  "badge": "do / does + V1",
+                  "formula": "Do / Does + подлежащее + V1 + остальная часть",
+                  "example": {
+                    "en": "**Do you work**?",
+                    "ru": "Ты работаешь?"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Примеры сопоставления общих вопросов",
+              "rows": [
+                {
+                  "label": "Без глагола (to be)",
+                  "parts": [
+                    {
+                      "text": "Are / Is",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "прилагательное / место / существительное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Are you** a student?",
+                      "ru": "Ты студент?"
+                    },
+                    {
+                      "en": "**Is it** expensive?",
+                      "ru": "Это дорого?"
+                    },
+                    {
+                      "en": "**Are they** happy?",
+                      "ru": "Они счастливы?"
+                    },
+                    {
+                      "en": "**Are you** worried about it?",
+                      "ru": "Ты обеспокоен насчёт этого?"
+                    }
+                  ]
+                },
+                {
+                  "label": "С обычным глаголом (do / does)",
+                  "parts": [
+                    {
+                      "text": "Do / Does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Do you study**?",
+                      "ru": "Ты учишься?"
+                    },
+                    {
+                      "en": "**Does it cost** more?",
+                      "ru": "Это стоит больше?"
+                    },
+                    {
+                      "en": "**Does she teach** English?",
+                      "ru": "Она преподаёт английский?"
+                    },
+                    {
+                      "en": "**Do you worry** about it?",
+                      "ru": "Ты беспокоишься насчёт этого?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Специальные вопросы с How и Why: to be или do / does",
+          "note": "После вопросительного слова (**How**, **Why**) и вспомогательного глагола (**are / is** или **do / does**) следует подлежащее; при обычном глаголе ставится **V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Специальный вопрос с to be",
+                  "parts": [
+                    {
+                      "text": "How / Why",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "are / is",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "усилитель / прилагательное",
+                      "role": "modifier",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How are** you?",
+                      "ru": "Как у тебя дела?"
+                    },
+                    {
+                      "en": "**How is** she? / **How is** he?",
+                      "ru": "Как у неё дела? / Как у него дела?"
+                    },
+                    {
+                      "en": "**Why is** it so strange?",
+                      "ru": "Почему это так странно?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Специальный вопрос с do / does + V1",
+                  "parts": [
+                    {
+                      "text": "How / Why",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "do / does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "усилитель / прилагательное",
+                      "role": "modifier",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How do you feel**?",
+                      "ru": "Как ты себя чувствуешь?"
+                    },
+                    {
+                      "en": "**How does he feel**?",
+                      "ru": "Как он себя чувствует?"
+                    },
+                    {
+                      "en": "**Why does it seem** so strange?",
+                      "ru": "Почему это кажется таким странным?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Прилагательное и наречие: is it good vs does it work well",
+          "note": "После формы **to be** и глагола **seem** употребляется прилагательное (**good**, **strange**), а с глаголом действия в значении «как» — наречие (**well**, **happily**).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какая часть речи нужна в вопросе?",
+              "branches": [
+                {
+                  "label": "После to be или seem (признак / состояние)",
+                  "badge": "прилагательное",
+                  "formula": "Is it + good / strange? / Why does it seem + strange?",
+                  "example": {
+                    "en": "**Is it good** for her?",
+                    "ru": "Это хорошо для неё?"
+                  }
+                },
+                {
+                  "label": "С глаголом действия (характеристика действия)",
+                  "badge": "наречие",
+                  "formula": "Does it work + well? / Do they live + happily?",
+                  "example": {
+                    "en": "**Does it work well**?",
+                    "ru": "Это работает хорошо?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "ipa": "/ɪkˈspensɪv/",
+          "translation": "дорогой (по цене)",
+          "context": {
+            "en": "Is it **expensive**?",
+            "ru": "Это дорого?"
+          }
+        },
+        {
+          "word": "teach",
+          "pos": "v.",
+          "ipa": "/tiːtʃ/",
+          "translation": "преподавать, обучать",
+          "context": {
+            "en": "Does she **teach** English?",
+            "ru": "Она преподаёт английский?"
+          }
+        },
+        {
+          "word": "happily",
+          "pos": "adv.",
+          "ipa": "/ˈhæpɪli/",
+          "translation": "счастливо",
+          "context": {
+            "en": "Do they live **happily**?",
+            "ru": "Они живут счастливо?"
+          }
+        },
+        {
+          "word": "strange",
+          "pos": "adj.",
+          "ipa": "/streɪndʒ/",
+          "translation": "странный",
+          "context": {
+            "en": "Why is it so **strange**?",
+            "ru": "Почему это так странно?"
+          }
+        },
+        {
+          "word": "worried",
+          "pos": "adj.",
+          "ipa": "/ˈwʌrid/",
+          "translation": "обеспокоенный",
+          "context": {
+            "en": "Are you **worried** about it?",
+            "ru": "Ты обеспокоен насчёт этого?"
+          },
+          "note": "Прилагательное; употребляется с формой to be."
+        },
+        {
+          "word": "worry",
+          "pos": "v.",
+          "ipa": "/ˈwʌri/",
+          "translation": "беспокоиться",
+          "context": {
+            "en": "Do you **worry** about it?",
+            "ru": "Ты беспокоишься насчёт этого?"
+          },
+          "note": "Глагол действия; в вопросах используется с do / does."
+        },
+        {
+          "word": "agree",
+          "pos": "v.",
+          "ipa": "/əˈɡriː/",
+          "translation": "соглашаться",
+          "context": {
+            "en": "Does she **agree**?",
+            "ru": "Она согласна?"
+          },
+          "note": "Глагол; в вопросах используется с do / does."
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "agree и worry — глаголы, в вопросах требуют do / does",
+          "explanation": "В русском языке «согласна» звучит как краткое прилагательное, а «беспокоишься» — глагол, но в английском оба слова **agree** и **worry** — обычные глаголы, поэтому строятся через **do / does** без **to be**.",
+          "wrong": "Are you **agree**? / Are you **worry** about it?",
+          "right": "**Do you agree**? / **Do you worry** about it?"
+        },
+        {
+          "title": "worried — прилагательное, требует форму to be",
+          "explanation": "Слово **worried** («обеспокоен») в английском является прилагательным, поэтому в вопросе ставится форма **to be** (**are**).",
+          "examples": [
+            {
+              "en": "**Are you worried** about it?",
+              "ru": "Ты обеспокоен насчёт этого?"
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед профессией в вопросе с to be",
+          "explanation": "Перед названием профессии в единственном числе (например, *a teacher*, *a student*) ставится неопределённый артикль **a**.",
+          "wrong": "Is she **teacher** or not?",
+          "right": "Is she **a teacher** or not?"
+        },
+        {
+          "title": "В вопросе с does глагол ставится без -s",
+          "explanation": "Вспомогательный глагол **does** забирает окончание на себя, поэтому смысловой глагол (**cost**, **teach**, **feel**, **agree**) остаётся в начальной форме **V1**.",
+          "wrong": "Does she **teaches** English?",
+          "right": "Does she **teach** English?"
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at work",
+          "translation": "на работе",
+          "example": {
+            "en": "**Are you at work**?",
+            "ru": "Ты на работе?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the city / in the park",
+          "translation": "в городе / в парке",
+          "example": {
+            "en": "**Are you in the park** now?",
+            "ru": "Ты в парке сейчас?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to the park",
+          "translation": "ходить в парк (направление движения)",
+          "example": {
+            "en": "Do you often **go to the park**?",
+            "ru": "Ты часто ходишь в парк?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "worried about it / worry about it",
+          "translation": "обеспокоен насчёт этого / беспокоиться насчёт этого",
+          "example": {
+            "en": "Do you **worry about it**?",
+            "ru": "Ты беспокоишься насчёт этого?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "good for + sb",
+          "translation": "хорошо для кого-то",
+          "example": {
+            "en": "Is it **good for her**?",
+            "ru": "Это хорошо для неё?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "or not",
+          "translation": "или нет",
+          "example": {
+            "en": "Is she a teacher **or not**?",
+            "ru": "Она учитель или нет?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "number": 21,
+      "title": "Важные глаголы английского языка в Present Simple и конструкциях",
+      "topic": "Грамматика и лексика: глаголы и конструкции",
+      "tags": [
+        "глаголы",
+        "present simple",
+        "would like",
+        "модальные глаголы",
+        "повелительное наклонение",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок знакомит с употреблением важных английских глаголов на примерах в Present Simple, повелительном наклонении и сочетаниях с would like, could, can и want to. Отдельно разбираются порядок слов, артикли, неисчисляемые существительные и сложные предложения.",
+      "rules": [
+        {
+          "title": "Сочетания с would like, could, can и want to",
+          "note": "После **would like** и **want** перед следующим глаголом ставится частица **to**, а после модальных глаголов **could** и **can** глагол идёт напрямую без **to**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое слово стоит перед основным глаголом?",
+              "branches": [
+                {
+                  "label": "would like / want (с частицей to)",
+                  "badge": "to + V1",
+                  "formula": "Subject + would like / want(s) + to + V1",
+                  "example": {
+                    "en": "I'd like to order this food. / He **wants to become** a businessman.",
+                    "ru": "Я бы хотел заказать эту еду. / Он хочет стать бизнесменом."
+                  }
+                },
+                {
+                  "label": "could / can (без частицы to)",
+                  "badge": "V1",
+                  "formula": "Subject + could / can + V1",
+                  "example": {
+                    "en": "I **could buy** this thing. / I **can swim**.",
+                    "ru": "Я мог бы купить эту вещь. / Я умею плавать."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Повелительное наклонение (команда / просьба)",
+          "note": "При побуждении к действию глагол ставится в начальной форме без подлежащего; **please** можно добавить в начале или в конце.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Команда / просьба",
+                  "parts": [
+                    {
+                      "text": "Please",
+                      "role": "particle",
+                      "optional": true,
+                      "hint": "в начале"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "действие"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    },
+                    {
+                      "text": "please",
+                      "role": "particle",
+                      "optional": true,
+                      "hint": "в конце"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Tell me** this story.",
+                      "ru": "Расскажи мне эту историю."
+                    },
+                    {
+                      "en": "**Give me** this thing.",
+                      "ru": "Дай мне эту вещь."
+                    },
+                    {
+                      "en": "**Close the door**, **please**. / **Please close the door**.",
+                      "ru": "Закрой дверь, пожалуйста. / Пожалуйста, закрой дверь."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Present Simple и сложные предложения с союзами",
+          "note": "В Present Simple для **he / she / it** в утверждении глагол получает окончание **-s**, а части предложения соединяются союзами **when** или **that**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение с he / she / it",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "V1 + -s",
+                      "role": "verb",
+                      "hint": "например, prefers, says, works"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **prefers** seafood.",
+                      "ru": "Она предпочитает морепродукты."
+                    },
+                    {
+                      "en": "He **often says** this thing.",
+                      "ru": "Он часто говорит эту вещь."
+                    }
+                  ]
+                },
+                {
+                  "label": "Сложное предложение с when / that",
+                  "parts": [
+                    {
+                      "text": "главная часть",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "when / that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "вторая часть",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **do** it **when** I **have** free time.",
+                      "ru": "Я делаю это, когда у меня есть свободное время."
+                    },
+                    {
+                      "en": "He **says that** he **can be** there tomorrow.",
+                      "ru": "Он говорит, что он может быть там завтра."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "order",
+          "pos": "v.",
+          "ipa": "/ˈɔːdə/",
+          "translation": "заказывать",
+          "context": {
+            "en": "I'd like to order this food.",
+            "ru": "Я бы хотел заказать эту еду."
+          }
+        },
+        {
+          "word": "prefer",
+          "pos": "v.",
+          "ipa": "/prɪˈfɜː/",
+          "translation": "предпочитать",
+          "context": {
+            "en": "She **prefers** seafood.",
+            "ru": "Она предпочитает морепродукты."
+          }
+        },
+        {
+          "word": "seafood",
+          "pos": "n.",
+          "ipa": "/ˈsiːfuːd/",
+          "translation": "морепродукты",
+          "context": {
+            "en": "She prefers **seafood**.",
+            "ru": "Она предпочитает морепродукты."
+          },
+          "note": "Неисчисляемое существительное, артикль не ставится."
+        },
+        {
+          "word": "motivate",
+          "pos": "v.",
+          "ipa": "/ˈməʊtɪveɪt/",
+          "translation": "мотивировать",
+          "context": {
+            "en": "It really **motivates** me.",
+            "ru": "Это действительно мотивирует меня."
+          }
+        },
+        {
+          "word": "smoke",
+          "pos": "v.",
+          "ipa": "/sməʊk/",
+          "translation": "курить",
+          "context": {
+            "en": "I don't **smoke**.",
+            "ru": "Я не курю."
+          }
+        },
+        {
+          "word": "become",
+          "pos": "v.",
+          "ipa": "/bɪˈkʌm/",
+          "translation": "становиться",
+          "context": {
+            "en": "He wants to **become** a businessman.",
+            "ru": "Он хочет стать бизнесменом."
+          }
+        },
+        {
+          "word": "businessman",
+          "pos": "n.",
+          "ipa": "/ˈbɪznəsmæn/",
+          "translation": "бизнесмен",
+          "context": {
+            "en": "He wants to become a **businessman**.",
+            "ru": "Он хочет стать бизнесменом."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль a перед профессией, но не перед неисчисляемыми",
+          "explanation": "Перед названием профессии в единственном числе (*a businessman*) артикль **a** ставится, а перед неисчисляемыми существительными (*seafood*, *free time*) — нет.",
+          "wrong": "He wants to become **businessman**. / I have **a** free time.",
+          "right": "He wants to become **a businessman**. / I have free time."
+        },
+        {
+          "title": "После can и could не ставится частица to",
+          "explanation": "После **would like** и **want** ставится **to**, а после модальных **can** и **could** смысловой глагол следует сразу без **to**.",
+          "wrong": "I could **to buy** this thing. / I can **to swim**.",
+          "right": "I could **buy** this thing. / I can **swim**."
+        },
+        {
+          "title": "«На твоём месте» — in your place",
+          "explanation": "Несмотря на русский предлог «на», в английском выражении «на твоём месте» используется предлог **in**.",
+          "examples": [
+            {
+              "en": "I would **do** it **in your place**.",
+              "ru": "Я бы сделал это на твоём месте."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in your place",
+          "translation": "на твоём месте",
+          "example": {
+            "en": "I would do it **in your place**.",
+            "ru": "Я бы сделал это на твоём месте."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "on the table",
+          "translation": "на столе",
+          "example": {
+            "en": "You can **put** it **on the table**.",
+            "ru": "Ты можешь положить это на стол."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "free time",
+          "translation": "свободное время",
+          "example": {
+            "en": "I do it when I have **free time**.",
+            "ru": "Я делаю это, когда у меня есть свободное время."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "close the door / close the window",
+          "translation": "закрыть дверь / закрыть окно",
+          "example": {
+            "en": "**Close the door**, please.",
+            "ru": "Закрой дверь, пожалуйста."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "tell me this story / give me this thing",
+          "translation": "расскажи мне эту историю / дай мне эту вещь",
+          "example": {
+            "en": "**Tell me** this story.",
+            "ru": "Расскажи мне эту историю."
+          }
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "number": 22,
+      "title": "Важные глаголы: should, must, Let's и конструкции с глаголами",
+      "topic": "Грамматика и лексика: глаголы и модальные конструкции",
+      "tags": [
+        "глаголы",
+        "should и must",
+        "let's",
+        "present simple",
+        "вопросы",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает разбор важных английских глаголов на примерах в Present Simple, вопросах и сочетаниях с want to, can, should, must и Let's. Также рассматриваются повелительное наклонение, неисчисляемые существительные и устойчивые выражения.",
+      "rules": [
+        {
+          "title": "Модальные глаголы should и must, а также should + be + прилагательное",
+          "note": "После **should** и **must** глагол ставится напрямую без **to**; если нет глагола действия, перед прилагательным используется **be**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "should / must + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "should / must",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "You **should do** it.",
+                      "ru": "Тебе следует сделать это."
+                    },
+                    {
+                      "en": "I **must do** it.",
+                      "ru": "Я должен сделать это."
+                    }
+                  ]
+                },
+                {
+                  "label": "should + be + прилагательное",
+                  "parts": [
+                    {
+                      "text": "You",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "should",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "be",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "more",
+                      "role": "modifier",
+                      "optional": true,
+                      "hint": "более"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object",
+                      "hint": "например, careful"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "You **should be more careful**.",
+                      "ru": "Тебе следует быть более осторожным."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Предложение совместного действия с Let's + V1",
+          "note": "Конструкция **Let's** («давай / давайте») употребляется с начальной формой глагола без **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Давай / Давайте...",
+                  "parts": [
+                    {
+                      "text": "Let's",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "глагол"
+                    },
+                    {
+                      "text": "время / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Let's meet** today.",
+                      "ru": "Давай встретимся сегодня."
+                    },
+                    {
+                      "en": "**Let's meet** tomorrow.",
+                      "ru": "Давай встретимся завтра."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сочетания с want to, need to, can и would like to",
+          "note": "После **want**, **need** и **would like** перед следующим глаголом ставится **to**, а после **can** — нет.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какая конструкция используется перед глаголом?",
+              "branches": [
+                {
+                  "label": "want to / need to / would like to",
+                  "badge": "to + V1",
+                  "formula": "want / need / would like + to + V1",
+                  "example": {
+                    "en": "I **need to check** this information. / I don't **want to lose** time.",
+                    "ru": "Мне нужно проверить эту информацию. / Я не хочу терять время."
+                  }
+                },
+                {
+                  "label": "can (уметь / мочь)",
+                  "badge": "V1",
+                  "formula": "Subject + can + V1",
+                  "example": {
+                    "en": "I **can ride** a bike. / You **can try**.",
+                    "ru": "Я умею кататься на велосипеде. / Ты можешь попробовать."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "careful",
+          "pos": "adj.",
+          "ipa": "/ˈkeəfl/",
+          "translation": "осторожный",
+          "context": {
+            "en": "You should be more **careful**.",
+            "ru": "Тебе следует быть более осторожным."
+          }
+        },
+        {
+          "word": "continue",
+          "pos": "v.",
+          "ipa": "/kənˈtɪnjuː/",
+          "translation": "продолжать",
+          "context": {
+            "en": "I want to **continue**.",
+            "ru": "Я хочу продолжить."
+          }
+        },
+        {
+          "word": "lose",
+          "pos": "v.",
+          "ipa": "/luːz/",
+          "translation": "терять, проигрывать",
+          "context": {
+            "en": "I don't want to **lose** time.",
+            "ru": "Я не хочу терять время."
+          }
+        },
+        {
+          "word": "urgent",
+          "pos": "adj.",
+          "ipa": "/ˈɜːdʒənt/",
+          "translation": "срочный",
+          "context": {
+            "en": "I need it **urgent** [проверить].",
+            "ru": "Мне нужно это срочно."
+          },
+          "note": "В расшифровке автосубтитров встречается написание «ent / urent» [проверить]."
+        },
+        {
+          "word": "information",
+          "pos": "n.",
+          "ipa": "/ˌɪnfəˈmeɪʃn/",
+          "translation": "информация",
+          "context": {
+            "en": "I need to check this **information**.",
+            "ru": "Мне нужно проверить эту информацию."
+          },
+          "note": "Неисчисляемое существительное."
+        },
+        {
+          "word": "ticket",
+          "pos": "n.",
+          "ipa": "/ˈtɪkɪt/",
+          "translation": "билет",
+          "context": {
+            "en": "I want to buy three **tickets**.",
+            "ru": "Я хочу купить три билета."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "listen требует предлога to перед объектом",
+          "explanation": "После **listen** при указании того, кого или что слушают (*listen to me*, *listen to music*), ставится предлог **to**.",
+          "wrong": "Listen **me**. / I often listen **music**.",
+          "right": "**Listen to** me. / I often **listen to** music."
+        },
+        {
+          "title": "Повелительное наклонение: глагол без to и подлежащего",
+          "explanation": "В командах и просьбах (*Listen to me*, *Open the door*) глагол ставится в начальной форме напрямую.",
+          "examples": [
+            {
+              "en": "**Listen to** me.",
+              "ru": "Послушай меня."
+            },
+            {
+              "en": "**Open** the door.",
+              "ru": "Открой дверь."
+            }
+          ]
+        },
+        {
+          "title": "time и information — неисчисляемые, артикль a не ставится",
+          "explanation": "Перед неисчисляемыми существительными **time** и **information** неопределённый артикль **a** не используется.",
+          "wrong": "I don't want to lose **a** time.",
+          "right": "I don't want to lose **time**.",
+          "examples": [
+            {
+              "en": "I need to check **this information**.",
+              "ru": "Мне нужно проверить эту информацию."
+            }
+          ]
+        },
+        {
+          "title": "stay at home по умолчанию, stay home также возможно",
+          "explanation": "В значении «остаться дома / посидеть дома» по умолчанию используется **stay at home**, но грамматически возможен и вариант **stay home**.",
+          "examples": [
+            {
+              "en": "I want to **stay at home**.",
+              "ru": "Я хочу остаться дома / посидеть дома."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "listen to me / listen to music",
+          "translation": "послушай меня / слушать музыку",
+          "example": {
+            "en": "I often **listen to music**.",
+            "ru": "Я часто слушаю музыку."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "one day",
+          "translation": "однажды",
+          "example": {
+            "en": "I'd like to visit the United States **one day**.",
+            "ru": "Я хотел бы посетить Соединённые Штаты однажды."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "ride a bike",
+          "translation": "кататься на велосипеде",
+          "example": {
+            "en": "I can **ride a bike**.",
+            "ru": "Я умею кататься на велосипеде."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "come home",
+          "translation": "приходить домой (без предлога)",
+          "example": {
+            "en": "What time do you usually **come home**?",
+            "ru": "Во сколько ты обычно приходишь домой?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "watch TV",
+          "translation": "смотреть телевизор",
+          "example": {
+            "en": "I don't **watch TV**.",
+            "ru": "Я не смотрю телевизор."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "stay at home / stay home",
+          "translation": "оставаться дома / сидеть дома",
+          "example": {
+            "en": "I want to **stay at home**.",
+            "ru": "Я хочу остаться дома."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "open the door / open the window",
+          "translation": "открыть дверь / открыть окно",
+          "example": {
+            "en": "**Open the door**.",
+            "ru": "Открой дверь."
+          }
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "number": 23,
+      "title": "Важные глаголы английского языка: конструкции, повелительное наклонение и Present Simple",
+      "topic": "Грамматика и лексика: глаголы и конструкции",
+      "tags": [
+        "глаголы",
+        "present simple",
+        "модальные глаголы",
+        "повелительное наклонение",
+        "числительные",
+        "а0"
+      ],
+      "video": {
+        "url": "[https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn](https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn)",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает разбор важных английских глаголов в Present Simple, повелительном наклонении, вопросах и сочетаниях с want to, can, need to и Let's. Также рассматриваются числительные с сотнями и тысячами, артикли, предлоги и устойчивые фразы.",
+      "rules": [
+        {
+          "title": "Сочетания с want to, need to, can / can't и Let's",
+          "note": "После **want** и **need** перед следующим глаголом ставится частица **to**, а после **can / can't** и **Let's** глагол идёт напрямую без **to**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какая конструкция стоит перед основным глаголом?",
+              "branches": [
+                {
+                  "label": "want to / need to",
+                  "badge": "to + V1",
+                  "formula": "want / need + to + V1",
+                  "example": {
+                    "en": "I **want to download** this video. / I **need to pay** for it.",
+                    "ru": "Я хочу скачать это видео. / Мне нужно заплатить за это."
+                  }
+                },
+                {
+                  "label": "can / can't (мочь / уметь)",
+                  "badge": "V1",
+                  "formula": "Subject + can / can't + V1",
+                  "example": {
+                    "en": "We **can talk** about it later. / I **can't believe** my eyes.",
+                    "ru": "Мы можем поговорить об этом позже. / Я не могу поверить своим глазам."
+                  }
+                },
+                {
+                  "label": "Let's (давай / давайте)",
+                  "badge": "Let's + V1",
+                  "formula": "Let's + V1",
+                  "example": {
+                    "en": "**Let's start**.",
+                    "ru": "Давай начнём / Давайте начнём."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Повелительное наклонение: утверждение и запрет с Don't",
+          "note": "При побуждении к действию глагол ставится в начальной форме без подлежащего; для запрета или предупреждения используется **Don't + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Побуждение / просьба",
+                  "parts": [
+                    {
+                      "text": "Please",
+                      "role": "particle",
+                      "optional": true,
+                      "hint": "в начале"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / наречие",
+                      "role": "object",
+                      "optional": true
+                    },
+                    {
+                      "text": "please",
+                      "role": "particle",
+                      "optional": true,
+                      "hint": "в конце"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Listen to** me.",
+                      "ru": "Послушай меня."
+                    },
+                    {
+                      "en": "**Sit down**, **please**. / **Please sit down**.",
+                      "ru": "Садитесь, пожалуйста. / Пожалуйста, садитесь."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицательное побуждение",
+                  "parts": [
+                    {
+                      "text": "Don't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Don't forget** about it.",
+                      "ru": "Не забудь об этом."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Present Simple в утверждениях, отрицаниях и вопросах",
+          "note": "В утверждении с **he / she / it** глагол получает **-s**, а в отрицании и вопросе **doesn't / does** берёт это окончание на себя.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение (he / she / it)",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often / usually",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "V1 + -s",
+                      "role": "verb",
+                      "hint": "например, shows, makes, happens"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **shows** very good results.",
+                      "ru": "Она показывает очень хорошие результаты."
+                    },
+                    {
+                      "en": "He **often makes** mistakes.",
+                      "ru": "Он часто делает ошибки."
+                    },
+                    {
+                      "en": "It **often happens**.",
+                      "ru": "Это часто происходит."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание с he / she / it",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "doesn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **doesn't eat** meat.",
+                      "ru": "Он не ест мясо."
+                    },
+                    {
+                      "en": "He **doesn't speak** English.",
+                      "ru": "Он не говорит по-английски."
+                    }
+                  ]
+                },
+                {
+                  "label": "Специальный вопрос с does",
+                  "parts": [
+                    {
+                      "text": "Where",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "she",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "live",
+                      "role": "verb",
+                      "hint": "без -s"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Where does she live**?",
+                      "ru": "Где она живёт?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "download",
+          "pos": "v.",
+          "translation": "скачивать",
+          "context": {
+            "en": "I want to **download** this video.",
+            "ru": "Я хочу скачать это видео."
+          }
+        },
+        {
+          "word": "believe",
+          "pos": "v.",
+          "ipa": "/bɪˈliːv/",
+          "translation": "верить",
+          "context": {
+            "en": "I **believe** you.",
+            "ru": "Я верю тебе."
+          }
+        },
+        {
+          "word": "intensively",
+          "pos": "adv.",
+          "translation": "интенсивно",
+          "context": {
+            "en": "I train very **intensively**.",
+            "ru": "Я тренируюсь очень интенсивно."
+          }
+        },
+        {
+          "word": "forget",
+          "pos": "v.",
+          "ipa": "/fəˈɡet/",
+          "translation": "забывать",
+          "context": {
+            "en": "Don't **forget** about it.",
+            "ru": "Не забудь об этом."
+          }
+        },
+        {
+          "word": "message",
+          "pos": "n.",
+          "ipa": "/ˈmesɪdʒ/",
+          "translation": "сообщение",
+          "context": {
+            "en": "You can send me **a message**.",
+            "ru": "Ты можешь отправить мне сообщение."
+          }
+        },
+        {
+          "word": "tasty",
+          "pos": "adj.",
+          "ipa": "/ˈteɪsti/",
+          "translation": "вкусный",
+          "context": {
+            "en": "They always cook very **tasty** food.",
+            "ru": "Они всегда готовят очень вкусную еду."
+          }
+        },
+        {
+          "word": "delicious",
+          "pos": "adj.",
+          "ipa": "/dɪˈlɪʃəs/",
+          "translation": "вкусный, восхитительный",
+          "context": {
+            "en": "They always cook very **delicious** food.",
+            "ru": "Они всегда готовят очень вкусную еду."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "hundred и thousand без -s при точном числе",
+          "explanation": "При указании количества сотен или тысяч (*two hundred*, *five thousand*) слова **hundred** и **thousand** употребляются без **-s**, а окончание **-s** стоит у **dollars**.",
+          "wrong": "It costs two **hundreds** dollars. / It costs five **thousands** dollars.",
+          "right": "It costs two **hundred** dollars. / It costs five **thousand** dollars."
+        },
+        {
+          "title": "feel без возвратного «себя»",
+          "explanation": "Глагол **feel** уже означает «чувствовать себя», поэтому слово «себя» отдельно не переводится.",
+          "examples": [
+            {
+              "en": "I **feel** so happy.",
+              "ru": "Я чувствую себя таким счастливым."
+            }
+          ]
+        },
+        {
+          "title": "Неисчисляемые meat, money, time — без артикля a",
+          "explanation": "Перед неисчисляемыми существительными **meat**, **money** и **time** неопределённый артикль **a** не ставится.",
+          "wrong": "He doesn't eat **a** meat.",
+          "right": "He doesn't eat **meat**.",
+          "examples": [
+            {
+              "en": "He gets very big **money**.",
+              "ru": "Он получает очень большие деньги."
+            },
+            {
+              "en": "I don't have much **free time**.",
+              "ru": "У меня нет много свободного времени."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед drive a car и send a message",
+          "explanation": "В устойчивых сочетаниях **drive a car** («водить машину») и **send a message** («отправить сообщение») перед существительным в единственном числе ставится артикль **a**.",
+          "wrong": "I can drive **car**. / You can send me **message**.",
+          "right": "I can drive **a car**. / You can send me **a message**."
+        },
+        {
+          "title": "Прилагательное strange после seem",
+          "explanation": "После глагола **seem** («казаться») используется прилагательное **strange**, даже если по-русски фраза звучит как «так странно».",
+          "examples": [
+            {
+              "en": "It seems **really strange**.",
+              "ru": "Это кажется действительно странным."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "talk about + sth",
+          "translation": "говорить о чём-то",
+          "example": {
+            "en": "We can **talk about** it later.",
+            "ru": "Мы можем поговорить об этом позже."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "pay for + sth",
+          "translation": "платить за что-то",
+          "example": {
+            "en": "I need to **pay for** it.",
+            "ru": "Мне нужно заплатить за это."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "spend time on + sth",
+          "translation": "тратить время на что-то",
+          "example": {
+            "en": "I don't want to **spend** my time **on** it.",
+            "ru": "Я не хочу тратить своё время на это."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "forget about + sth",
+          "translation": "забывать о чём-то",
+          "example": {
+            "en": "Don't **forget about** it.",
+            "ru": "Не забудь об этом."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "make mistakes",
+          "translation": "делать ошибки",
+          "example": {
+            "en": "He often **makes mistakes**.",
+            "ru": "Он часто делает ошибки."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "drive a car",
+          "translation": "водить машину",
+          "example": {
+            "en": "I can **drive a car**.",
+            "ru": "Я умею водить машину."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "sit down",
+          "translation": "садиться",
+          "example": {
+            "en": "**Sit down**, please.",
+            "ru": "Садитесь, пожалуйста."
+          }
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "number": 24,
+      "title": "Важные глаголы: конструкции, предлоги и управление глаголов",
+      "topic": "Грамматика и лексика: глаголы, управление и конструкции",
+      "tags": [
+        "глаголы",
+        "предлоги",
+        "like",
+        "present simple",
+        "повелительное наклонение",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает разбор важных английских глаголов на примерах в Present Simple, вопросах и повелительном наклонении. Особое внимание уделяется глагольному управлению с предлогами (listen to, wait for, look at, write in), сочетаниям like + V-ing и устойчивым выражениям.",
+      "rules": [
+        {
+          "title": "Сочетания с like + глагол-инфинитив / -ing и конструкции с to / can / Let's",
+          "note": "После **like** при выражении того, что нравится или является хобби, по умолчанию используется форма **V-ing** (реже **to + V1**); после **try**, **want** и **need** ставится **to + V1**, а после **can** и **Let's** — глагол без **to**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой глагол или конструкция стоит перед основным действием?",
+              "branches": [
+                {
+                  "label": "like (нравиться / любить занятие — по умолчанию)",
+                  "badge": "V-ing",
+                  "formula": "I like + V-ing",
+                  "example": {
+                    "en": "I **like dancing** [проверить].",
+                    "ru": "Я люблю танцевать / Мне нравится танцевать."
+                  }
+                },
+                {
+                  "label": "try to / want to / need to",
+                  "badge": "to + V1",
+                  "formula": "try / want / need + to + V1",
+                  "example": {
+                    "en": "I **try to remember** this rule. / I **want to improve** my English.",
+                    "ru": "Я пытаюсь запомнить это правило. / Я хочу улучшить свой английский."
+                  }
+                },
+                {
+                  "label": "can / Let's",
+                  "badge": "V1",
+                  "formula": "can + V1 / Let's + V1",
+                  "example": {
+                    "en": "I **can hear** you now. / **Let's discuss** it.",
+                    "ru": "Я могу слышать тебя сейчас. / Давай обсудим это."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Глагольное управление: обязательные предлоги при дополнении",
+          "note": "Ряд глаголов в английском требует конкретного предлога перед дополнением (*listen to*, *wait for*, *look at*), а фраза «говорить на языке» строится с предлогом **in** (*in English*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Глагол + предлог + объект",
+                  "parts": [
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "listen, wait, look"
+                    },
+                    {
+                      "text": "to / for / at",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "объект",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Listen to** me.",
+                      "ru": "Послушай меня."
+                    },
+                    {
+                      "en": "**Wait for** me, please.",
+                      "ru": "Подожди меня, пожалуйста."
+                    },
+                    {
+                      "en": "**Look at** it.",
+                      "ru": "Посмотри на это."
+                    }
+                  ]
+                },
+                {
+                  "label": "Писать на языке",
+                  "parts": [
+                    {
+                      "text": "I often write",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "in",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "English",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I often **write in English**.",
+                      "ru": "Я часто пишу по-английски."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросы и утверждения в Present Simple",
+          "note": "В вопросах в Present Simple используется вспомогательный глагол **do / does** перед подлежащим, а в утверждении с **he / she / it** к смысловому глаголу добавляется **-s**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Специальный вопрос с What / Where",
+                  "parts": [
+                    {
+                      "text": "What / Where",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "do / does",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**What do you think** about it?",
+                      "ru": "Что ты думаешь об этом?"
+                    },
+                    {
+                      "en": "**What time do you usually get up**?",
+                      "ru": "Во сколько ты обычно встаёшь?"
+                    },
+                    {
+                      "en": "**Where does she live**?",
+                      "ru": "Где она живёт?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Утверждение с he / she / it",
+                  "parts": [
+                    {
+                      "text": "He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "often",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "V1 + -s",
+                      "role": "verb",
+                      "hint": "например, teaches, happens, studies"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **teaches** English.",
+                      "ru": "Он преподаёт английский."
+                    },
+                    {
+                      "en": "He **works and studies**.",
+                      "ru": "Он работает и учится."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "hate",
+          "pos": "v.",
+          "ipa": "/heɪt/",
+          "translation": "ненавидеть",
+          "context": {
+            "en": "I **hate** this kind of music.",
+            "ru": "Я ненавижу такого рода музыку."
+          }
+        },
+        {
+          "word": "remember",
+          "pos": "v.",
+          "ipa": "/rɪˈmembə/",
+          "translation": "помнить, запоминать",
+          "context": {
+            "en": "I try to **remember** this rule.",
+            "ru": "Я пытаюсь запомнить это правило."
+          }
+        },
+        {
+          "word": "rule",
+          "pos": "n.",
+          "ipa": "/ruːl/",
+          "translation": "правило",
+          "context": {
+            "en": "I try to remember this **rule**.",
+            "ru": "Я пытаюсь запомнить это правило."
+          }
+        },
+        {
+          "word": "sell",
+          "pos": "v.",
+          "ipa": "/sel/",
+          "translation": "продавать",
+          "context": {
+            "en": "They **sell** these products very cheaply.",
+            "ru": "Они продают эти продукты очень дёшево."
+          }
+        },
+        {
+          "word": "cheaply",
+          "pos": "adv.",
+          "ipa": "/ˈtʃiːpli/",
+          "translation": "дёшево",
+          "context": {
+            "en": "They sell these products very **cheaply**.",
+            "ru": "Они продают эти продукты очень дёшево."
+          }
+        },
+        {
+          "word": "improve",
+          "pos": "v.",
+          "ipa": "/ɪmˈpruːv/",
+          "translation": "улучшать",
+          "context": {
+            "en": "I want to **improve** my English.",
+            "ru": "Я хочу улучшить свой английский."
+          }
+        },
+        {
+          "word": "build",
+          "pos": "v.",
+          "ipa": "/bɪld/",
+          "translation": "строить",
+          "context": {
+            "en": "They want to **build** a house.",
+            "ru": "Они хотят построить дом."
+          }
+        },
+        {
+          "word": "service",
+          "pos": "n.",
+          "ipa": "/ˈsɜːvɪs/",
+          "translation": "услуга, сервис",
+          "context": {
+            "en": "I often use this **service**.",
+            "ru": "Я часто пользуюсь этой услугой."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "listen to и wait for — с обязательным предлогом",
+          "explanation": "При указании объекта после **listen** ставится **to** (*listen to me*, *listen to music*), а после **wait** — **for** (*wait for me*).",
+          "wrong": "Listen me. / Wait me.",
+          "right": "**Listen to** me. / **Wait for** me."
+        },
+        {
+          "title": "Артикль a перед исчисляемыми в ед. числе (glass, cup, house)",
+          "explanation": "Перед исчисляемыми существительными в единственном числе в выражениях урока ставится неопределённый артикль **a** (*a glass of water*, *a cup of tea*, *a cup of coffee*, *a house*).",
+          "wrong": "I'd like to drink glass of water. / They want to build house.",
+          "right": "I'd like to drink **a glass** of water. / They want to build **a house**."
+        },
+        {
+          "title": "Указание точного часа с at и o'clock",
+          "explanation": "При указании точного часа (*at seven o'clock*) используется предлог **at**, а для времени суток утром — фраза **in the morning**.",
+          "examples": [
+            {
+              "en": "I usually get up **at seven o'clock in the morning**.",
+              "ru": "Я обычно встаю в 7 часов утра."
+            }
+          ]
+        },
+        {
+          "title": "Различие wake up и get up",
+          "explanation": "**Wake up** означает «просыпаться», а **get up** — «вставать» (например, после сна).",
+          "examples": [
+            {
+              "en": "I usually **wake up** very early. / I usually **get up** very early.",
+              "ru": "Я обычно просыпаюсь очень рано. / Я обычно встаю очень рано."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in English",
+          "translation": "по-английски",
+          "example": {
+            "en": "I often write **in English**.",
+            "ru": "Я часто пишу по-английски."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "listen to me / listen to music",
+          "translation": "послушай меня / слушать музыку",
+          "example": {
+            "en": "I often **listen to music**.",
+            "ru": "Я часто слушаю музыку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "wait for me",
+          "translation": "подожди меня",
+          "example": {
+            "en": "**Wait for me**, please.",
+            "ru": "Подожди меня, пожалуйста."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "look at it",
+          "translation": "посмотри на это",
+          "example": {
+            "en": "**Look at it**.",
+            "ru": "Посмотри на это."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "this kind of ...",
+          "translation": "такого рода ...",
+          "example": {
+            "en": "I like **this kind of** food.",
+            "ru": "Мне нравится такого рода еда."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "all of this",
+          "translation": "обо всём этом",
+          "example": {
+            "en": "What do you think about **all of this**?",
+            "ru": "Что ты думаешь обо всём этом?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "at the same time",
+          "translation": "одновременно / в одно и то же время",
+          "example": {
+            "en": "I work and study **at the same time**.",
+            "ru": "Я работаю и учусь одновременно."
+          }
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "number": 25,
+      "title": "Future Simple: полные и краткие формы, вопросы и выражения",
+      "topic": "Грамматика: Future Simple",
+      "tags": [
+        "future simple",
+        "will",
+        "краткие формы",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок знакомит с образованием простого будущего времени Future Simple с помощью will / 'll для всех местоимений. Разбираются полные и краткие формы, обязательное наличие глагола (включая be при отсутствии глагола действия), конструкции с try to, местоимение в фразовых глаголах и устойчивые выражения.",
+      "rules": [
+        {
+          "title": "Образование Future Simple: will / 'll + глагол",
+          "note": "Будущее время для любого подлежащего (**I, we, you, they, he, she, it**) образуется через **will** (полная форма) или краткую форму (**'ll**) + начальная форма глагола без **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Полная форма (will + V1)",
+                  "parts": [
+                    {
+                      "text": "I / We / You / They / He / She / It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **will do** it.",
+                      "ru": "Я сделаю это / Я буду делать это."
+                    },
+                    {
+                      "en": "We **will think** about it.",
+                      "ru": "Мы подумаем об этом."
+                    },
+                    {
+                      "en": "He **will come** to us soon.",
+                      "ru": "Он скоро придёт к нам."
+                    }
+                  ]
+                },
+                {
+                  "label": "Краткая форма ('ll + V1)",
+                  "parts": [
+                    {
+                      "text": "I'll / we'll / you'll / they'll / he'll / she'll / it'll",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I**'ll help** you.",
+                      "ru": "Я помогу тебе."
+                    },
+                    {
+                      "en": "We**'ll see** it soon.",
+                      "ru": "Мы скоро это увидим."
+                    },
+                    {
+                      "en": "It**'ll cost** more soon.",
+                      "ru": "Это будет стоить больше скоро."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Обязательный глагол после will / 'll (включая be)",
+          "note": "После **will / 'll** обязательно должен стоять глагол; если глагола действия нет (например, при указании места), ставится глагол **be**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Есть ли в предложении глагол действия?",
+              "branches": [
+                {
+                  "label": "Глагол действия есть",
+                  "badge": "will / 'll + V1",
+                  "formula": "Subject + will / 'll + V1",
+                  "example": {
+                    "en": "She**'ll stay** at home.",
+                    "ru": "Она останется дома."
+                  }
+                },
+                {
+                  "label": "Глагола действия нет (место / состояние)",
+                  "badge": "will / 'll + be",
+                  "formula": "Subject + will / 'll + be + место / прилагательное",
+                  "example": {
+                    "en": "She**'ll be** there tomorrow.",
+                    "ru": "Она будет там завтра."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция try to + V1 в будущем времени",
+          "note": "После **will / 'll** ставится **try** (без **to**), а перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Постараться / попытаться что-то сделать",
+                  "parts": [
+                    {
+                      "text": "I'll",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "try",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "finish, do"
+                    },
+                    {
+                      "text": "дополнение / время",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I**'ll try to finish** it soon.",
+                      "ru": "Я постараюсь закончить это скоро."
+                    },
+                    {
+                      "en": "I**'ll try to do** it today.",
+                      "ru": "Я постараюсь сделать это сегодня."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "soon",
+          "pos": "adv.",
+          "ipa": "/suːn/",
+          "translation": "скоро",
+          "context": {
+            "en": "It will happen **soon**.",
+            "ru": "Это скоро произойдёт."
+          },
+          "note": "По умолчанию ставится в конце предложения."
+        },
+        {
+          "word": "letter",
+          "pos": "n.",
+          "ipa": "/ˈletə/",
+          "translation": "письмо",
+          "context": {
+            "en": "I will send her **a letter**.",
+            "ru": "Я отправлю ей письмо."
+          }
+        },
+        {
+          "word": "party",
+          "pos": "n.",
+          "ipa": "/ˈpɑːti/",
+          "translation": "вечеринка",
+          "context": {
+            "en": "He**'ll go** to this **party**.",
+            "ru": "Он пойдёт на эту вечеринку."
+          }
+        },
+        {
+          "word": "bring",
+          "pos": "v.",
+          "ipa": "/brɪŋ/",
+          "translation": "приносить",
+          "context": {
+            "en": "It**'ll bring** him more money.",
+            "ru": "Это принесёт ему больше денег."
+          }
+        },
+        {
+          "word": "follow",
+          "pos": "v.",
+          "ipa": "/ˈfɒləʊ/",
+          "translation": "следовать",
+          "context": {
+            "en": "I**'ll follow** your advice.",
+            "ru": "Я последую твоему совету."
+          }
+        },
+        {
+          "word": "advice",
+          "pos": "n.",
+          "ipa": "/ədˈvaɪs/",
+          "translation": "совет",
+          "context": {
+            "en": "I'll follow your **advice**.",
+            "ru": "Я последую твоему совету."
+          }
+        },
+        {
+          "word": "pleasure",
+          "pos": "n.",
+          "ipa": "/ˈpleʒə/",
+          "translation": "удовольствие",
+          "context": {
+            "en": "I'll do it with great **pleasure**.",
+            "ru": "Я сделаю это с большим удовольствием."
+          }
+        },
+        {
+          "word": "late",
+          "pos": "adj.",
+          "ipa": "/leɪt/",
+          "translation": "поздний, поздно",
+          "context": {
+            "en": "I**'ll be late**.",
+            "ru": "Я опоздаю."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Местоимение в фразе call you back ставится в середину",
+          "explanation": "В выражении «перезвонить кому-то» местоимение (*you*) ставится между **call** и **back**.",
+          "wrong": "I'll **call back you**.",
+          "right": "I'll **call you back**."
+        },
+        {
+          "title": "next year без предлога в",
+          "explanation": "Несмотря на русский предлог «в» в выражении «в следующем году», по-английски используется фраза **next year** без предлога.",
+          "examples": [
+            {
+              "en": "I**'ll go** to England **next year**.",
+              "ru": "Я поеду в Англию в следующем году."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед исчисляемым letter в ед. числе",
+          "explanation": "Перед исчисляемым существительным в единственном числе (*a letter*) ставится неопределённый артикль **a**.",
+          "wrong": "I will send her **letter**.",
+          "right": "I will send her **a letter**."
+        },
+        {
+          "title": "be late или come late в значении «опоздать / прийти поздно»",
+          "explanation": "Для выражения «опоздать» используется **be late** (*I'll be late*), а для «прийти поздно» — **come late** (*I think I'll come there later* [проверить]).",
+          "examples": [
+            {
+              "en": "I think I**'ll be late**.",
+              "ru": "Я думаю, я опоздаю."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "come to you / come to us",
+          "translation": "прийти к тебе / прийти к нам",
+          "example": {
+            "en": "I will **come to you**.",
+            "ru": "Я приду к тебе."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to England / go to this party",
+          "translation": "поехать в Англию / пойти на эту вечеринку",
+          "example": {
+            "en": "I**'ll go to England** next year.",
+            "ru": "Я поеду в Англию в следующем году."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "with great pleasure",
+          "translation": "с большим удовольствием / с огромным удовольствием",
+          "example": {
+            "en": "I'll do it **with great pleasure**.",
+            "ru": "Я сделаю это с большим удовольствием."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "next year",
+          "translation": "в следующем году",
+          "example": {
+            "en": "I'll go to England **next year**.",
+            "ru": "Я поеду в Англию в следующем году."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "call you back",
+          "translation": "перезвонить тебе",
+          "example": {
+            "en": "I'll **call you back**.",
+            "ru": "Я перезвоню тебе."
+          }
+        }
+      ]
     }
   ]
 }

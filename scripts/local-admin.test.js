@@ -4,10 +4,11 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
   extractYoutubeId,
+  LESSON_RESPONSE_SCHEMA,
   nextLessonNumber,
   parseLessonResponse,
-  prepareManualLesson,
   textFromInteraction,
+  validateTranscriptRequest,
   validateLesson,
   waitForInteraction,
 } = require('./local-admin.js');
@@ -52,6 +53,17 @@ test('validates required vocabulary context and grammar diagram roles', () => {
   assert.throws(() => validateLesson(lesson), /неизвестная роль/);
 });
 
+test('describes lesson constraints in the Gemini structured-output schema', () => {
+  assert.deepEqual(LESSON_RESPONSE_SCHEMA.required, ['id', 'number', 'title', 'video', 'summary', 'vocabulary']);
+  assert.equal(LESSON_RESPONSE_SCHEMA.properties.vocabulary.minItems, 5);
+  assert.equal(LESSON_RESPONSE_SCHEMA.properties.vocabulary.maxItems, 10);
+  const formulaSchema = LESSON_RESPONSE_SCHEMA.properties.rules.items.properties.diagrams.items.anyOf[0];
+  assert.deepEqual(formulaSchema.required, ['type', 'rows']);
+  assert.deepEqual(formulaSchema.properties.rows.items.properties.parts.items.properties.role.enum, [
+    'subject', 'aux', 'verb', 'object', 'modifier', 'particle', 'condition', 'result', 'other',
+  ]);
+});
+
 test('reads only the final model output from an agentic interaction', () => {
   const response = {
     steps: [
@@ -69,24 +81,14 @@ test('parses JSON wrapped in a JSON code fence and reports parse details', () =>
   assert.throws(() => parseLessonResponse('{"title":'), /невалидный JSON.*Unexpected/);
 });
 
-test('prepares manual lessons by assigning the next ID and canonical video URL', () => {
-  const lesson = {
-    id: 'AUTO',
-    number: 0,
-    title: 'Lesson title',
-    summary: 'Lesson summary',
-    video: { url: 'https://youtu.be/HJwTaPns-D0?si=share' },
-    vocabulary: Array.from({ length: 5 }, (_, index) => ({
-      word: `word${index}`,
-      translation: 'перевод',
-      context: { en: 'An English example.', ru: 'Пример на русском.' },
-    })),
-  };
-  const prepared = prepareManualLesson(lesson, [{ id: '005', number: 5 }]);
-  assert.equal(prepared.lesson.id, '006');
-  assert.equal(prepared.lesson.number, 6);
-  assert.equal(prepared.lesson.video.url, 'https://www.youtube.com/watch?v=HJwTaPns-D0');
-  assert.equal(lesson.id, 'AUTO');
+test('validates transcript input before creating a Gemini job', () => {
+  assert.equal(validateTranscriptRequest('https://youtu.be/HJwTaPns-D0', 'Transcript text.'), undefined);
+  assert.throws(() => validateTranscriptRequest('', 'Transcript text.'), /ссылку на YouTube/);
+  assert.throws(() => validateTranscriptRequest('https://youtu.be/HJwTaPns-D0', '  '), /транскрипт видео/);
+  assert.throws(
+    () => validateTranscriptRequest('https://youtu.be/HJwTaPns-D0', 'x'.repeat(1000001)),
+    /слишком длинный/
+  );
 });
 
 test('polls a background Gemini interaction until it completes', async () => {
@@ -123,6 +125,61 @@ test('polls a background Gemini interaction until it completes', async () => {
     assert.equal(progressUpdates[0].phase, 'analyzing');
     assert.equal(progressUpdates[0].progress.processed, 1);
     assert.match(progressUpdates[0].message, /обработано фрагментов: 1/);
+  } finally {
+    global.fetch = originalFetch;
+  }
+});
+
+test('labels transcript polling as text processing, not video analysis', async () => {
+  const originalFetch = global.fetch;
+  const progressUpdates = [];
+  global.fetch = async () => ({
+    ok: true,
+    status: 200,
+    json: async () => ({ id: 'interaction-transcript', status: 'completed', output_text: '{}' }),
+  });
+  try {
+    await waitForInteraction(
+      { id: 'interaction-transcript', status: 'in_progress' },
+      {
+        pollIntervalMs: 0,
+        activityLabel: 'транскрипт',
+        showVideoProgress: false,
+        onProgress: (phase, message, progress) => progressUpdates.push({ phase, message, progress }),
+      }
+    );
+    assert.match(progressUpdates[0].message, /обрабатывает транскрипт/);
+    assert.equal(progressUpdates[0].progress, null);
+  } finally {
+    global.fetch = originalFetch;
+  }
+});
+
+test('retries temporary interaction-status failures without restarting generation', async () => {
+  const originalFetch = global.fetch;
+  const requests = [];
+  const progressUpdates = [];
+  global.fetch = async (url) => {
+    requests.push(url);
+    if (requests.length === 1) throw new TypeError('Temporary network failure');
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({ id: 'interaction-retry', status: 'completed', output_text: '{}' }),
+    };
+  };
+  try {
+    const result = await waitForInteraction(
+      { id: 'interaction-retry', status: 'in_progress' },
+      {
+        pollIntervalMs: 0,
+        retryDelayMs: 0,
+        onProgress: (phase, message) => progressUpdates.push({ phase, message }),
+      }
+    );
+    assert.equal(result.status, 'completed');
+    assert.equal(requests.length, 2);
+    assert.match(progressUpdates[0].message, /Временная ошибка проверки/);
   } finally {
     global.fetch = originalFetch;
   }
