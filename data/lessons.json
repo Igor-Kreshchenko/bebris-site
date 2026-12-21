@@ -14395,6 +14395,1500 @@
           }
         }
       ]
+    },
+    {
+      "id": "035",
+      "number": 35,
+      "title": "Past Simple: практика с 85 важными правильными глаголами (часть 2)",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "правильные глаголы",
+        "предлоги",
+        "инфинитив",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает отработку прошедшего времени Past Simple на примере важных правильных глаголов (follow, want, play, hope, check, wash, wait, work, start, decide, walk, prefer, improve, kiss, lock, remember, discuss, graduate, change, cook, cry, travel, depend, support, laugh, smoke, kill, sign). Разбираются конструкции с to + V1 (want to, decide to, prefer to, forgot to), управление с предлогами (wait for, graduate from, depend on, laugh at, walk in) и сравнение start (правильный) и begin (неправильный).",
+      "rules": [
+        {
+          "title": "Правильные глаголы в Past Simple и сравнение start / begin",
+          "note": "У правильных глаголов в утверждении добавляется **-ed** (в некоторых случаях конечная согласная удваивается, как в *preferred*, а **-y** после согласной меняется на **-ied**, как в *cried*), а у неправильного глагола **begin** в Past Simple используется вторая форма **began**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую форму глагола выбрать в Past Simple?",
+              "branches": [
+                {
+                  "label": "Правильный глагол (start, follow, check, work, cry и др.)",
+                  "badge": "V1 + -ed",
+                  "formula": "Subject + V1 + -ed",
+                  "example": {
+                    "en": "This game **started** 30 minutes ago. / She **cried** suddenly.",
+                    "ru": "Эта игра началась 30 минут назад. / Она заплакала внезапно."
+                  }
+                },
+                {
+                  "label": "Неправильный глагол (begin — более формально)",
+                  "badge": "V2",
+                  "formula": "begin → began (V2) → begun (V3)",
+                  "example": {
+                    "en": "This game **began** 30 minutes ago.",
+                    "ru": "Эта игра началась 30 минут назад."
+                  }
+                },
+                {
+                  "label": "Отрицание и вопрос (didn't / did)",
+                  "badge": "V1",
+                  "formula": "didn't + V1 / Did + subj + V1?",
+                  "example": {
+                    "en": "**Where did you work**? / **When did this lesson start**?",
+                    "ru": "Где ты работал? / Когда начался этот урок?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после want, decide, prefer и forget",
+          "note": "После глаголов **want**, **decide**, **prefer** и **forget** (**forgot** в Past Simple) перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "wanted / decided / preferred / forgot + to + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "didn't",
+                      "role": "aux",
+                      "optional": true
+                    },
+                    {
+                      "text": "want / decided / preferred / forgot",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to check it, to wait for it, to stay at home"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **decided to check** it. / I **decided to wait** for it.",
+                      "ru": "Я решил проверить это. / Я решил подождать этого."
+                    },
+                    {
+                      "en": "I **preferred to stay** at home that time.",
+                      "ru": "Я предпочёл остаться дома в тот раз."
+                    },
+                    {
+                      "en": "I **forgot to lock** the door.",
+                      "ru": "Я забыл запереть дверь."
+                    },
+                    {
+                      "en": "We **wanted to meet** yesterday. / I **didn't want to wait**.",
+                      "ru": "Мы хотели встретиться вчера. / Я не хотел ждать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Условное и причинное соединение предложений: because и hope that",
+          "note": "Части сложного предложения соединяются союзами **that** (после *hope / hoped*, *feel*) и **because** («потому что»).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I hoped that + предложение",
+                  "parts": [
+                    {
+                      "text": "I hoped",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "подлежащее + was",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **hoped that** I was right.",
+                      "ru": "Я надеялся, что я был прав."
+                    },
+                    {
+                      "en": "I **hoped that** it was so.",
+                      "ru": "Я надеялся, что это было так."
+                    }
+                  ]
+                },
+                {
+                  "label": "Главная часть + because + причина",
+                  "parts": [
+                    {
+                      "text": "Главная часть (Past Simple)",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "because",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "причина (Past Simple)",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "They didn't travel **because** they didn't have money.",
+                      "ru": "Они не путешествовали, потому что у них не было денег."
+                    },
+                    {
+                      "en": "He **felt very bad because** he **smoked too much**.",
+                      "ru": "Он чувствовал себя очень плохо, потому что курил слишком много."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "recommendation",
+          "pos": "n.",
+          "ipa": "/ˌrekəmenˈdeɪʃn/",
+          "translation": "рекомендация",
+          "context": {
+            "en": "I followed this **recommendation**.",
+            "ru": "Я последовал этой рекомендации."
+          }
+        },
+        {
+          "word": "hope",
+          "pos": "v., n.",
+          "ipa": "/həʊp/",
+          "translation": "надеяться; надежда",
+          "context": {
+            "en": "I **hoped** that I was right.",
+            "ru": "Я надеялся, что я был прав."
+          }
+        },
+        {
+          "word": "wash",
+          "pos": "v.",
+          "ipa": "/wɒʃ/",
+          "translation": "мыть",
+          "context": {
+            "en": "She **washed** the floor. / I **washed** my hands.",
+            "ru": "Она вымыла пол. / Я вымыл руки."
+          }
+        },
+        {
+          "word": "forest",
+          "pos": "n.",
+          "ipa": "/ˈfɒrɪst/",
+          "translation": "лес",
+          "context": {
+            "en": "They walked in the **forest**.",
+            "ru": "Они гуляли в лесу."
+          }
+        },
+        {
+          "word": "lock",
+          "pos": "v.",
+          "ipa": "/lɒk/",
+          "translation": "запирать, запереть",
+          "context": {
+            "en": "I **locked** the door.",
+            "ru": "Я запер дверь."
+          }
+        },
+        {
+          "word": "suddenly",
+          "pos": "adv.",
+          "ipa": "/ˈsʌdənli/",
+          "translation": "внезапно, вдруг, неожиданно",
+          "context": {
+            "en": "She cried **suddenly**.",
+            "ru": "Она заплакала внезапно."
+          }
+        },
+        {
+          "word": "depend",
+          "pos": "v.",
+          "ipa": "/dɪˈpend/",
+          "translation": "зависеть",
+          "context": {
+            "en": "Everything **depended** on us.",
+            "ru": "Всё зависело от нас."
+          }
+        },
+        {
+          "word": "support",
+          "pos": "v., n.",
+          "ipa": "/səˈpɔːt/",
+          "translation": "поддерживать; поддержка",
+          "context": {
+            "en": "My friends **supported** me.",
+            "ru": "Мои друзья поддерживали меня."
+          }
+        },
+        {
+          "word": "laugh",
+          "pos": "v.",
+          "ipa": "/lɑːf/",
+          "translation": "смеяться",
+          "context": {
+            "en": "These boys often **laughed** at her.",
+            "ru": "Эти мальчики часто смеялись над ней."
+          }
+        },
+        {
+          "word": "animal",
+          "pos": "n.",
+          "ipa": "/ˈænɪml/",
+          "translation": "животное",
+          "context": {
+            "en": "They didn't want to kill this **animal**.",
+            "ru": "Они не хотели убивать это животное."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "play + вид спорта без предлога vs wait for / depend on / laugh at / graduate from",
+          "explanation": "После **play** при названии игры/вида спорта (*play football*) предлог не ставится; а глаголы **wait for**, **depend on**, **laugh at** и **graduate from** требуют строго определённого предлога.",
+          "wrong": "They played **in** football. / It depended **from** me.",
+          "right": "They **played football**. / It **depended on** me."
+        },
+        {
+          "title": "could / couldn't + V1 в значении «мог / не мог»",
+          "explanation": "После модального глагола **couldn't** смысловой глагол ставится напрямую без **to**.",
+          "wrong": "I couldn't **to remember** it.",
+          "right": "I **couldn't remember** it."
+        },
+        {
+          "title": "Определённый артикль the в wash the floor, lock the door, walk in the park / forest",
+          "explanation": "В устойчивых выражениях урока **wash the floor**, **lock the door**, **walk in the park**, **walk in the forest** и **in the end** используется определённый артикль **the**.",
+          "examples": [
+            {
+              "en": "She **washed the floor**. / I **locked the door**.",
+              "ru": "Она вымыла пол. / Я запер дверь."
+            }
+          ]
+        },
+        {
+          "title": "Страдательный залог в прошедшем времени: he was killed",
+          "explanation": "В выражении «он был убит» используется форма **was + V3** (*he was killed*).",
+          "examples": [
+            {
+              "en": "He **was killed**.",
+              "ru": "Он был убит."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "wait for him / wait for her / wait for it",
+          "translation": "ждать его / ждать её / ждать этого",
+          "example": {
+            "en": "I **waited for** it. / I **waited for** him.",
+            "ru": "Я подождал этого. / Я подождал его."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "walk in the park / walk in the forest",
+          "translation": "гулять в парке / гулять в лесу",
+          "example": {
+            "en": "We often **walked in the park**.",
+            "ru": "Мы часто гуляли в парке."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "graduate from university",
+          "translation": "окончить университет",
+          "example": {
+            "en": "He **graduated from university** two years ago.",
+            "ru": "Он окончил университет 2 года назад."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "depend on + sb / sth",
+          "translation": "зависеть от кого-то / чего-то",
+          "example": {
+            "en": "It **depended on** me. / Everything **depended on** us.",
+            "ru": "Это зависело от меня. / Всё зависело от нас."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "laugh at + sb",
+          "translation": "смеяться над кем-то",
+          "example": {
+            "en": "These boys often **laughed at** her.",
+            "ru": "Эти мальчики часто смеялись над ней."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "30 minutes ago / two years ago",
+          "translation": "30 минут назад / 2 года назад",
+          "example": {
+            "en": "This game started **30 minutes ago**.",
+            "ru": "Эта игра началась 30 минут назад."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in the end / that time",
+          "translation": "в конце / в тот раз",
+          "example": {
+            "en": "They kissed **in the end**. / I preferred to stay at home **that time**.",
+            "ru": "Они поцеловались в конце. / Я предпочёл остаться дома в тот раз."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "wash the floor / wash my hands",
+          "translation": "вымыть пол / вымыть руки",
+          "example": {
+            "en": "I **washed my hands**.",
+            "ru": "Я вымыл руки."
+          }
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "number": 36,
+      "title": "Past Simple: практика с 85 важными правильными глаголами (часть 3)",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "правильные глаголы",
+        "предлоги",
+        "инфинитив",
+        "love + V-ing",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает отработку прошедшего времени Past Simple на примере важных правильных глаголов (love, use, close, die, finish, celebrate, agree, open, hate, stop, study, pass, like, download, continue, last, compare, need, believe, help, happen, motivate, return, recommend, order, achieve, try, jump, correct). Разбираются конструкция love + V-ing, инфинитив to + V1 после agree / decide / need / want / try, управление с предлогами (agree with, happen to, near, in) и устойчивые выражения.",
+      "rules": [
+        {
+          "title": "Конструкция love + V-ing (любить что-то делать)",
+          "note": "После глагола **love** (в том числе в прошедшем времени **loved**) при указании действия используется глагол с окончанием **-ing**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Subject + loved + V-ing",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "loved",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "V-ing",
+                      "role": "verb",
+                      "hint": "например, dancing"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "She **loved dancing**.",
+                      "ru": "Она любила танцевать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Правильные глаголы в Past Simple: утверждение, отрицание и вопрос",
+          "note": "В утверждении к правильному глаголу добавляется **-ed** (в *studied* и *tried* буква **y** меняется на **i**), а в отрицании и вопросе с **didn't / did** используется начальная форма глагола **V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Утверждение (V1 + -ed)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 + -ed",
+                      "role": "verb",
+                      "hint": "например, used, closed, finished, studied, stopped"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I often **used** this service. / I **closed** the door.",
+                      "ru": "Я часто пользовался этой услугой. / Я закрыл дверь."
+                    },
+                    {
+                      "en": "She **finished** work very early. / I **passed** this exam.",
+                      "ru": "Она закончила работу очень рано. / Я сдал этот экзамен."
+                    },
+                    {
+                      "en": "I **studied** a lot. / The meeting **lasted** two hours.",
+                      "ru": "Я много учился. / Встреча длилась 2 часа."
+                    },
+                    {
+                      "en": "He **jumped** so high. / I **corrected** everything.",
+                      "ru": "Он прыгнул так высоко. / Я всё исправил."
+                    }
+                  ]
+                },
+                {
+                  "label": "Отрицание и вопрос (didn't + V1 / вопр. слово + did + subj + V1)",
+                  "parts": [
+                    {
+                      "text": "Вопр. слово",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "Subject / did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "didn't / subj",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "начальная форма без -ed"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **didn't celebrate** this holiday. / **Did you close** the window?",
+                      "ru": "Я не отмечал этот праздник. / Ты закрыл окно?"
+                    },
+                    {
+                      "en": "**What did you like** more? / **How long did** one English lesson **last**?",
+                      "ru": "Что тебе понравилось больше? / Как долго длился один урок английского?"
+                    },
+                    {
+                      "en": "**What did you order** in this restaurant?",
+                      "ru": "Что ты заказал в этом ресторане?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 после agree, decide, need, want и try",
+          "note": "После глаголов **agree**, **decide**, **need**, **want** и **try** (в том числе в прошедшем времени) перед следующим глаголом действия ставится частица **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "agreed / decided / needed / wanted / tried + to + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "agreed / decided / needed / wanted / tried",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "например, to help you, to continue, to do it, to achieve, to find a job"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did he agree to help** you? / I **decided to continue**.",
+                      "ru": "Он согласился помочь тебе? / Я решил продолжить."
+                    },
+                    {
+                      "en": "I **needed to do** it urgently. / I **needed to do** it immediately.",
+                      "ru": "Мне нужно было сделать это срочно. / Мне нужно было сделать это немедленно."
+                    },
+                    {
+                      "en": "I **wanted to achieve** this aim.",
+                      "ru": "Я хотел достичь этой цели."
+                    },
+                    {
+                      "en": "I **tried to understand** it. / He **tried to find a job**.",
+                      "ru": "Я пытался понять это. / Он пытался найти работу."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "die",
+          "pos": "v.",
+          "ipa": "/daɪ/",
+          "translation": "умирать",
+          "context": {
+            "en": "He **died** suddenly. / She **died** last year.",
+            "ru": "Он умер неожиданно. / Она умерла в прошлом году."
+          }
+        },
+        {
+          "word": "celebrate",
+          "pos": "v.",
+          "ipa": "/ˈselɪbreɪt/",
+          "translation": "праздновать, отмечать",
+          "context": {
+            "en": "I **celebrated** my birthday with my friends.",
+            "ru": "Я праздновал свой день рождения со своими друзьями."
+          }
+        },
+        {
+          "word": "holiday",
+          "pos": "n.",
+          "ipa": "/ˈhɒlɪdeɪ/",
+          "translation": "праздник",
+          "context": {
+            "en": "I didn't celebrate this **holiday**.",
+            "ru": "Я не отмечал этот праздник."
+          }
+        },
+        {
+          "word": "pass",
+          "pos": "v.",
+          "ipa": "/pɑːs/",
+          "translation": "сдать (экзамен, тест)",
+          "context": {
+            "en": "I **passed** this exam. / I **passed** that test.",
+            "ru": "Я сдал этот экзамен. / Я сдал тот тест."
+          }
+        },
+        {
+          "word": "last",
+          "pos": "v.",
+          "ipa": "/lɑːst/",
+          "translation": "длиться, продолжаться",
+          "context": {
+            "en": "The meeting **lasted** two hours.",
+            "ru": "Встреча длилась 2 часа."
+          }
+        },
+        {
+          "word": "recommend",
+          "pos": "v.",
+          "ipa": "/ˌrekəˈmend/",
+          "translation": "рекомендовать",
+          "context": {
+            "en": "My friends **recommended** this course.",
+            "ru": "Мои друзья рекомендовали этот курс."
+          }
+        },
+        {
+          "word": "achieve",
+          "pos": "v.",
+          "ipa": "/əˈtʃiːv/",
+          "translation": "достигать",
+          "context": {
+            "en": "I **achieved** my aim.",
+            "ru": "Я достиг своей цели."
+          }
+        },
+        {
+          "word": "aim",
+          "pos": "n.",
+          "ipa": "/eɪm/",
+          "translation": "цель",
+          "context": {
+            "en": "I wanted to achieve this **aim**.",
+            "ru": "Я хотел достичь этой цели."
+          }
+        },
+        {
+          "word": "jump",
+          "pos": "v.",
+          "ipa": "/dʒʌmp/",
+          "translation": "прыгать",
+          "context": {
+            "en": "He **jumped** very high.",
+            "ru": "Он прыгнул очень высоко."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "use the Internet, close/open the door/window — с артиклем the",
+          "explanation": "В устойчивых выражениях урока **use the Internet**, **close the door**, **close the window**, **open the door**, **open the window** и **the meeting** ставится определённый артикль **the** (перед *Internet* читается как /ðiː/).",
+          "examples": [
+            {
+              "en": "I often **used the Internet** when I lived there.",
+              "ru": "Я часто пользовался интернетом, когда жил там."
+            }
+          ]
+        },
+        {
+          "title": "Обязательные предлоги: agree with it, happen to me/us",
+          "explanation": "В значении «согласиться с этим» используется **agree with it**, а «случиться с кем-то» — **happen to** (*happen to me*, *happen to us*).",
+          "wrong": "It happened **with** me yesterday.",
+          "right": "It **happened to** me yesterday."
+        },
+        {
+          "title": "high как прилагательное и наречие («высокий / высоко»)",
+          "explanation": "Слово **high** не меняет форму: оно переводится и как «высокий», и как «высоко» (*so high*, *very high*).",
+          "examples": [
+            {
+              "en": "He jumped **so high**. / He jumped **very high**.",
+              "ru": "Он прыгнул так высоко. / Он прыгнул очень высоко."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "agree with it",
+          "translation": "согласиться с этим",
+          "example": {
+            "en": "I **agreed with it**.",
+            "ru": "Я согласился с этим."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "happen to me / happen to us",
+          "translation": "случиться со мной / случиться с нами",
+          "example": {
+            "en": "It **happened to me** yesterday.",
+            "ru": "Это случилось со мной вчера."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "near this place / near that window",
+          "translation": "около этого места / рядом с тем окном",
+          "example": {
+            "en": "I stopped **near that window**.",
+            "ru": "Я остановился около того окна."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "at the same time",
+          "translation": "одновременно",
+          "example": {
+            "en": "I worked and studied **at the same time**.",
+            "ru": "Я работал и учился одновременно."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "each other",
+          "translation": "друг друга",
+          "example": {
+            "en": "We always **helped each other**.",
+            "ru": "Мы всегда помогали друг другу."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "later than usual",
+          "translation": "позже, чем обычно",
+          "example": {
+            "en": "I came back home **later than usual**.",
+            "ru": "Я вернулся домой позже, чем обычно."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "this kind of things",
+          "translation": "такого рода вещи",
+          "example": {
+            "en": "I hated **this kind of things**.",
+            "ru": "Я ненавидел такого рода вещи."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "find a job",
+          "translation": "найти работу",
+          "example": {
+            "en": "He tried to **find a job**.",
+            "ru": "Он пытался найти работу."
+          }
+        }
+      ]
+    },
+    {
+      "id": "037",
+      "number": 37,
+      "title": "Past Simple: 60 важных неправильных глаголов (часть 1)",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "неправильные глаголы",
+        "вторая форма",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок начинает отработку 60 самых нужных неправильных глаголов в Past Simple (get, feel, give, sit, drive, spend, forget, break, cut, show, ride, sing, say, sleep, read, eat, do, run, keep, fly). Разбираются их три формы, использование второй формы в утверждениях, наречия образа действия, устойчивые выражения и предлоги.",
+      "rules": [
+        {
+          "title": "Неправильные глаголы в Past Simple: вторая форма (V2)",
+          "note": "Для образования утвердительных предложений в **Past Simple** с неправильными глаголами используется **вторая форма глагола (V2)**. Третью форму полезно запоминать сразу для будущих тем.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Подлежащее + V2 + дополнение",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2",
+                      "role": "verb",
+                      "hint": "got, felt, gave, sat, drove, spent, forgot, broke, cut, showed, rode, sang, said, slept, read, ate, did, ran, kept, flew"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **got** a letter from them. / She **felt** so happy.",
+                      "ru": "Я получил письмо от них. / Она чувствовала себя такой счастливой."
+                    },
+                    {
+                      "en": "He **gave** me this thing. / I **sat** on a chair.",
+                      "ru": "Он дал мне эту вещь. / Я сел на стул."
+                    },
+                    {
+                      "en": "He **drove** very fast. / I **spent** so much money on it.",
+                      "ru": "Он водил очень быстро. / Я потратил так много денег на это."
+                    },
+                    {
+                      "en": "He **broke** his pen. / His car **broke down**.",
+                      "ru": "Он сломал свою ручку. / Его машина сломалась."
+                    },
+                    {
+                      "en": "She **cut** this cake. / He **showed** me this thing.",
+                      "ru": "Она разрезала этот торт. / Он показал мне эту вещь."
+                    },
+                    {
+                      "en": "I **rode** a bike yesterday. / He **sang** his favorite song.",
+                      "ru": "Я катался на велосипеде вчера. / Он спел свою любимую песню."
+                    },
+                    {
+                      "en": "I **slept** too little. / I **read** that article.",
+                      "ru": "Я спал слишком мало. / Я прочитал ту статью."
+                    },
+                    {
+                      "en": "He **ate** this pizza. / He **ran** very fast.",
+                      "ru": "Он съел эту пиццу. / Он побежал очень быстро."
+                    },
+                    {
+                      "en": "He **kept** his money in a bank. / They **flew** to the United States.",
+                      "ru": "Он держал свои деньги в банке. / Они полетели в Соединённые Штаты."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Наречия образа действия и сравнение good / well",
+          "note": "С обычными глаголами используются наречия (часто с суффиксом **-ly**: *beautifully, loudly, perfectly*, а также *well*), а с глаголом **be** (*was*) употребляется прилагательное (*good, happy, important*).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую часть речи ставим после глагола?",
+              "branches": [
+                {
+                  "label": "После обычного глагола действия",
+                  "badge": "наречие (-ly / well / fast)",
+                  "formula": "V2 + (very / so) + наречие",
+                  "example": {
+                    "en": "She sang **so beautifully**. / You did it **perfectly**.",
+                    "ru": "Она пела так красиво. / Ты сделал это идеально."
+                  }
+                },
+                {
+                  "label": "После глагола состояния (was / felt)",
+                  "badge": "прилагательное",
+                  "formula": "was / felt + (very / so) + прилагательное",
+                  "example": {
+                    "en": "I said that it was **very good**. / He felt **really happy**.",
+                    "ru": "Я сказал, что это было очень хорошо. / Он чувствовал себя действительно счастливым."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Придаточные предложения с said that и инфинитив forgot how to",
+          "note": "В косвенной речи после **I said that** сохраняется согласование в прошедшем времени, а конструкция «забыл, как это сделать» строится как **forgot how to + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I said that + предложение",
+                  "parts": [
+                    {
+                      "text": "I said",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "подлежащее + was / liked",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I said that** it was very important.",
+                      "ru": "Я сказал, что это было очень важно."
+                    },
+                    {
+                      "en": "**I said that** I liked that idea.",
+                      "ru": "Я сказал, что мне понравилась та идея."
+                    }
+                  ]
+                },
+                {
+                  "label": "forgot + how to + V1",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "forgot",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "how",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "to do it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **forgot how to do it**.",
+                      "ru": "Я забыл, как это сделать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "article",
+          "pos": "n.",
+          "ipa": "/ˈɑːtɪkl/",
+          "translation": "статья; артикль",
+          "context": {
+            "en": "I read that **article**.",
+            "ru": "Я прочитал ту статью."
+          }
+        },
+        {
+          "word": "suddenly",
+          "pos": "adv.",
+          "ipa": "/ˈsʌdənli/",
+          "translation": "вдруг, внезапно, неожиданно",
+          "context": {
+            "en": "This car broke down **suddenly**.",
+            "ru": "Эта машина сломалась вдруг."
+          }
+        },
+        {
+          "word": "sandwich",
+          "pos": "n.",
+          "ipa": "/ˈsænwɪtʃ/",
+          "translation": "бутерброд, сэндвич",
+          "context": {
+            "en": "He ate all the **sandwich**.",
+            "ru": "Он съел весь бутерброд."
+          }
+        },
+        {
+          "word": "secret",
+          "pos": "n.",
+          "ipa": "/ˈsiːkrət/",
+          "translation": "секрет",
+          "context": {
+            "en": "I kept this **secret**.",
+            "ru": "Я сохранил этот секрет."
+          }
+        },
+        {
+          "word": "promise",
+          "pos": "n.",
+          "ipa": "/ˈprɒmɪs/",
+          "translation": "обещание",
+          "context": {
+            "en": "He kept this **promise**.",
+            "ru": "Он сдержал это обещание."
+          }
+        },
+        {
+          "word": "beautifully",
+          "pos": "adv.",
+          "ipa": "/ˈbjuːtɪfli/",
+          "translation": "красиво",
+          "context": {
+            "en": "She sang so **beautifully**.",
+            "ru": "Она пела так красиво."
+          }
+        },
+        {
+          "word": "loudly",
+          "pos": "adv.",
+          "ipa": "/ˈlaʊdli/",
+          "translation": "громко",
+          "context": {
+            "en": "He said it very **loudly**.",
+            "ru": "Он сказал это очень громко."
+          }
+        },
+        {
+          "word": "perfectly",
+          "pos": "adv.",
+          "ipa": "/ˈpɜːfɪktli/",
+          "translation": "идеально",
+          "context": {
+            "en": "You did it **perfectly**.",
+            "ru": "Ты сделал это идеально."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Три формы глаголов урока и особенности произношения (read / red)",
+          "explanation": "Основные цепочки форм: **get — got — got**, **feel — felt — felt**, **give — gave — given**, **sit — sat — sat**, **drive — drove — driven**, **spend — spent — spent**, **forget — forgot — forgotten**, **break — broke — broken**, **cut — cut — cut**, **show — showed — shown**, **ride — rode — ridden**, **sing — sang — sung**, **say — said — said**, **sleep — slept — slept**, **read — read (/red/) — read (/red/)**, **eat — ate — eaten**, **do — did — done**, **run — ran — run**, **keep — kept — kept**, **fly — flew — flown**.",
+          "examples": [
+            {
+              "en": "I **read** (/red/) this book. / She **cut** this cake.",
+              "ru": "Я прочитал эту книгу. / Она разрезала этот торт."
+            }
+          ]
+        },
+        {
+          "title": "Артикль the в all the sandwich и a перед исчисляемыми в ед. числе",
+          "explanation": "В сочетании со словом **all** перед исчисляемым существительным в единственном числе ставится артикль **the** (*all the sandwich*). В выражениях **sit on a chair**, **drive a car**, **ride a horse**, **ride a bike**, **in a bank** и **get a letter** ставится артикль **a**.",
+          "wrong": "He ate all **sandwich**. / I drove **car** yesterday.",
+          "right": "He ate **all the sandwich**. / I drove **a car** yesterday."
+        },
+        {
+          "title": "so much money (неисчисляемое) и too much / too little",
+          "explanation": "Слово **money** в английском неисчисляемое, поэтому используется **so much money** (а не *many*). Также запомните пары **too much** («слишком много») и **too little** («слишком мало»).",
+          "examples": [
+            {
+              "en": "I spent **so much money** on it. / I slept **too little**.",
+              "ru": "Я потратил так много денег на это. / Я спал слишком мало."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "get a letter from them",
+          "translation": "получить письмо от них",
+          "example": {
+            "en": "I **got a letter from** them.",
+            "ru": "Я получил письмо от них."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "sit on a chair",
+          "translation": "сесть на стул",
+          "example": {
+            "en": "I **sat on a chair**.",
+            "ru": "Я сел на стул."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "spend money on + sth",
+          "translation": "тратить деньги на что-то",
+          "example": {
+            "en": "I **spent so much money on** it.",
+            "ru": "Я потратил так много денег на это."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "fly to England / fly to the United States",
+          "translation": "полететь в Англию / полететь в Соединённые Штаты",
+          "example": {
+            "en": "I **flew to England**. / They **flew to the United States**.",
+            "ru": "Я полетел в Англию. / Они полетели в Соединённые Штаты."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "sit down / break down",
+          "translation": "присесть / сломаться (о машине)",
+          "example": {
+            "en": "I **sat down**. / His car **broke down**.",
+            "ru": "Я присел. / Его машина сломалась."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "spend time / do business / keep a promise",
+          "translation": "проводить время / заниматься бизнесом / сдержать обещание",
+          "example": {
+            "en": "We often **spent time** together. / He **kept this promise**.",
+            "ru": "Мы часто проводили время вместе. / Он сдержал это обещание."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the best result",
+          "translation": "лучший результат",
+          "example": {
+            "en": "I showed **the best result**.",
+            "ru": "Я показал лучший результат."
+          }
+        }
+      ]
+    },
+    {
+      "id": "038",
+      "number": 38,
+      "title": "Past Simple: 60 важных неправильных глаголов (часть 2)",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "неправильные глаголы",
+        "вторая форма",
+        "артикли",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает разбор 60 самых нужных неправильных глаголов в Past Simple (go, begin, build, win, take, think, know, cost, find, mean, lose, bring, see, choose, speak, become, wake up, pay, teach, get up). Отрабатываются три формы глаголов, вторая форма в утверждениях, артикли a / the в устойчивых сочетаниях, предлоги и сложные предложения.",
+      "rules": [
+        {
+          "title": "Неправильные глаголы в Past Simple: вторая форма (V2)",
+          "note": "В утвердительных предложениях **Past Simple** с неправильными глаголами используется **вторая форма глагола (V2)**; в некоторых случаях все три формы совпадают (*cost — cost — cost*) или совпадают первая и третья (*become — became — become*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Подлежащее + V2 + дополнение",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2",
+                      "role": "verb",
+                      "hint": "went, began, built, won, took, thought, knew, cost, found, meant, lost, brought, saw, chose, spoke, became, woke up, paid, taught, got up"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **went** to work. / I **went** home after work.",
+                      "ru": "Я пошёл на работу. / Я пошёл домой после работы."
+                    },
+                    {
+                      "en": "The lesson **began**. / The meeting **began** two hours ago.",
+                      "ru": "Урок начался. / Встреча началась 2 часа назад."
+                    },
+                    {
+                      "en": "He **built** a house. / They **built** this hotel.",
+                      "ru": "Он построил дом. / Они построили этот отель."
+                    },
+                    {
+                      "en": "I **won** the game. / They **won** the match.",
+                      "ru": "Я выиграл игру. / Они выиграли матч."
+                    },
+                    {
+                      "en": "I **took** this money. / I **took** it with me.",
+                      "ru": "Я взял эти деньги. / Я взял это с собой."
+                    },
+                    {
+                      "en": "It **cost** 2,000 dollars. / I **found** my keys.",
+                      "ru": "Это стоило 2000 долларов. / Я нашёл свои ключи."
+                    },
+                    {
+                      "en": "He **lost** the game. / They **brought** him a box.",
+                      "ru": "Он проиграл игру. / Они принесли ему коробку."
+                    },
+                    {
+                      "en": "I **chose** the correct answer. / We **spoke** English.",
+                      "ru": "Я выбрал правильный ответ. / Мы говорили по-английски."
+                    },
+                    {
+                      "en": "He **became** a businessman. / The weather **became** much better.",
+                      "ru": "Он стал бизнесменом. / Погода стала намного лучше."
+                    },
+                    {
+                      "en": "I **woke up** at 7 o'clock in the morning. / I **got up** at 8 o'clock in the morning.",
+                      "ru": "Я проснулся в 7 часов утра. / Я встал в 8 часов утра."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Придаточные с thought that и оборот knew what to do",
+          "note": "После **I thought that** сохраняется прошедшее время (**was**), а после **knew** перед инфинитивом с вопросительным словом используется **what to + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I thought that + предложение",
+                  "parts": [
+                    {
+                      "text": "I thought",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "it was + сравнительная степень",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I thought that** it was better.",
+                      "ru": "Я думал, что это было лучше."
+                    }
+                  ]
+                },
+                {
+                  "label": "I knew + what to + V1",
+                  "parts": [
+                    {
+                      "text": "I knew",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "what",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "to do"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **knew what to do**.",
+                      "ru": "Я знал, что делать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Модальный глагол couldn't в Past Simple",
+          "note": "В значении «не мог» используется **couldn't + V1** (без частицы **to**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "couldn't + V1",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "couldn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "find them"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I lost my keys and I **couldn't find** them.",
+                      "ru": "Я потерял свои ключи, и я не мог их найти."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "match",
+          "pos": "n.",
+          "ipa": "/mætʃ/",
+          "translation": "матч",
+          "context": {
+            "en": "They won the **match**.",
+            "ru": "Они выиграли матч."
+          }
+        },
+        {
+          "word": "key",
+          "pos": "n.",
+          "ipa": "/kiː/",
+          "translation": "ключ (мн. ч. keys /kiːz/)",
+          "context": {
+            "en": "I found my **keys**.",
+            "ru": "Я нашёл свои ключи."
+          }
+        },
+        {
+          "word": "mean",
+          "pos": "v.",
+          "ipa": "/miːn/",
+          "translation": "значить, означать",
+          "context": {
+            "en": "It **meant** another thing.",
+            "ru": "Это означало другую вещь."
+          }
+        },
+        {
+          "word": "box",
+          "pos": "n.",
+          "ipa": "/bɒks/",
+          "translation": "коробка",
+          "context": {
+            "en": "They brought him a **box**.",
+            "ru": "Они принесли ему коробку."
+          }
+        },
+        {
+          "word": "businessman",
+          "pos": "n.",
+          "ipa": "/ˈbɪznəsmæn/",
+          "translation": "бизнесмен",
+          "context": {
+            "en": "He became a **businessman**.",
+            "ru": "Он стал бизнесменом."
+          }
+        },
+        {
+          "word": "weather",
+          "pos": "n.",
+          "ipa": "/ˈweðə/",
+          "translation": "погода",
+          "context": {
+            "en": "The **weather** became better.",
+            "ru": "Погода стала лучше."
+          }
+        },
+        {
+          "word": "service",
+          "pos": "n.",
+          "ipa": "/ˈsɜːvɪs/",
+          "translation": "услуга",
+          "context": {
+            "en": "I paid for this **service**.",
+            "ru": "Я заплатил за эту услугу."
+          }
+        },
+        {
+          "word": "teach",
+          "pos": "v.",
+          "ipa": "/tiːtʃ/",
+          "translation": "преподавать, обучать",
+          "context": {
+            "en": "She **taught** us English.",
+            "ru": "Она преподавала нам английский."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Три формы глаголов урока",
+          "explanation": "Цепочки форм: **go — went — gone**, **begin — began — begun**, **build — built — built**, **win — won (/wʌn/) — won**, **take — took — taken**, **think — thought — thought**, **know — knew — known**, **cost — cost — cost**, **find — found — found**, **mean — meant — meant**, **lose — lost — lost**, **bring — brought — brought**, **see — saw — seen**, **choose — chose — chosen**, **speak — spoke — spoken**, **become — became — become**, **wake up — woke up — woken up**, **pay — paid — paid**, **teach — taught — taught**, **get up — got up — got up**.",
+          "examples": [
+            {
+              "en": "It **cost** too much. / He **taught** English very well.",
+              "ru": "Это стоило слишком много. / Он преподавал английский очень хорошо."
+            }
+          ]
+        },
+        {
+          "title": "Артикль a перед профессией и единичным предметом vs the в начале предложения",
+          "explanation": "Перед профессией (*a businessman*) и исчисляемым предметом в ед. числе (*a house*, *a box*) ставится артикль **a**. Определённый артикль **the** используется в **the lesson**, **the meeting**, **the weather**, **the game**, **the match** и **the correct answer**.",
+          "wrong": "He became **businessman**. / **Lesson** began.",
+          "right": "He became **a businessman**. / **The lesson** began."
+        },
+        {
+          "title": "money — единственное число (this money)",
+          "explanation": "Слово **money** («деньги») согласуется в английском как единственное число (**this money**).",
+          "examples": [
+            {
+              "en": "I took **this money**.",
+              "ru": "Я взял эти деньги."
+            }
+          ]
+        },
+        {
+          "title": "wake up («просыпаться») vs get up («вставать»)",
+          "explanation": "Глагол **wake up** означает «проснуться», а **get up** — «встать (с постели)».",
+          "examples": [
+            {
+              "en": "I **woke up** at 7 o'clock in the morning. / I **got up** at 8 o'clock in the morning.",
+              "ru": "Я проснулся в 7 часов утра. / Я встал в 8 часов утра."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "go to work / go home / after work",
+          "translation": "пойти на работу / пойти домой / после работы",
+          "example": {
+            "en": "I **went home after work**.",
+            "ru": "Я пошёл домой после работы."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "with me / with my friend",
+          "translation": "со мной / со своим другом",
+          "example": {
+            "en": "I took it **with me**. / I spoke English **with my friend**.",
+            "ru": "Я взял это с собой. / Я разговаривал на английском со своим другом."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at 7 o'clock in the morning",
+          "translation": "в 7 часов утра",
+          "example": {
+            "en": "I **woke up at 7 o'clock in the morning**.",
+            "ru": "Я проснулся в 7 часов утра."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "pay for + sth",
+          "translation": "платить за что-то",
+          "example": {
+            "en": "I **paid for it**. / I **paid for this service**.",
+            "ru": "Я заплатил за это. / Я заплатил за эту услугу."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "win the game / lose the game / win the match",
+          "translation": "выиграть игру / проиграть игру / выиграть матч",
+          "example": {
+            "en": "I **won the game**. / He **lost the game**.",
+            "ru": "Я выиграл игру. / Он проиграл игру."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the correct answer / the best restaurant",
+          "translation": "правильный ответ / лучший ресторан",
+          "example": {
+            "en": "I chose **the correct answer**.",
+            "ru": "Я выбрал правильный ответ."
+          }
+        }
+      ]
     }
   ]
 }
