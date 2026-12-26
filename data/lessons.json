@@ -15889,6 +15889,1444 @@
           }
         }
       ]
+    },
+    {
+      "id": "039",
+      "number": 39,
+      "title": "Past Simple: 60 важных неправильных глаголов (часть 3)",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "неправильные глаголы",
+        "вторая форма",
+        "was и were",
+        "артикли",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок завершает разбор 60 самых нужных неправильных глаголов в Past Simple (have, be, buy, understand, make, come, drink, hear, swim, meet, write, sell, stand, fall, put, learn, could, leave, tell, send). Отрабатываются три формы глаголов, использование was/were, разница forget / leave, table / desk, правильная и неправильная формы learn, модальный глагол could, инфинитив how to do it и предлоги.",
+      "rules": [
+        {
+          "title": "Неправильные глаголы в Past Simple: вторая форма (V2)",
+          "note": "В утвердительных предложениях **Past Simple** с неправильными глаголами используется **вторая форма (V2)**; у глагола **put** все три формы совпадают (*put — put — put*), а у **learn** есть как неправильная форма (*learnt*, британский вариант), так и правильная (*learned*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Подлежащее + V2 + дополнение",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2",
+                      "role": "verb",
+                      "hint": "had, bought, understood, made, came, drank, heard, swam, met, wrote, sold, stood, fell, put, learnt/learned, left, told, sent"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **had** a question. / I **bought** a ticket.",
+                      "ru": "У меня был вопрос. / Я купил билет."
+                    },
+                    {
+                      "en": "I **understood** it very easily. / I **made** two mistakes.",
+                      "ru": "Я понял это очень легко. / Я сделал две ошибки."
+                    },
+                    {
+                      "en": "I **came** home late yesterday. / I **drank** a cup of tea.",
+                      "ru": "Я пришёл домой поздно вчера. / Я выпил чашку чая."
+                    },
+                    {
+                      "en": "I **heard** this news yesterday. / We **swam** in the sea.",
+                      "ru": "Я услышал эти новости вчера. / Мы плавали в море."
+                    },
+                    {
+                      "en": "I **met** my friends two days ago. / I **wrote** her a message.",
+                      "ru": "Я встретил моих друзей 2 дня назад. / Я написал ей сообщение."
+                    },
+                    {
+                      "en": "He **sold** his car. / He **stood up** and then he **sat down**.",
+                      "ru": "Он продал свою машину. / Он встал и затем сел."
+                    },
+                    {
+                      "en": "The cup **fell** on the floor. / She **put** it on the table.",
+                      "ru": "Чашка упала на пол. / Она положила это на стол."
+                    },
+                    {
+                      "en": "I **learnt** these words very easily. / I **left** my bag at home.",
+                      "ru": "Я выучил эти слова очень легко. / Я забыл (оставил) мою сумку дома."
+                    },
+                    {
+                      "en": "She **sent** us a copy. / I **sent** her a letter.",
+                      "ru": "Она отправила нам копию. / Я отправил ей письмо."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Глагол be в Past Simple: was и were",
+          "note": "Когда глагола действия нет, с **I, he, she, it** используется **was**, а с **we, you, they** — **were**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую форму глагола be выбрать в Past Simple?",
+              "branches": [
+                {
+                  "label": "I / he / she / it",
+                  "badge": "was",
+                  "formula": "I / he / she / it + was + место / прилагательное",
+                  "example": {
+                    "en": "I **was** at work. / She **was** at home. / It **was** very interesting.",
+                    "ru": "Я был на работе. / Она была дома. / Это было очень интересно."
+                  }
+                },
+                {
+                  "label": "we / you / they",
+                  "badge": "were",
+                  "formula": "we / you / they + were + прилагательное",
+                  "example": {
+                    "en": "We **were** busy. / You **were** really right. / They **were** happy.",
+                    "ru": "Мы были заняты. / Ты был реально прав. / Они были счастливы."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Модальный глагол could и оборот told me how to do it",
+          "note": "После прошедшей формы модального глагола **could** («мог / мог бы») смысловой глагол ставится без **to**; после **told me** перед инфинитивом с вопросительным словом используется **how to + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "could + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "could",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to: do it, wait, happen"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **could do** it all day. / I **could wait**.",
+                      "ru": "Я мог делать это весь день. / Я мог подождать."
+                    },
+                    {
+                      "en": "It **could happen**.",
+                      "ru": "Это могло случиться."
+                    }
+                  ]
+                },
+                {
+                  "label": "told me + how to + V1",
+                  "parts": [
+                    {
+                      "text": "He told me",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "how",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "to do it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **told me how to do it**.",
+                      "ru": "Он сказал мне, как это сделать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "ticket",
+          "pos": "n.",
+          "ipa": "/ˈtɪkɪt/",
+          "translation": "билет",
+          "context": {
+            "en": "I bought **a ticket**.",
+            "ru": "Я купил билет."
+          }
+        },
+        {
+          "word": "dress",
+          "pos": "n.",
+          "ipa": "/dres/",
+          "translation": "платье",
+          "context": {
+            "en": "She bought **a dress**.",
+            "ru": "Она купила платье."
+          }
+        },
+        {
+          "word": "easily",
+          "pos": "adv.",
+          "ipa": "/ˈiːzɪli/",
+          "translation": "легко",
+          "context": {
+            "en": "I understood it very **easily**.",
+            "ru": "Я понял это очень легко."
+          }
+        },
+        {
+          "word": "swimming pool",
+          "pos": "n.",
+          "ipa": "/ˈswɪmɪŋ puːl/",
+          "translation": "бассейн",
+          "context": {
+            "en": "I swam in the **swimming pool**.",
+            "ru": "Я плавал в бассейне."
+          }
+        },
+        {
+          "word": "goods",
+          "pos": "n.",
+          "ipa": "/ɡʊdz/",
+          "translation": "товары, товар (мн. ч.)",
+          "context": {
+            "en": "They sold very expensive **goods**.",
+            "ru": "Они продавали очень дорогие товары."
+          }
+        },
+        {
+          "word": "desk",
+          "pos": "n.",
+          "ipa": "/desk/",
+          "translation": "письменный стол",
+          "context": {
+            "en": "I put it on the **desk**.",
+            "ru": "Я положил это на письменный стол."
+          }
+        },
+        {
+          "word": "copy",
+          "pos": "n.",
+          "ipa": "/ˈkɒpi/",
+          "translation": "копия",
+          "context": {
+            "en": "She sent us **a copy**.",
+            "ru": "Она отправила нам копию."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Три формы глаголов урока",
+          "explanation": "Цепочки форм: **have — had — had**, **be — was/were — been**, **buy — bought — bought**, **understand — understood — understood**, **make — made — made**, **come — came — come**, **drink — drank — drunk**, **hear — heard — heard**, **swim — swam — swum**, **meet — met — met**, **write — wrote — written**, **sell — sold — sold**, **stand — stood — stood**, **fall — fell — fallen**, **put — put — put**, **learn — learnt/learned — learnt/learned**, **leave — left — left**, **tell — told — told**, **send — sent — sent**.",
+          "examples": [
+            {
+              "en": "I **learnt** (BrE) / **learned** all these words.",
+              "ru": "Я выучил все эти слова."
+            }
+          ]
+        },
+        {
+          "title": "forget («забыть в голове») vs leave («забыть/оставить вещь»)",
+          "explanation": "Глагол **forget** используется, когда забывают что-то в памяти (*I forgot this name*), а **leave** — когда вещь где-то оставляют (*I left my bag at home*).",
+          "wrong": "I **forgot** my bag at home.",
+          "right": "I **left** my bag at home."
+        },
+        {
+          "title": "goods («товары») vs good («хороший»); news — ед. число",
+          "explanation": "Слово **goods** во множественном числе означает «товары», а **news** («новость / новости») в английском согласуется как единственное число (**this news**).",
+          "examples": [
+            {
+              "en": "I heard **this news** yesterday. / They sold very expensive **goods**.",
+              "ru": "Я услышал эти новости вчера. / Они продавали очень дорогие товары."
+            }
+          ]
+        },
+        {
+          "title": "table («обычный стол») vs desk («письменный стол»)",
+          "explanation": "Обычный стол обозначается словом **table** (*on the table*), а письменный или рабочий стол — словом **desk** (*on the desk*).",
+          "examples": [
+            {
+              "en": "She put it **on the table**. / I put it **on the desk**.",
+              "ru": "Она положила это на стол. / Я положил это на письменный стол."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "at work / at home",
+          "translation": "на работе / дома",
+          "example": {
+            "en": "I was **at work**. / She was **at home**.",
+            "ru": "Я был на работе. / Она была дома."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "come to the party / come home",
+          "translation": "прийти на вечеринку / прийти домой",
+          "example": {
+            "en": "He also **came to the party**.",
+            "ru": "Он тоже пришёл на вечеринку."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the sea / in the swimming pool",
+          "translation": "в море / в бассейне",
+          "example": {
+            "en": "We swam **in the sea**. / I swam **in the swimming pool**.",
+            "ru": "Мы плавали в море. / Я плавал в бассейне."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "near that place / near the window",
+          "translation": "около того места / около окна",
+          "example": {
+            "en": "I stood **near the window**.",
+            "ru": "Я встал около окна."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "on the floor / on the table / on the desk",
+          "translation": "на пол(у) / на стол(е) / на письменный стол",
+          "example": {
+            "en": "The cup fell **on the floor**.",
+            "ru": "Чашка упала на пол."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "a cup of tea / a cup of coffee",
+          "translation": "чашка чая / чашка кофе",
+          "example": {
+            "en": "I drank **a cup of tea**.",
+            "ru": "Я выпил чашку чая."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "make mistakes / make a mistake",
+          "translation": "делать ошибки / сделать ошибку",
+          "example": {
+            "en": "He **made a mistake**.",
+            "ru": "Он сделал ошибку."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "two days ago / all day / leave home",
+          "translation": "два дня назад / весь день / уходить из дома",
+          "example": {
+            "en": "I left home very early. / I could do it **all day**.",
+            "ru": "Я ушёл из дома очень рано. / Я мог делать это весь день."
+          }
+        }
+      ]
+    },
+    {
+      "id": "040",
+      "number": 40,
+      "title": "Past Simple с глаголом to be (was / were): утверждения, артикли и лексика",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "to be",
+        "was и were",
+        "артикли",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок посвящён утвердительным предложениям в простом прошедшем времени Past Simple с глаголом to be в формах was и were. Разбирается выбор формы в зависимости от подлежащего, вводные конструкции I think that / It seems to me that, артикли a / the (и их отсутствие при притяжательном местоимении my), фразы времени суток и усиливающие прилагательные.",
+      "rules": [
+        {
+          "title": "Выбор формы глагола to be в Past Simple: was и were",
+          "note": "У глагола **be** три формы: **be — was/were — been**. Для прошедшего времени **Past Simple** используется **was** (с **I, he, she, it**) или **were** (с **we, you, they**).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую форму глагола to be выбрать в Past Simple?",
+              "branches": [
+                {
+                  "label": "I / he / she / it",
+                  "badge": "was",
+                  "formula": "I / he / she / it + was + прилагательное / место / сущ.",
+                  "example": {
+                    "en": "I **was** very happy. / He **was** very busy. / She **was** very kind. / It **was** so interesting.",
+                    "ru": "Я был очень счастлив. / Он был очень занят. / Она была очень доброй. / Это было так интересно."
+                  }
+                },
+                {
+                  "label": "we / you / they",
+                  "badge": "were",
+                  "formula": "we / you / they + were + прилагательное / место",
+                  "example": {
+                    "en": "We **were** there last week. / You **were** in that place. / They **were** so happy.",
+                    "ru": "Мы были там на прошлой неделе. / Ты был в том месте. / Они были так счастливы."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вводные конструкции с придаточным предложением: I think that / It seems to me that",
+          "note": "После вводных фраз **I think that** («Я думаю, что») и **It seems to me that** («Мне кажется, что») в придаточном предложении сохраняется полный порядок слов с **was** или **were**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вводная фраза + that + подлежащее + was / were",
+                  "parts": [
+                    {
+                      "text": "I think / It seems to me",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "was / were",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I think that** it **was** better.",
+                      "ru": "Я думаю, что это было лучше."
+                    },
+                    {
+                      "en": "**I think that** it **was** really good.",
+                      "ru": "Я думаю, что это было действительно хорошо."
+                    },
+                    {
+                      "en": "**It seems to me that** you **were** right.",
+                      "ru": "Мне кажется, что ты был прав."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Прилагательные и усилители после was",
+          "note": "После формы **was** используется прилагательное (а не наречие). Для усиления значения добавляются **very** или **really**, либо употребляются более выразительные прилагательные (**terrible**, **wonderful**, **great**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "it was + (really / very) + прилагательное",
+                  "parts": [
+                    {
+                      "text": "It",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "was",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "really / very",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "good / bad / terrible / wonderful / great",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **was really bad**. / It **was terrible**. / It **was really terrible**.",
+                      "ru": "Это было действительно плохо. / Это было ужасно. / Это было действительно ужасно."
+                    },
+                    {
+                      "en": "It **was very good**. / It **was wonderful**. / It **was really great**.",
+                      "ru": "Это было очень хорошо. / Это было прекрасно. / Это было реально здорово."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "kind",
+          "pos": "adj.",
+          "ipa": "/kaɪnd/",
+          "translation": "добрый",
+          "context": {
+            "en": "She was very **kind**.",
+            "ru": "Она была очень доброй."
+          }
+        },
+        {
+          "word": "afternoon",
+          "pos": "n.",
+          "ipa": "/ˌɑːftəˈnuːn/",
+          "translation": "день, время после полудня",
+          "context": {
+            "en": "I was at home in the **afternoon**.",
+            "ru": "Я был дома днём."
+          }
+        },
+        {
+          "word": "terrible",
+          "pos": "adj.",
+          "ipa": "/ˈterəbl/",
+          "translation": "ужасный",
+          "context": {
+            "en": "It was really **terrible**.",
+            "ru": "Это было действительно ужасно."
+          }
+        },
+        {
+          "word": "wonderful",
+          "pos": "adj.",
+          "ipa": "/ˈwʌndəfl/",
+          "translation": "прекрасный, чудесный",
+          "context": {
+            "en": "It was really **wonderful**.",
+            "ru": "Это было действительно прекрасно."
+          }
+        },
+        {
+          "word": "great",
+          "pos": "adj.",
+          "ipa": "/ɡreɪt/",
+          "translation": "здорово, отличный, великолепный",
+          "context": {
+            "en": "It was really **great**.",
+            "ru": "Это было реально здорово."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль a / the с существительным vs отсутствие артикля при my",
+          "explanation": "После **it was** перед исчисляемым существительным в ед. числе ставится артикль **a** (*a problem*, *a question*), а перед превосходной степенью — **the** (*the best result*). Если же стоит притяжательное местоимение **my**, артикль не ставится (*my idea*, *my best result*).",
+          "wrong": "It was **problem**. / It was **a** my idea. / It was **the** my best result.",
+          "right": "It was **a problem**. / It was **my idea**. / It was **my best result**."
+        },
+        {
+          "title": "После was / were используется прилагательное good, а не наречие well",
+          "explanation": "С формой глагола **to be** (*was*) употребляется прилагательное (**good**, **bad**, **terrible**, **wonderful**).",
+          "examples": [
+            {
+              "en": "I think that it **was really good**.",
+              "ru": "Я думаю, что это было действительно хорошо."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in the morning / in the afternoon / in the evening",
+          "translation": "утром / днём / вечером",
+          "example": {
+            "en": "He was there **in the morning**. / It was **in the evening**.",
+            "ru": "Он был там утром. / Это было вечером."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at home",
+          "translation": "дома",
+          "example": {
+            "en": "I was **at home** in the afternoon.",
+            "ru": "Я был дома днём."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in that place",
+          "translation": "в том месте",
+          "example": {
+            "en": "You were **in that place**.",
+            "ru": "Ты был в том месте."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "last week",
+          "translation": "на прошлой неделе (без предлога)",
+          "example": {
+            "en": "We were there **last week**.",
+            "ru": "Мы были там на прошлой неделе."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the best result / my best result",
+          "translation": "лучший результат / мой лучший результат",
+          "example": {
+            "en": "It was **the best result**. / It was **my best result**.",
+            "ru": "Это был лучший результат. / Это был мой лучший результат."
+          }
+        }
+      ]
+    },
+    {
+      "id": "041",
+      "number": 41,
+      "title": "Past Simple с глаголом to be в отрицании: wasn't и weren't, приставки и артикли",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "to be",
+        "wasn't и weren't",
+        "отрицание",
+        "приставки",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок посвящён отрицательным предложениям в простом прошедшем времени Past Simple с глаголом to be в кратких формах wasn't и weren't (полные — was not и were not). Разбираются выбор формы по подлежащему, образование антонимов приставками (un-, in-, im-), артикли, предлоги и смешанная практика с утверждениями.",
+      "rules": [
+        {
+          "title": "Отрицание с глаголом to be в Past Simple: wasn't и weren't",
+          "note": "Для отрицания в **Past Simple** при отсутствии глагола действия по умолчанию используются краткие формы **wasn't** (с **I, he, she, it**) и **weren't** (с **we, you, they**). Полные формы — **was not** и **were not**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую отрицательную форму be выбрать в Past Simple?",
+              "branches": [
+                {
+                  "label": "I / he / she / it",
+                  "badge": "wasn't",
+                  "formula": "I / he / she / it + wasn't + прилагательное / сущ. / место",
+                  "example": {
+                    "en": "I **wasn't busy**. / He **wasn't alone**. / She **wasn't in England** last year. / It **wasn't effective**.",
+                    "ru": "Я не был занят. / Он был не один. / Она не была в Англии в прошлом году. / Это не было эффективно."
+                  }
+                },
+                {
+                  "label": "we / you / they",
+                  "badge": "weren't",
+                  "formula": "we / you / they + weren't + прилагательное / место",
+                  "example": {
+                    "en": "We **weren't in that place**. / You **weren't there**. / They **weren't hungry**.",
+                    "ru": "Мы не были в том месте. / Ты не был там. / Они не были голодными."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Отрицательные приставки прилагательных: un-, in-, im-",
+          "note": "Противоположное значение прилагательного можно передать не только через **wasn't**, но и через утверждение с отрицательной приставкой (**unhappy**, **ineffective**, **impossible** — часто звучит более формально).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Как образовать противоположное значение прилагательного?",
+              "branches": [
+                {
+                  "label": "Приставка un-",
+                  "badge": "happy → unhappy",
+                  "formula": "was + unhappy",
+                  "example": {
+                    "en": "He **wasn't happy** / He **was unhappy**.",
+                    "ru": "Он не был счастлив / Он был несчастлив."
+                  }
+                },
+                {
+                  "label": "Приставка in-",
+                  "badge": "effective → ineffective",
+                  "formula": "was + ineffective",
+                  "example": {
+                    "en": "It **wasn't effective** / It **was ineffective**.",
+                    "ru": "Это не было эффективно / Это было неэффективно."
+                  }
+                },
+                {
+                  "label": "Приставка im- (перед p / m)",
+                  "badge": "possible → impossible",
+                  "formula": "was + impossible",
+                  "example": {
+                    "en": "It **wasn't possible** / It **was impossible**.",
+                    "ru": "Это не было возможно / Это было невозможно."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения и контраст в Past Simple",
+          "note": "Вводные конструкции **I understood that**, **I think**, **I saw that** сочетаются с придаточными на **wasn't**, а в контрастных высказываниях отрицание противопоставляется утверждению.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Вводная часть + that + wasn't",
+                  "parts": [
+                    {
+                      "text": "I understood / I saw",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "it wasn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I understood that it **wasn't so cheap**.",
+                      "ru": "Я понимал, что это было не так дёшево."
+                    },
+                    {
+                      "en": "I saw that it **wasn't easy**.",
+                      "ru": "Я видел, что это было нелегко."
+                    },
+                    {
+                      "en": "I think that it **wasn't so important**.",
+                      "ru": "Я думаю, что это не было так важно."
+                    }
+                  ]
+                },
+                {
+                  "label": "Контраст: wasn't ... / was ...",
+                  "parts": [
+                    {
+                      "text": "Subject + wasn't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "признак 1",
+                      "role": "object"
+                    },
+                    {
+                      "text": "Subject + was",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "признак 2",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **wasn't at work**; I **was at home**.",
+                      "ru": "Я не был на работе; я был дома."
+                    },
+                    {
+                      "en": "He **wasn't rich**; he **was very poor**.",
+                      "ru": "Он не был богат; он был очень беден."
+                    },
+                    {
+                      "en": "It **wasn't easy**; it **was very difficult**.",
+                      "ru": "Это не было легко; это было очень трудно."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "alone",
+          "pos": "adj., adv.",
+          "ipa": "/əˈləʊn/",
+          "translation": "один, одинокий; в одиночестве",
+          "context": {
+            "en": "He wasn't **alone**.",
+            "ru": "Он был не один."
+          }
+        },
+        {
+          "word": "hungry",
+          "pos": "adj.",
+          "ipa": "/ˈhʌŋɡri/",
+          "translation": "голодный",
+          "context": {
+            "en": "They weren't **hungry**.",
+            "ru": "Они не были голодными."
+          }
+        },
+        {
+          "word": "joke",
+          "pos": "n.",
+          "ipa": "/dʒəʊk/",
+          "translation": "шутка",
+          "context": {
+            "en": "It wasn't **a joke**.",
+            "ru": "Это была не шутка."
+          }
+        },
+        {
+          "word": "cheap",
+          "pos": "adj.",
+          "ipa": "/tʃiːp/",
+          "translation": "дёшевый",
+          "context": {
+            "en": "It wasn't **cheap**.",
+            "ru": "Это не было дёшево."
+          }
+        },
+        {
+          "word": "ineffective",
+          "pos": "adj.",
+          "ipa": "/ˌɪnɪˈfektɪv/",
+          "translation": "неэффективный",
+          "context": {
+            "en": "It was **ineffective**.",
+            "ru": "Это было неэффективно."
+          }
+        },
+        {
+          "word": "impossible",
+          "pos": "adj.",
+          "ipa": "/ɪmˈpɒsəbl/",
+          "translation": "невозможный",
+          "context": {
+            "en": "It was **impossible**.",
+            "ru": "Это было невозможно."
+          }
+        },
+        {
+          "word": "rich",
+          "pos": "adj.",
+          "ipa": "/rɪtʃ/",
+          "translation": "богатый",
+          "context": {
+            "en": "He wasn't **rich**.",
+            "ru": "Он не был богат."
+          }
+        },
+        {
+          "word": "poor",
+          "pos": "adj.",
+          "ipa": "/pɔː/",
+          "translation": "бедный",
+          "context": {
+            "en": "He was very **poor**.",
+            "ru": "Он был очень беден."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль a / the в отрицаниях с wasn't",
+          "explanation": "Перед исчисляемым существительным в ед. числе после **wasn't** ставится артикль **a** (*a mistake*, *a problem*, *a joke*), а перед превосходной степенью — **the** (*the best answer*).",
+          "wrong": "It wasn't **mistake**. / I think it wasn't **best answer**.",
+          "right": "It wasn't **a mistake**. / I think it wasn't **the best answer**."
+        },
+        {
+          "title": "После wasn't / weren't используются прилагательные, а не наречия",
+          "explanation": "С формами **wasn't / weren't** употребляются прилагательные (**cheap**, **easy**, **good**, **important**).",
+          "examples": [
+            {
+              "en": "It **wasn't cheap**. / It **wasn't good**.",
+              "ru": "Это не было дёшево. / Это не было хорошо."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "ready for + sth",
+          "translation": "готов к чему-то",
+          "example": {
+            "en": "I wasn't **ready for it**.",
+            "ru": "Я не был готов к этому."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the box / in the bag / in the park",
+          "translation": "в коробке / в сумке / в парке",
+          "example": {
+            "en": "It wasn't **in the box**. / We weren't **in the park**.",
+            "ru": "Это не было в коробке. / Мы не были в парке."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in England",
+          "translation": "в Англии",
+          "example": {
+            "en": "She wasn't **in England** last year.",
+            "ru": "Она не была в Англии в прошлом году."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "a problem for me",
+          "translation": "проблема для меня",
+          "example": {
+            "en": "It wasn't **a problem for me**.",
+            "ru": "Это не было проблемой для меня."
+          }
+        }
+      ]
+    },
+    {
+      "id": "042",
+      "number": 42,
+      "title": "Past Simple с глаголом to be в вопросах: Was и Were",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "to be",
+        "was и were",
+        "вопросы",
+        "артикли",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок посвящён построению общих вопросов в простом прошедшем времени Past Simple с глаголом to be (was / were вместо вспомогательного глагола did). Разбирается порядок слов для всех местоимений, устойчивые выражения места с предлогом in и артиклем the, уточнение or not в конце вопроса, артикли a / the и употребление прилагательных.",
+      "rules": [
+        {
+          "title": "Общие вопросы с глаголом to be в Past Simple: Was / Were + подлежащее",
+          "note": "Если в вопросе нет обычного глагола действия, вместо **did** на первое место ставится **Was** (для **I, he, she, it**) или **Were** (для **we, you, they**).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую форму глагола be поставить на первое место в вопросе?",
+              "branches": [
+                {
+                  "label": "I / he / she / it",
+                  "badge": "Was",
+                  "formula": "Was + I / he / she / it + место / прилагательное / сущ.?",
+                  "example": {
+                    "en": "**Was he** right? / **Was she** busy? / **Was it** interesting?",
+                    "ru": "Он был прав? / Она была занята? / Это было интересно?"
+                  }
+                },
+                {
+                  "label": "we / you / they",
+                  "badge": "Were",
+                  "formula": "Were + we / you / they + место / прилагательное?",
+                  "example": {
+                    "en": "**Were you** there? / **Were you** at home yesterday? / **Were you** really happy?",
+                    "ru": "Ты был там? / Ты был дома вчера? / Ты был действительно счастлив?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Уточняющие вопросы с or not в конце",
+          "note": "Для передачи значения «…или нет?» в конец общего вопроса добавляется оборот **or not**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Was it + прилагательное + or not?",
+                  "parts": [
+                    {
+                      "text": "Was",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object",
+                      "hint": "interesting, good, right, expensive"
+                    },
+                    {
+                      "text": "or not",
+                      "role": "particle"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Was it interesting or not**?",
+                      "ru": "Это было интересно или нет?"
+                    },
+                    {
+                      "en": "**Was it good or not**?",
+                      "ru": "Это было хорошо или нет?"
+                    },
+                    {
+                      "en": "**Was it right or not**?",
+                      "ru": "Это было правильно или нет?"
+                    },
+                    {
+                      "en": "**Was it expensive or not**?",
+                      "ru": "Это было дорого или нет?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Усиление вопроса с помощью really",
+          "note": "Слово **really** («действительно») ставится перед прилагательным, чтобы усилить смысл вопроса.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Was / Were + подлежащее + really + прилагательное?",
+                  "parts": [
+                    {
+                      "text": "Was / Were",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you / he / it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "object",
+                      "hint": "happy, expensive, important, sure"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Were you really happy**?",
+                      "ru": "Ты был действительно счастлив?"
+                    },
+                    {
+                      "en": "**Was it really expensive**? / **Was it really important**?",
+                      "ru": "Это было действительно дорого? / Это было действительно важно?"
+                    },
+                    {
+                      "en": "**Was he really sure**?",
+                      "ru": "Он был действительно уверен?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "kitchen",
+          "pos": "n.",
+          "ipa": "/ˈkɪtʃɪn/",
+          "translation": "кухня",
+          "context": {
+            "en": "Were you in the **kitchen**?",
+            "ru": "Ты был на кухне?"
+          }
+        },
+        {
+          "word": "garden",
+          "pos": "n.",
+          "ipa": "/ˈɡɑːdn/",
+          "translation": "сад",
+          "context": {
+            "en": "Was he in the **garden**?",
+            "ru": "Он был в саду?"
+          }
+        },
+        {
+          "word": "bathroom",
+          "pos": "n.",
+          "ipa": "/ˈbɑːθruːm/",
+          "translation": "ванная комната",
+          "context": {
+            "en": "Was he in the **bathroom**?",
+            "ru": "Он был в ванной?"
+          }
+        },
+        {
+          "word": "funny",
+          "pos": "adj.",
+          "ipa": "/ˈfʌni/",
+          "translation": "смешной, забавный",
+          "context": {
+            "en": "Was it **funny**?",
+            "ru": "Это было смешно?"
+          }
+        },
+        {
+          "word": "sure",
+          "pos": "adj.",
+          "ipa": "/ʃʊə/",
+          "translation": "уверенный",
+          "context": {
+            "en": "Was he really **sure**?",
+            "ru": "Он был действительно уверен?"
+          }
+        },
+        {
+          "word": "choice",
+          "pos": "n.",
+          "ipa": "/tʃɔɪs/",
+          "translation": "выбор",
+          "context": {
+            "en": "Was it the best **choice**?",
+            "ru": "Это был лучший выбор?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "В вопросах с was / were не используется вспомогательный глагол did",
+          "explanation": "Когда в предложении нет обычного глагола действия, вопрос образуется переносом **was / were** на первое место без **did**.",
+          "wrong": "**Did** you **were** at home yesterday?",
+          "right": "**Were** you at home yesterday?"
+        },
+        {
+          "title": "Артикль a перед единичным существительным vs the перед best",
+          "explanation": "В вопросах **Was it a question?** и **Was it a mistake?** перед исчисляемым существительным в ед. числе ставится артикль **a**. В сочетании с превосходной степенью (**the best choice**, **the best decision**, **the best price**) используется определённый артикль **the**.",
+          "wrong": "Was it **question**? / Was it **best choice**?",
+          "right": "Was it **a question**? / Was it **the best choice**?"
+        },
+        {
+          "title": "Прилагательные после was / were (funny, good, right, effective)",
+          "explanation": "С формами **was / were** в вопросах употребляются прилагательные, даже если на русский язык они переводятся наречиями («смешно», «хорошо», «эффективно»).",
+          "examples": [
+            {
+              "en": "Was it **funny**? / Was it **effective**?",
+              "ru": "Это было смешно? / Это было эффективно?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in the room / in the kitchen / in the garden / in the bathroom",
+          "translation": "в комнате / на кухне / в саду / в ванной",
+          "example": {
+            "en": "Were you **in the room**? / Was she **in the kitchen**?",
+            "ru": "Ты был в комнате? / Она была на кухне?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "at home",
+          "translation": "дома",
+          "example": {
+            "en": "Were you **at home** yesterday?",
+            "ru": "Ты был дома вчера?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "or not",
+          "translation": "или нет",
+          "example": {
+            "en": "Was it interesting **or not**?",
+            "ru": "Это было интересно или нет?"
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the best choice / the best decision / the best price",
+          "translation": "лучший выбор / лучшее решение / лучшая цена",
+          "example": {
+            "en": "Was it **the best decision**?",
+            "ru": "Это было лучшее решение?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "043",
+      "number": 43,
+      "title": "Past Simple с глаголом to be в специальных вопросах: was / were и вопросительные конструкции",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "to be",
+        "was и were",
+        "специальные вопросы",
+        "артикли",
+        "предлоги",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок посвящён построению специальных вопросов в простом прошедшем времени Past Simple с глаголом to be (was / were). Разбираются вопросительные слова Where, When, Why, What, Who и конструкции What time, How much, How long, How + прилагательное, выбор was/were по подлежащему (включая this ticket, that bag, the meeting, the concert) и артикли.",
+      "rules": [
+        {
+          "title": "Общая формула специальных вопросов с to be в Past Simple",
+          "note": "В специальном вопросе на первом месте ставится вопросительное слово или конструкция, затем **was** (для **I, he, she, it**, а также **what** и **who** по умолчанию) или **were** (для **we, you, they**), а затем подлежащее.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую форму be выбрать в специальном вопросе?",
+              "branches": [
+                {
+                  "label": "we / you / they",
+                  "badge": "were",
+                  "formula": "Вопр. слово + were + we / you / they + обстоятельство?",
+                  "example": {
+                    "en": "**Where were you** yesterday? / **When were you** there last time?",
+                    "ru": "Где ты был вчера? / Когда ты был там в последний раз?"
+                  }
+                },
+                {
+                  "label": "I / he / she / it",
+                  "badge": "was",
+                  "formula": "Вопр. слово + was + I / he / she / it + прилагательное / место?",
+                  "example": {
+                    "en": "**Why was he** so sad? / **When was she** at home? / **Why was it** so expensive?",
+                    "ru": "Почему он был такой грустный? / Когда она была дома? / Почему это было так дорого?"
+                  }
+                },
+                {
+                  "label": "What was / Who was",
+                  "badge": "was",
+                  "formula": "What / Who + was + место / прилагательное?",
+                  "example": {
+                    "en": "**What was** there? / **What was** in the box? / **Who was** at the party?",
+                    "ru": "Что было там? / Что было в коробке? / Кто был на вечеринке?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросительные конструкции с to be: What time, How much, How long",
+          "note": "В вопросах с конструкциями **What time**, **How much** и **How long** форма **was / were** согласуется с подлежащим (в том числе с указательными местоимениями *this ticket, that bag* и существительными *the meeting, the concert*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Конструкция + was / were + подлежащее",
+                  "parts": [
+                    {
+                      "text": "What time / How much / How long",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "was / were",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "подлежащее",
+                      "role": "subject",
+                      "hint": "you, it, this ticket, that bag, the meeting, the concert"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**What time were you** there? / **What time was it**?",
+                      "ru": "В какое время ты был там? / Во сколько это было?"
+                    },
+                    {
+                      "en": "**How much was it**? / **How much was this ticket**? / **How much was that bag**?",
+                      "ru": "Сколько это стоило? / Сколько стоил этот билет? / Сколько стоила та сумка?"
+                    },
+                    {
+                      "en": "**How long was it**? / **How long was the meeting**? / **How long was the concert**?",
+                      "ru": "Как долго это было? / Как долго была встреча? / Как долго был концерт?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкция How + прилагательное («насколько…»)",
+          "note": "Чтобы спросить «насколько…», используется связка **How + прилагательное** (без наречия *-ly*), за которой следуют **was / were** и подлежащее.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "How + прилагательное + was / were + подлежащее?",
+                  "parts": [
+                    {
+                      "text": "How",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "прилагательное",
+                      "role": "modifier",
+                      "hint": "interesting, difficult, good, effective"
+                    },
+                    {
+                      "text": "was / were",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**How interesting was it**? / **How difficult was it**?",
+                      "ru": "Насколько это было интересно? / Насколько это было сложно?"
+                    },
+                    {
+                      "en": "**How good was it**? / **How effective was it**?",
+                      "ru": "Насколько хорошо это было? / Насколько эффективно это было?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "sad",
+          "pos": "adj.",
+          "ipa": "/sæd/",
+          "translation": "грустный",
+          "context": {
+            "en": "Why was he so **sad**?",
+            "ru": "Почему он был такой грустный?"
+          }
+        },
+        {
+          "word": "concert",
+          "pos": "n.",
+          "ipa": "/ˈkɒnsət/",
+          "translation": "концерт",
+          "context": {
+            "en": "How long was the **concert**?",
+            "ru": "Как долго был концерт?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Согласование How much was с существительными в ед. числе (this ticket, that bag)",
+          "explanation": "В вопросах о цене с формой **to be** (*How much was this ticket?*, *How much was that bag?*) используется **was**, так как существительные в единственном числе соотносятся с местоимением **it**.",
+          "examples": [
+            {
+              "en": "**How much was this ticket**? / **How much was that bag**?",
+              "ru": "Сколько стоил этот билет? / Сколько стоила та сумка?"
+            }
+          ]
+        },
+        {
+          "title": "Определённый артикль the в the meeting и the concert",
+          "explanation": "Перед конкретными исчисляемыми существительными в единственном числе в вопросах **How long was the meeting?** и **How long was the concert?** ставится артикль **the**.",
+          "wrong": "How long was **meeting**? / How long was **concert**?",
+          "right": "How long was **the meeting**? / How long was **the concert**?"
+        },
+        {
+          "title": "Прилагательное effective в конструкции How effective was it?",
+          "explanation": "С формой глагола **to be** в вопросе **How effective was it?** употребляется прилагательное **effective**.",
+          "examples": [
+            {
+              "en": "**How effective was it**?",
+              "ru": "Насколько эффективно это было?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "in the box / at the party",
+          "translation": "в коробке / на вечеринке",
+          "example": {
+            "en": "What was **in the box**? / Who was **at the party**?",
+            "ru": "Что было в коробке? / Кто был на вечеринке?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the city / at home",
+          "translation": "в городе / дома",
+          "example": {
+            "en": "When were you **in the city** last time? / When was she **at home**?",
+            "ru": "Когда ты был в этом городе в последний раз? / Когда она была дома?"
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "last time",
+          "translation": "в последний раз",
+          "example": {
+            "en": "When were you there **last time**?",
+            "ru": "Когда ты был там в последний раз?"
+          }
+        }
+      ]
     }
   ]
 }
