@@ -17327,6 +17327,844 @@
           }
         }
       ]
+    },
+    {
+      "id": "044",
+      "number": 44,
+      "title": "Past Simple: разграничение обычных глаголов и форм глагола to be (was / were)",
+      "topic": "Грамматика: Past Simple",
+      "tags": [
+        "past simple",
+        "to be",
+        "was и were",
+        "did и didn't",
+        "прилагательные",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок обобщает и противопоставляет построение утверждений, отрицаний и вопросов в Past Simple для обычных глаголов действия (V2 / didn't + V1 / Did + subj + V1) и глагола to be (was / were / wasn't / weren't). Разбираются случаи расхождения с русским языком (agree как глагол; tired и afraid как прилагательные), артикли a / the и сложные предложения.",
+      "rules": [
+        {
+          "title": "Обычный глагол vs форма to be в Past Simple",
+          "note": "Выбор вспомогательных средств в **Past Simple** зависит от того, есть ли в предложении глагол действия: в утверждении в обоих случаях ставится прошедшая форма (**V2/-ed** или **was/were**), а в отрицании и вопросе при глаголе действия используются **didn't / did + V1**, при **to be** — **wasn't/weren't** и **Was/Were**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какой тип сказуемого в Past Simple?",
+              "branches": [
+                {
+                  "label": "Утверждение (оба случая)",
+                  "badge": "V2/-ed или was/were",
+                  "formula": "Subject + V2/-ed / was / were",
+                  "example": {
+                    "en": "It **seemed** impossible. / It **was** impossible. / I **went** there. / I **was** there.",
+                    "ru": "Это казалось невозможным. / Это было невозможно. / Я ходил туда. / Я был там."
+                  }
+                },
+                {
+                  "label": "Отрицание",
+                  "badge": "didn't + V1 / wasn't / weren't",
+                  "formula": "didn't + V1 | wasn't / weren't + прил./сущ.",
+                  "example": {
+                    "en": "It **didn't interest** me. / It **wasn't interesting** for me. / It **didn't seem** so effective.",
+                    "ru": "Это не интересовало меня. / Это не было интересным для меня. / Это не казалось таким эффективным."
+                  }
+                },
+                {
+                  "label": "Вопрос",
+                  "badge": "Did + V1 / Was/Were",
+                  "formula": "Did + subj + V1? | Was/Were + subj?",
+                  "example": {
+                    "en": "**Did you go** there? / **Were you** there yesterday? / **When did it happen**? / **When were you** there?",
+                    "ru": "Ты ходил туда? / Ты был там вчера? / Когда это случилось? / Когда ты был там?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Глагол agree vs прилагательные tired и afraid",
+          "note": "Слово **agree** в английском — глагол (вопросы и отрицания строятся через **did / didn't**), а **tired** и **afraid** — прилагательные (употребляются с формами **to be**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "agree (глагол) → Did + subj + agree (+ to + V1)",
+                  "parts": [
+                    {
+                      "text": "Did",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "he",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "agree",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to do it",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Did he agree**? / **Did he agree to do** it?",
+                      "ru": "Он был согласен? / Он был согласен сделать это?"
+                    }
+                  ]
+                },
+                {
+                  "label": "tired / afraid (прилагательные) → Was/Were + subj + adj.",
+                  "parts": [
+                    {
+                      "text": "Were / Was",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you / he",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "tired / afraid of it",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Were you tired** yesterday? / **Was he afraid of** it?",
+                      "ru": "Ты устал вчера? / Он боялся этого?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сложные предложения и конструкции the right / the best + существительное",
+          "note": "После **knew that** и **said that** сохраняется прошедшее время, а для выделения правильного или лучшего варианта используются **the right** и **the best** перед существительным.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "knew / said that + it was + the right / best + сущ.",
+                  "parts": [
+                    {
+                      "text": "I knew / They said",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "it was",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "the right / best + сущ.",
+                      "role": "result"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **knew that** it was **the right decision**.",
+                      "ru": "Я знал, что это было правильное решение."
+                    },
+                    {
+                      "en": "They **said that** it was **the best price**.",
+                      "ru": "Они сказали, что это была лучшая цена."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "effective",
+          "pos": "adj.",
+          "ipa": "/ɪˈfektɪv/",
+          "translation": "эффективный",
+          "context": {
+            "en": "It didn't seem so **effective**.",
+            "ru": "Это не казалось таким эффективным."
+          }
+        },
+        {
+          "word": "tired",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪəd/",
+          "translation": "уставший",
+          "context": {
+            "en": "Were you **tired** yesterday?",
+            "ru": "Ты устал вчера?"
+          }
+        },
+        {
+          "word": "afraid",
+          "pos": "adj.",
+          "ipa": "/əˈfreɪd/",
+          "translation": "испуганный, боящийся",
+          "context": {
+            "en": "Was he **afraid** of it?",
+            "ru": "Он боялся этого?"
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "agree — глагол (с did), а tired / afraid — прилагательные (с was / were)",
+          "explanation": "Несмотря на перевод «был согласен», «устал» и «боялся», в английском **agree** требует **did**, а **tired** и **afraid** сочетаются с **was / were**.",
+          "wrong": "**Was** he agree? / **Did** you tired yesterday?",
+          "right": "**Did** he agree? / **Were** you tired yesterday?"
+        },
+        {
+          "title": "Артикль a в отрицании с problem и the в the right / the best",
+          "explanation": "В выражениях **a problem** ставится неопределённый артикль **a**, а перед **right** и **best** в значении «правильный / лучший» — **the** (*the right decision*, *the right choice*, *the best price*).",
+          "examples": [
+            {
+              "en": "It didn't seem **a problem**. / **Was it the right choice**?",
+              "ru": "Это не казалось проблемой. / Это был правильный выбор?"
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "afraid of it",
+          "translation": "бояться этого",
+          "example": {
+            "en": "Was he **afraid of it**?",
+            "ru": "Он боялся этого?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "interesting for me / a problem for me",
+          "translation": "интересным для меня / проблемой для меня",
+          "example": {
+            "en": "It wasn't **a problem for me**.",
+            "ru": "Это не было проблемой для меня."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "the right decision / the right choice / the best price",
+          "translation": "правильное решение / правильный выбор / лучшая цена",
+          "example": {
+            "en": "They said that it was **the best price**.",
+            "ru": "Они сказали, что это была лучшая цена."
+          }
+        }
+      ]
+    },
+    {
+      "id": "045",
+      "number": 45,
+      "title": "150 важных глаголов в основных временах (часть 1): Present, Past и Future Simple",
+      "topic": "Практика: времена и глаголы",
+      "tags": [
+        "present simple",
+        "past simple",
+        "future simple",
+        "неправильные глаголы",
+        "инфинитив",
+        "like + V-ing / to V1",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок начинает практику 150 самых важных глаголов английского языка в пройденных временах (Present Simple, Past Simple, Future Simple). Отрабатываются формы правильных и неправильных глаголов, конструкции want to, try to, I'll try to, like + V-ing / to + V1, Let's + V1, forgot to + V1, согласование с предлогами и артиклями.",
+      "rules": [
+        {
+          "title": "Смешанные времена и формы глаголов (Present, Past, Future Simple)",
+          "note": "В живой речи времена чередуются: **Present Simple** описывает привычки и предпочтения (**prefers**, **agree**, **listens to**, **produce**), **Past Simple** — прошедшие события (**flew**, **made**, **left**, **woke up**, **found**, **felt**, **started / began**, **paid**, **meant**), а **I'll try to** выражает намерение в будущем.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Present Simple (факты и привычки)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1 / V-s",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **seems** so strange. / She **prefers** coffee.",
+                      "ru": "Это кажется так странно. / Она предпочитает кофе."
+                    },
+                    {
+                      "en": "**Do you agree**? / She often **listens to** music.",
+                      "ru": "Ты согласен? / Она часто слушает музыку."
+                    },
+                    {
+                      "en": "**What do you mean**?",
+                      "ru": "Что ты имеешь в виду?"
+                    }
+                  ]
+                },
+                {
+                  "label": "Past Simple и Future намерение (I'll try to)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2 / V-ed / 'll try to",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение / обстоятельство",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **flew** to England three days ago. / She **made** a mistake.",
+                      "ru": "Он полетел в Англию 3 дня назад. / Она сделала ошибку."
+                    },
+                    {
+                      "en": "I**'ll try to achieve** this aim.",
+                      "ru": "Я постараюсь достичь этой цели."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конструкции с инфинитивом и герундием: want to, try to, forgot to, like + V-ing / to + V1",
+          "note": "После **want**, **try** и **forget** используется **to + V1**; после **like** в значении «нравится делать что-то» возможны оба варианта — **V-ing** (по умолчанию) и **to + V1**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую форму глагола выбрать после основного глагола?",
+              "branches": [
+                {
+                  "label": "want / try / forget + to + V1",
+                  "badge": "to + V1",
+                  "formula": "wants / try / forgot + to + V1",
+                  "example": {
+                    "en": "She **wants to study** in another country. / I **forgot to lock** the door.",
+                    "ru": "Она хочет учиться в другой стране. / Я забыл запереть дверь."
+                  }
+                },
+                {
+                  "label": "like + V-ing (основной вариант)",
+                  "badge": "V-ing",
+                  "formula": "I like + V-ing",
+                  "example": {
+                    "en": "I **like doing** it. / I **like walking** in the park.",
+                    "ru": "Мне нравится делать это. / Мне нравится гулять в парке."
+                  }
+                },
+                {
+                  "label": "like + to + V1 (допустимый вариант)",
+                  "badge": "to + V1",
+                  "formula": "I like + to + V1",
+                  "example": {
+                    "en": "I **like to do** it. / I **like to walk** in the park.",
+                    "ru": "Мне нравится делать это. / Мне нравится гулять в парке."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Побуждение к действию: Let's + V1",
+          "note": "Сокращение **Let's** (*let us*) + начальная форма глагола **V1** используется для совместного призыва к действию («Давай / Давайте…»).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Let's + V1",
+                  "parts": [
+                    {
+                      "text": "Let's",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "go, talk about it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Let's go**. / **Let's talk** about it.",
+                      "ru": "Давай пойдём. / Давай поговорим об этом."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "strange",
+          "pos": "adj.",
+          "ipa": "/streɪndʒ/",
+          "translation": "странный",
+          "context": {
+            "en": "It seems so **strange**.",
+            "ru": "Это кажется так странно."
+          }
+        },
+        {
+          "word": "prefer",
+          "pos": "v.",
+          "ipa": "/prɪˈfɜː/",
+          "translation": "предпочитать",
+          "context": {
+            "en": "I **prefer** tea. / She **prefers** coffee.",
+            "ru": "Я предпочитаю чай. / Она предпочитает кофе."
+          }
+        },
+        {
+          "word": "toy",
+          "pos": "n.",
+          "ipa": "/tɔɪ/",
+          "translation": "игрушка",
+          "context": {
+            "en": "They produce **toys**.",
+            "ru": "Они производят игрушки."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Неисчисляемые существительные и множественное число без артикля",
+          "explanation": "Перед неисчисляемыми **tea**, **coffee**, **music** и существительными во множественном числе в общем значении (**toys**) артикль не ставится; **money** согласуется как ед. число (**this money**).",
+          "examples": [
+            {
+              "en": "I **prefer tea**. / They **produce toys**. / I took **this money**.",
+              "ru": "Я предпочитаю чай. / Они производят игрушки. / Я взял эти деньги."
+            }
+          ]
+        },
+        {
+          "title": "agree в Present Simple строится без глагола to be",
+          "explanation": "Глагол **agree** образует вопросы и ответы с **do** (*Do you agree?*, *I agree*), а не с *am/are*.",
+          "wrong": "**Are** you **agree**?",
+          "right": "**Do** you **agree**?"
+        },
+        {
+          "title": "Артикль an перед гласным звуком в an hour ago",
+          "explanation": "В выражении «час назад» используется **an hour ago**, так как слово *hour* начинается с гласного звука /aʊ/.",
+          "examples": [
+            {
+              "en": "This meeting started **an hour ago**.",
+              "ru": "Эта встреча началась час назад."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "fly to England",
+          "translation": "лететь в Англию",
+          "example": {
+            "en": "He **flew to England** three days ago.",
+            "ru": "Он полетел в Англию 3 дня назад."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in another country",
+          "translation": "в другой стране",
+          "example": {
+            "en": "She wants to study **in another country**.",
+            "ru": "Она хочет учиться в другой стране."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "pay for it",
+          "translation": "заплатить за это",
+          "example": {
+            "en": "He **paid for it**.",
+            "ru": "Он заплатил за это."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "at the same time",
+          "translation": "одновременно",
+          "example": {
+            "en": "I try to work and study **at the same time**.",
+            "ru": "Я стараюсь работать и учиться одновременно."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "three days ago / an hour ago",
+          "translation": "три дня назад / час назад",
+          "example": {
+            "en": "This meeting started **an hour ago**.",
+            "ru": "Эта встреча началась час назад."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "this kind of music",
+          "translation": "такого рода музыка",
+          "example": {
+            "en": "I hate **this kind of music**.",
+            "ru": "Я ненавижу такого рода музыку."
+          }
+        }
+      ]
+    },
+    {
+      "id": "046",
+      "number": 46,
+      "title": "150 важных глаголов в основных временах (часть 2): модальные глаголы и конструкции",
+      "topic": "Практика: времена и глаголы",
+      "tags": [
+        "present simple",
+        "past simple",
+        "future simple",
+        "модальные глаголы",
+        "should и must",
+        "can",
+        "like + V-ing / to V1",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает практику 150 самых важных глаголов английского языка в пройденных временах (Present, Past, Future Simple) и модальных конструкциях (should, must, can, Can you…?, I'd like to, Let's, I need to, I decided to). Отрабатываются формы правильных и неправильных глаголов, управление с предлогами (depend on, prepare for, talk about, not far from) и артикли.",
+      "rules": [
+        {
+          "title": "Модальные глаголы и конструкции: should, must, can",
+          "note": "После модальных глаголов **should** («следует»), **must** («должен») и **can** («мочь / уметь») смысловой глагол ставится напрямую в начальной форме **V1** без частицы **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Subject + should / must / can + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "should / must / can",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to: do it, go there, call me"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I think that you **should do** it. / I think that you **should go** there.",
+                      "ru": "Я думаю, что тебе следует сделать это. / Я думаю, что тебе следует пойти туда."
+                    },
+                    {
+                      "en": "I think that I **must do** it.",
+                      "ru": "Я думаю, что я должен сделать это."
+                    },
+                    {
+                      "en": "You **can call** me.",
+                      "ru": "Ты можешь позвонить мне."
+                    }
+                  ]
+                },
+                {
+                  "label": "Вопрос и краткие ответы с Can you + V1?",
+                  "parts": [
+                    {
+                      "text": "Can",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "drive"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Can you drive**? — **Yes, I can.** / **No, I can't.**",
+                      "ru": "Ты умеешь водить? — Да, умею. / Нет, не умею."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1 и герундий V-ing: I'd like to, need to, decided to, like + V-ing / to V1",
+          "note": "После **I'd like** («я бы хотел»), **need** и **decided** ставится **to + V1**; после **like** («нравится делать что-то») возможны как **V-ing**, так и **to + V1**.",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какую конструкцию с глаголом выбрать?",
+              "branches": [
+                {
+                  "label": "I'd like / I need / I decided",
+                  "badge": "to + V1",
+                  "formula": "I'd like / need / decided + to + V1",
+                  "example": {
+                    "en": "**I'd like to visit** different countries and cities. / **I'd like to celebrate** my birthday.",
+                    "ru": "Я бы хотел посетить разные страны и города. / Я бы хотел отпраздновать свой день рождения."
+                  }
+                },
+                {
+                  "label": "I like + V-ing (основной вариант)",
+                  "badge": "V-ing",
+                  "formula": "I like + V-ing",
+                  "example": {
+                    "en": "I **like traveling**.",
+                    "ru": "Мне нравится путешествовать."
+                  }
+                },
+                {
+                  "label": "I like + to + V1 (допустимый вариант)",
+                  "badge": "to + V1",
+                  "formula": "I like + to + V1",
+                  "example": {
+                    "en": "I **like to travel**.",
+                    "ru": "Мне нравится путешествовать."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Побуждение и повелительное наклонение: Let's + V1 и Turn right / left",
+          "note": "Для совместного предложения действия используется **Let's + V1** (*Let's talk*, *Let's discuss it*), а для указания направления — **Turn right** / **Turn left**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Let's + V1",
+                  "parts": [
+                    {
+                      "text": "Let's",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "talk about it, discuss it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Let's talk** about this thing. / **Let's discuss** it.",
+                      "ru": "Давай поговорим об этой вещи. / Давай обсудим это."
+                    }
+                  ]
+                },
+                {
+                  "label": "Повелительное наклонение (Turn)",
+                  "parts": [
+                    {
+                      "text": "Turn",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "right / left",
+                      "role": "modifier"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Turn right**. / **Turn left**.",
+                      "ru": "Поверни направо. / Поверни налево."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "story",
+          "pos": "n.",
+          "ipa": "/ˈstɔːri/",
+          "translation": "история, рассказ",
+          "context": {
+            "en": "He told me this **story**.",
+            "ru": "Он рассказал мне эту историю."
+          }
+        },
+        {
+          "word": "food",
+          "pos": "n.",
+          "ipa": "/fuːd/",
+          "translation": "еда",
+          "context": {
+            "en": "I like this **food**.",
+            "ru": "Мне нравится эта еда."
+          }
+        },
+        {
+          "word": "birthday",
+          "pos": "n.",
+          "ipa": "/ˈbɜːθdeɪ/",
+          "translation": "день рождения",
+          "context": {
+            "en": "I'd like to celebrate my **birthday**.",
+            "ru": "Я бы хотел отпраздновать свой день рождения."
+          }
+        },
+        {
+          "word": "discuss",
+          "pos": "v.",
+          "ipa": "/dɪˈskʌs/",
+          "translation": "обсуждать",
+          "context": {
+            "en": "Let's **discuss** this thing.",
+            "ru": "Давай обсудим эту вещь."
+          }
+        },
+        {
+          "word": "suddenly",
+          "pos": "adv.",
+          "ipa": "/ˈsʌdənli/",
+          "translation": "внезапно, вдруг",
+          "context": {
+            "en": "Their car broke down **suddenly**.",
+            "ru": "Их машина сломалась внезапно."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "The toy cost 10 dollars — прошедшее время без -s",
+          "explanation": "У глагола **cost** все три формы совпадают (**cost — cost — cost**). В предложении *The toy cost 10 dollars* отсутствует окончание **-s**, поэтому это **Past Simple** («игрушка стоила»), а не Present Simple (*costs*).",
+          "examples": [
+            {
+              "en": "The toy **cost** 10 dollars.",
+              "ru": "Игрушка стоила 10 долларов."
+            }
+          ]
+        },
+        {
+          "title": "Удвоение согласной в stopped",
+          "explanation": "При добавлении **-ed** к глаголу **stop** конечная согласная **p** удваивается (**stopped**).",
+          "examples": [
+            {
+              "en": "I **stopped** not far from that place.",
+              "ru": "Я остановился недалеко от того места."
+            }
+          ]
+        },
+        {
+          "title": "Местоимение между call и back",
+          "explanation": "В фразовом глаголе «перезвонить кому-то» местоимение (**you**) ставится между **call** и **back**.",
+          "wrong": "I'll **call back you** soon.",
+          "right": "I'll **call you back** soon."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "not far from that place",
+          "translation": "недалеко от того места",
+          "example": {
+            "en": "I stopped **not far from** that place.",
+            "ru": "Я остановился недалеко от того места."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "depend on + sb / sth",
+          "translation": "зависеть от кого-то / чего-то",
+          "example": {
+            "en": "It **depends on you**. / It **depends on** different things.",
+            "ru": "Это зависит от тебя. / Это зависит от разных вещей."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "prepare for this exam / test",
+          "translation": "готовиться к этому экзамену / тесту",
+          "example": {
+            "en": "I need to **prepare for this exam**.",
+            "ru": "Мне нужно подготовиться к этому экзамену."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "talk about + sth",
+          "translation": "поговорить о чём-то",
+          "example": {
+            "en": "Let's **talk about it**.",
+            "ru": "Давай поговорим об этом."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "a little / all day / stay at home",
+          "translation": "немного / весь день / оставаться дома",
+          "example": {
+            "en": "We spoke English **a little**. / I was busy **all day**.",
+            "ru": "Мы немного говорили на английском. / Я был занят весь день."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "stand up / break down",
+          "translation": "встать / сломаться (о машине)",
+          "example": {
+            "en": "I **stood up** and went there. / Their car **broke down** suddenly.",
+            "ru": "Я встал и пошёл туда. / Их машина сломалась внезапно."
+          }
+        }
+      ]
     }
   ]
 }
