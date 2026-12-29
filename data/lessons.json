@@ -18165,6 +18165,1253 @@
           }
         }
       ]
+    },
+    {
+      "id": "047",
+      "number": 47,
+      "title": "150 важных глаголов в основных временах (часть 3): вопросы с Who, would и фразовые глаголы",
+      "topic": "Практика: времена и глаголы",
+      "tags": [
+        "present simple",
+        "past simple",
+        "future simple",
+        "вопросы с who",
+        "would",
+        "фразовые глаголы",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает отработку 150 самых важных глаголов английского языка в Present, Past и Future Simple (graduate, buy, sell, could, close, download, sleep, put, sign, bring, open, run, win, get up, finish, offer, control, would, return, work, remember, sit, cut, motivate, become). Разбираются вопросы к подлежащему с Who в Past и Present Simple, конструкции с would / I'd like to, инфинитив to + V1, предлоги и устойчивые фразы.",
+      "rules": [
+        {
+          "title": "Вопросы к подлежащему с Who в Past Simple и Present Simple",
+          "note": "Когда **Who** («кто?») выступает подлежащим, вспомогательные глаголы **did / do / does** не ставятся: в **Past Simple** сразу идёт вторая форма (**V2**), в **Present Simple** — глагол с окончанием **-s** (как для *he / she*).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "В каком времени вопрос с Who («кто»)?",
+              "branches": [
+                {
+                  "label": "Past Simple",
+                  "badge": "Who + V2?",
+                  "formula": "Who + V2 (без did)",
+                  "example": {
+                    "en": "**Who won**?",
+                    "ru": "Кто выиграл?"
+                  }
+                },
+                {
+                  "label": "Present Simple",
+                  "badge": "Who + V-s?",
+                  "formula": "Who + V1 + -s (без do / does)",
+                  "example": {
+                    "en": "**Who knows**?",
+                    "ru": "Кто знает?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Модальный глагол would и конструкции could / I'd like to",
+          "note": "После **could** («мог бы») и **would** («бы») смысловой глагол ставится напрямую без **to**; в конструкции **I'd like** (*I would like*, «я бы хотел») перед следующим глаголом действия ставится **to**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Subject + could / would + V1",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "could / would",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без to: come to you, do it"
+                    },
+                    {
+                      "text": "обстоятельство",
+                      "role": "modifier",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **could come** to you tomorrow.",
+                      "ru": "Я мог бы прийти к тебе завтра."
+                    },
+                    {
+                      "en": "I **would do** it in your place.",
+                      "ru": "Я бы сделал это на твоём месте."
+                    }
+                  ]
+                },
+                {
+                  "label": "I'd like / forgot / need / I'll try + to + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "'d like / forgot / need / 'll try",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "go to another shop, close the door, sign, remember it"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I'd like to go** to another shop.",
+                      "ru": "Я бы хотел пойти в другой магазин."
+                    },
+                    {
+                      "en": "She **forgot to close** the door. / You **need to sign** this document.",
+                      "ru": "Она забыла закрыть дверь. / Тебе нужно подписать этот документ."
+                    },
+                    {
+                      "en": "I**'ll try to remember** it.",
+                      "ru": "Я постараюсь вспомнить это."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Придаточные с don't think that и выбор return / come back",
+          "note": "Для выражения «Я не думаю, что…» используется **I don't think that + предложение**. В значении «возвращаться домой» формальный вариант — **return home**, а более неформальный — **come back home**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "I don't think that + подлежащее + V-s",
+                  "parts": [
+                    {
+                      "text": "I don't think",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "that",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "it",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "really",
+                      "role": "modifier",
+                      "optional": true
+                    },
+                    {
+                      "text": "works",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**I don't think that** it really **works**.",
+                      "ru": "Я не думаю, что это действительно работает."
+                    }
+                  ]
+                },
+                {
+                  "label": "He usually returns / comes back home",
+                  "parts": [
+                    {
+                      "text": "He usually",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "returns / comes back",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "home too late",
+                      "role": "modifier"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He usually **returns home** too late. / He usually **comes back home** too late.",
+                      "ru": "Он обычно возвращается домой слишком поздно."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "process",
+          "pos": "n.",
+          "ipa": "/ˈprəʊses/",
+          "translation": "процесс",
+          "context": {
+            "en": "They control this **process**.",
+            "ru": "Они контролируют этот процесс."
+          }
+        },
+        {
+          "word": "popular",
+          "pos": "adj.",
+          "ipa": "/ˈpɒpjələ/",
+          "translation": "популярный",
+          "context": {
+            "en": "This song became very **popular**.",
+            "ru": "Эта песня стала очень популярной."
+          }
+        },
+        {
+          "word": "document",
+          "pos": "n.",
+          "ipa": "/ˈdɒkjʊmənt/",
+          "translation": "документ",
+          "context": {
+            "en": "You need to sign this **document**.",
+            "ru": "Тебе нужно подписать этот документ."
+          }
+        },
+        {
+          "word": "clothes",
+          "pos": "n.",
+          "ipa": "/kləʊðz/",
+          "translation": "одежда (только мн. ч.)",
+          "context": {
+            "en": "I bought **these clothes** online.",
+            "ru": "Я купил эту одежду онлайн."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "clothes — только множественное число (these clothes)",
+          "explanation": "Слово **clothes** («одежда») в английском всегда стоит во множественном числе, поэтому с ним используется указательное местоимение **these** (*these clothes*).",
+          "wrong": "I bought **this** clothes online.",
+          "right": "I bought **these clothes** online."
+        },
+        {
+          "title": "graduate from university — без артикля перед university",
+          "explanation": "В устойчивом выражении «окончить университет» артикль перед **university** не ставится (**graduate from university**).",
+          "examples": [
+            {
+              "en": "He **graduated from university** five years ago.",
+              "ru": "Он окончил университет 5 лет назад."
+            }
+          ]
+        },
+        {
+          "title": "Определённый артикль the в open the box, on the floor, cut the cake",
+          "explanation": "В сочетаниях урока **open the box**, **on the floor**, **cut the cake** и **close the door** используется артикль **the**.",
+          "examples": [
+            {
+              "en": "I put this box **on the floor**. / He **cut the cake**.",
+              "ru": "Я положил эту коробку на пол. / Он разрезал торт."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "graduate from university",
+          "translation": "окончить университет",
+          "example": {
+            "en": "He **graduated from university** five years ago.",
+            "ru": "Он окончил университет 5 лет назад."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "run away from them",
+          "translation": "убежать от них",
+          "example": {
+            "en": "He **ran away from them**.",
+            "ru": "Он убежал от них."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "come to you / go to another shop",
+          "translation": "прийти к тебе / пойти в другой магазин",
+          "example": {
+            "en": "I could **come to you** tomorrow. / I'd like to **go to another shop**.",
+            "ru": "Я мог бы прийти к тебе завтра. / Я бы хотел пойти в другой магазин."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "on time",
+          "translation": "вовремя",
+          "example": {
+            "en": "I finished this work **on time**.",
+            "ru": "Я закончил эту работу вовремя."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "in your place",
+          "translation": "на твоём месте",
+          "example": {
+            "en": "I would do it **in your place**.",
+            "ru": "Я бы сделал это на твоём месте."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "sit down, please / please, sit down",
+          "translation": "садитесь, пожалуйста",
+          "example": {
+            "en": "**Sit down, please.** / **Please, sit down.**",
+            "ru": "Садитесь, пожалуйста."
+          }
+        }
+      ]
+    },
+    {
+      "id": "048",
+      "number": 48,
+      "title": "150 важных глаголов в основных временах (часть 4): What happened, Don't + V1 и сокращения the US / the USA",
+      "topic": "Практика: времена и глаголы",
+      "tags": [
+        "present simple",
+        "past simple",
+        "future simple",
+        "вопросы с what",
+        "повелительное наклонение",
+        "модальный глагол can",
+        "артикли",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает отработку 150 самых важных глаголов английского языка в Present, Past и Future Simple (happen, include, meet, have, lose, worry, continue, teach, decide, look, laugh, earn, change, compare, keep, move, need, drink, correct, sing, cry, kill, arrest, believe, recommend, understand, live). Разбираются вопрос к подлежащему с What (What happened?), отрицательное повелительное наклонение Don't + V1, can + V1 без -s, условные предложения с if и названия США (the United States / the US / the USA).",
+      "rules": [
+        {
+          "title": "Вопрос к подлежащему с What в Past Simple: What + V2 / V-ed",
+          "note": "Когда после **What** нет подлежащего, вспомогательный глагол **did** не нужен — сразу ставится вторая форма глагола (или окончание **-ed**).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "What + V2 / V-ed (+ предлог + объект)?",
+                  "parts": [
+                    {
+                      "text": "What",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V2 / V-ed",
+                      "role": "verb",
+                      "hint": "happened"
+                    },
+                    {
+                      "text": "to you",
+                      "role": "object",
+                      "optional": true
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**What happened**? / **What happened to you**?",
+                      "ru": "Что случилось? / Что случилось с тобой?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Отрицательное повелительное наклонение и модальный глагол can",
+          "note": "Запрет или совет «не делай чего-то» строится через **Don't + V1**. После модального глагола **can** смысловой глагол всегда идёт в начальной форме **V1** без окончания **-s** (даже с *it*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Don't + V1 (повелительное наклонение)",
+                  "parts": [
+                    {
+                      "text": "Please",
+                      "role": "particle",
+                      "optional": true
+                    },
+                    {
+                      "text": "Don't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "worry, cry"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Don't worry**. / **Please don't worry**. / **Don't cry**.",
+                      "ru": "Не беспокойся. / Пожалуйста, не беспокойся. / Не плачь."
+                    }
+                  ]
+                },
+                {
+                  "label": "Subject + can + V1",
+                  "parts": [
+                    {
+                      "text": "It / You / I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "can",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "без -s и без to: change, compare, recommend"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "It **can change** your life. / You **can compare** these prices.",
+                      "ru": "Это может изменить твою жизнь. / Ты можешь сравнить эти цены."
+                    },
+                    {
+                      "en": "I **can recommend** this hotel.",
+                      "ru": "Я могу порекомендовать этот отель."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1, Future Simple и сложное предложение с if",
+          "note": "После **want**, **decide**, **need** и **I'd like** перед следующим глаголом ставится **to**. В вопросах о будущем используется **Will** (*Where will we meet?*), а в условной части после **if** — настоящее время.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "want / decided / need / 'd like + to + V1",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "want / decided / need / 'd like",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to + V1",
+                      "role": "verb",
+                      "hint": "continue, stay at home, earn, do it, drink"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **want to continue**. / We **decided to stay** at home.",
+                      "ru": "Я хочу продолжить. / Мы решили остаться дома."
+                    },
+                    {
+                      "en": "I **need to do** it today. / **I'd like to drink** a glass of juice.",
+                      "ru": "Мне нужно сделать это сегодня. / Я бы хотел выпить стакан сока."
+                    }
+                  ]
+                },
+                {
+                  "label": "Главная часть + if + Present Simple",
+                  "parts": [
+                    {
+                      "text": "I understand that I need much more money",
+                      "role": "result"
+                    },
+                    {
+                      "text": "if",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "I want to buy it",
+                      "role": "condition"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I understand that I need much more money **if** I want to buy it.",
+                      "ru": "Я понимаю, что мне нужно намного больше денег, если я хочу купить это."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "professionally",
+          "pos": "adv.",
+          "ipa": "/prəˈfeʃənəli/",
+          "translation": "профессионально",
+          "context": {
+            "en": "He teaches English very **professionally**.",
+            "ru": "Он очень профессионально преподаёт английский."
+          }
+        },
+        {
+          "word": "photo",
+          "pos": "n.",
+          "ipa": "/ˈfəʊtəʊ/",
+          "translation": "фото, фотография",
+          "context": {
+            "en": "Look at this **photo**.",
+            "ru": "Посмотри на это фото."
+          }
+        },
+        {
+          "word": "joke",
+          "pos": "n.",
+          "ipa": "/dʒəʊk/",
+          "translation": "шутка",
+          "context": {
+            "en": "They laughed at this **joke**.",
+            "ru": "Они посмеялись над этой шуткой."
+          }
+        },
+        {
+          "word": "juice",
+          "pos": "n.",
+          "ipa": "/dʒuːs/",
+          "translation": "сок",
+          "context": {
+            "en": "I'd like to drink a glass of **juice**.",
+            "ru": "Я бы хотел выпить стакан сока."
+          }
+        },
+        {
+          "word": "arrest",
+          "pos": "v., n.",
+          "ipa": "/əˈrest/",
+          "translation": "арестовывать; арест",
+          "context": {
+            "en": "They wanted to kill him, but the police **arrested** them.",
+            "ru": "Они хотели убить его, но полиция арестовала их."
+          }
+        },
+        {
+          "word": "believe",
+          "pos": "v.",
+          "ipa": "/bɪˈliːv/",
+          "translation": "верить",
+          "context": {
+            "en": "I **believe** you.",
+            "ru": "Я верю тебе."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Артикль the с названиями США (the United States / the US / the USA) и словом the police",
+          "explanation": "Перед **United States**, его сокращениями **US** и **USA**, а также перед словом **police** всегда ставится определённый артикль **the**.",
+          "examples": [
+            {
+              "en": "They moved to **the United States**. / He moved to **the US**. / She moved to **the USA**.",
+              "ru": "Они переехали в Соединённые Штаты. / Он переехал в США. / Она переехала в США."
+            },
+            {
+              "en": "**The police** arrested them.",
+              "ru": "Полиция арестовала их."
+            }
+          ]
+        },
+        {
+          "title": "money — единственное число (this money) и much more money",
+          "explanation": "Слово **money** («деньги») согласуется как единственное число (**this money**), а со значением «намного больше денег» используется **much more money**.",
+          "examples": [
+            {
+              "en": "He lost **this money**. / I need **much more money**.",
+              "ru": "Он потерял эти деньги. / Мне нужно намного больше денег."
+            }
+          ]
+        },
+        {
+          "title": "the price includes — окончание -s в 3-м лице ед. числа",
+          "explanation": "Существительное **the price** («цена») заменяется местоимением **it**, поэтому в Present Simple к глаголу добавляется окончание **-s** (**includes**).",
+          "wrong": "The price **include** this service.",
+          "right": "**The price includes** this service."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "happen to you",
+          "translation": "случиться с тобой",
+          "example": {
+            "en": "What **happened to you**?",
+            "ru": "Что случилось с тобой?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "look at this photo",
+          "translation": "посмотреть на это фото",
+          "example": {
+            "en": "**Look at this photo**.",
+            "ru": "Посмотри на это фото."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "laugh at this joke",
+          "translation": "посмеяться над этой шуткой",
+          "example": {
+            "en": "They **laughed at this joke**.",
+            "ru": "Они посмеялись над этой шуткой."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "move to the US / live in the USA",
+          "translation": "переехать в США / жить в США",
+          "example": {
+            "en": "She moved **to the USA**. / They live **in the USA**.",
+            "ru": "Она переехала в США. / Они живут в США."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "a glass of juice",
+          "translation": "стакан сока",
+          "example": {
+            "en": "I'd like to drink **a glass of juice**.",
+            "ru": "Я бы хотел выпить стакан сока."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "have a question / in a bank",
+          "translation": "иметь вопрос / в банке",
+          "example": {
+            "en": "I **had a question**. / She kept her money **in a bank**.",
+            "ru": "У меня был вопрос. / Она хранила свои деньги в банке."
+          }
+        }
+      ]
+    },
+    {
+      "id": "049",
+      "number": 49,
+      "title": "150 важных глаголов в основных временах (часть 5): Don't forget to, Future Simple и выбор don't / doesn't",
+      "topic": "Практика: времена и глаголы",
+      "tags": [
+        "present simple",
+        "past simple",
+        "future simple",
+        "don't и doesn't",
+        "инфинитив",
+        "like + V-ing / to V1",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Урок продолжает практику 150 самых важных глаголов английского языка в Present, Past и Future Simple (improve, eat, see, save, share, come, kiss, wash, ride, play, hear, help, read, arrive, die, order, check, spend, fail, support, know, get, ask, interest, travel). Разбираются конструкции Don't forget to + V1, want to + V1, I'd like to + V1, like + V-ing / to + V1, вопросы с Will в будущем и выбор don't / doesn't в настоящем времени.",
+      "rules": [
+        {
+          "title": "Отрицание в Present Simple: don't и doesn't",
+          "note": "При отрицании с глаголом действия в **Present Simple** используется **doesn't** (для *he, she, it* и существительных в ед. числе, например *this thing*) или **don't** (для *I, we, you, they* и мн. числа, например *these things*).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какое отрицание выбрать в Present Simple?",
+              "branches": [
+                {
+                  "label": "he / she / it / ед. число",
+                  "badge": "doesn't + V1",
+                  "formula": "Subject + doesn't + V1",
+                  "example": {
+                    "en": "This thing **doesn't interest** me.",
+                    "ru": "Эта вещь не интересует меня."
+                  }
+                },
+                {
+                  "label": "I / we / you / they / мн. число",
+                  "badge": "don't + V1",
+                  "formula": "Subject + don't + V1",
+                  "example": {
+                    "en": "These things **don't interest** me.",
+                    "ru": "Эти вещи не интересуют меня."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Инфинитив to + V1, повелительное Don't forget to и like + V-ing / to V1",
+          "note": "После **want**, **I'd like** и **forget** (в том числе в запрете **Don't forget to**) используется **to + V1**; после **like** возможны **V-ing** и **to + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Don't forget to + V1 / want to + V1 / I'd like to + V1",
+                  "parts": [
+                    {
+                      "text": "Don't forget / I want / I'd like",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "to",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "save, improve, order, ask, travel"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Don't forget to save** this document.",
+                      "ru": "Не забудь сохранить этот документ."
+                    },
+                    {
+                      "en": "I **want to improve** my English. / I **want to ask** you one question.",
+                      "ru": "Я хочу улучшить свой английский. / Я хочу задать тебе один вопрос."
+                    },
+                    {
+                      "en": "**I'd like to order** two sandwiches and a glass of juice.",
+                      "ru": "Я бы хотел заказать два сэндвича и стакан сока."
+                    }
+                  ]
+                },
+                {
+                  "label": "like + V-ing / to + V1",
+                  "parts": [
+                    {
+                      "text": "I like",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "playing / to play",
+                      "role": "object"
+                    },
+                    {
+                      "text": "this game",
+                      "role": "modifier"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **like playing** this game. / I **like to play** this game.",
+                      "ru": "Мне нравится играть в эту игру."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Future Simple в вопросах и союз and в Past Simple",
+          "note": "Для вопросов о будущем используется **Will + подлежащее + V1** (*When will you come to us?*), а союз **and** соединяет однородные сказуемые в прошедшем времени (*checked ... and found*). Также сохраняется **-s** в 3-м лице ед. числа в Present Simple (*supports*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "When + will + subject + V1?",
+                  "parts": [
+                    {
+                      "text": "When",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "will",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "come to us",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**When will you come to us**?",
+                      "ru": "Когда ты к нам придёшь?"
+                    }
+                  ]
+                },
+                {
+                  "label": "V2 + and + V2 / Present Simple (-s)",
+                  "parts": [
+                    {
+                      "text": "Subject",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "checked ... and found / always supports",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "дополнение",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "He **checked** this work **and found** some mistakes.",
+                      "ru": "Он проверил эту работу и нашёл некоторые ошибки."
+                    },
+                    {
+                      "en": "My best friend always **supports** me.",
+                      "ru": "Мой лучший друг всегда поддерживает меня."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "improve",
+          "pos": "v.",
+          "ipa": "/ɪmˈpruːv/",
+          "translation": "улучшать",
+          "context": {
+            "en": "I want to **improve** my English.",
+            "ru": "Я хочу улучшить свой английский."
+          }
+        },
+        {
+          "word": "breakfast",
+          "pos": "n.",
+          "ipa": "/ˈbrekfəst/",
+          "translation": "завтрак",
+          "context": {
+            "en": "I ate a sandwich for **breakfast**.",
+            "ru": "Я съел бутерброд на завтрак."
+          }
+        },
+        {
+          "word": "progress",
+          "pos": "n.",
+          "ipa": "/ˈprəʊɡres/",
+          "translation": "прогресс",
+          "context": {
+            "en": "I saw real **progress**.",
+            "ru": "Я видел реальный прогресс."
+          }
+        },
+        {
+          "word": "parent",
+          "pos": "n.",
+          "ipa": "/ˈpeərənt/",
+          "translation": "родитель (мн. ч. parents)",
+          "context": {
+            "en": "His **parents** will arrive soon.",
+            "ru": "Его родители скоро приедут."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "Неисчисляемое progress и множественное число clothes без артикля",
+          "explanation": "Перед неисчисляемым **progress** (*real progress*) артикль не ставится, а перед **clothes** используется указательное местоимение множественного числа **these** (*these clothes*).",
+          "examples": [
+            {
+              "en": "I saw **real progress**. / I bought **these clothes** online.",
+              "ru": "Я видел реальный прогресс. / Я купил эту одежду онлайн."
+            }
+          ]
+        },
+        {
+          "title": "Устойчивые сочетания с предлогами и артиклями (for breakfast, in the beginning, play this game)",
+          "explanation": "В выражениях урока **for breakfast** («на завтрак») и **play this game** («играть в эту игру») предлог не нужен, а в значении «в начале» используется **in the beginning**.",
+          "examples": [
+            {
+              "en": "I ate a sandwich **for breakfast**. / I knew it **in the beginning**.",
+              "ru": "Я съел бутерброд на завтрак. / Я знал это в начале."
+            }
+          ]
+        },
+        {
+          "title": "my best friend — без артикля при притяжательном местоимении",
+          "explanation": "Перед **best friend** при наличии местоимения **my** артикль **the** не ставится.",
+          "wrong": "**The** my best friend always supports me.",
+          "right": "**My best friend** always supports me."
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "share + sth + with + sb",
+          "translation": "поделиться чем-то с кем-то",
+          "example": {
+            "en": "You can **share** this video **with** your friends.",
+            "ru": "Ты можешь поделиться этим видео со своими друзьями."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "come to us",
+          "translation": "прийти к нам",
+          "example": {
+            "en": "When will you **come to us**?",
+            "ru": "Когда ты к нам придёшь?"
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "for breakfast",
+          "translation": "на завтрак",
+          "example": {
+            "en": "I ate a sandwich **for breakfast**.",
+            "ru": "Я съел бутерброд на завтрак."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "in the beginning",
+          "translation": "в начале",
+          "example": {
+            "en": "I knew it **in the beginning**.",
+            "ru": "Я знал это в начале."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "ride a bike",
+          "translation": "кататься на велосипеде",
+          "example": {
+            "en": "I **rode a bike** yesterday.",
+            "ru": "Я катался на велосипеде вчера."
+          }
+        }
+      ]
+    },
+    {
+      "id": "050",
+      "number": 50,
+      "title": "150 важных глаголов в основных временах (часть 6): завершение уровня A0",
+      "topic": "Практика: времена и глаголы",
+      "tags": [
+        "present simple",
+        "past simple",
+        "future simple",
+        "модальные глаголы",
+        "can и can't",
+        "вопросительные конструкции",
+        "а0"
+      ],
+      "video": {
+        "url": "https://youtu.be/yBF_B4_zAxI?si=SSC9sur9n3EB6Npn",
+        "title": "Английский язык по плейлистам. Практический курс английский язык с нуля до продвинутого уровня по приложению English Galaxy. А0. Фрагмент [проверить]"
+      },
+      "summary": "Заключительный урок уровня A0 по практике 150 самых важных глаголов английского языка в Present, Past и Future Simple (wait, train, go, pass, last, swim, try, fall, marry, choose, give, watch, dance, build, explain, cook, write, follow, use, forget, show, can, smile, look). Разбираются повелительное наклонение, вопросы и краткие ответы с Can you…?, отрицание can't + V1, оборот what to choose, Future Simple с I'll follow и устойчивые предложные сочетания.",
+      "rules": [
+        {
+          "title": "Модальный глагол can в вопросах, кратких ответах и отрицаниях",
+          "note": "Вопросы об умении или возможности строятся как **Can + подлежащее + V1** (без **do/did** и без **to**), в кратких ответах используются **Yes, I can** / **No, I can't**, а в отрицании — **can't + V1**.",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "Can you + V1? / Yes, I can. / No, I can't.",
+                  "parts": [
+                    {
+                      "text": "Can",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "you",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "V1",
+                      "role": "verb",
+                      "hint": "dance, help me"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "**Can you dance**? — **Yes, I can.** / **No, I can't.**",
+                      "ru": "Ты умеешь танцевать? — Да, умею. / Нет, не умею."
+                    },
+                    {
+                      "en": "**Can you help** me? — **Yes, I can.** / **No, I can't.**",
+                      "ru": "Ты можешь помочь мне? — Да, могу. / Нет, не могу."
+                    }
+                  ]
+                },
+                {
+                  "label": "Subject + can't + V1",
+                  "parts": [
+                    {
+                      "text": "I",
+                      "role": "subject"
+                    },
+                    {
+                      "text": "can't",
+                      "role": "aux"
+                    },
+                    {
+                      "text": "explain",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "this thing",
+                      "role": "object"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **can't explain** this thing.",
+                      "ru": "Я не могу объяснить эту вещь."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Времена и формы глаголов на финише уровня A0 (Present, Past, Future)",
+          "note": "В итоговой практике сочетаются **Present Simple** (*trains*, *watch*, *cooks*, *use*), **Past Simple** (*went*, *swam*, *fell*, *got married*, *built*, *wrote*, *showed*, *smiled*, *looked*) и **Future Simple** (*I'll try to*, *I'll follow*).",
+          "diagrams": [
+            {
+              "type": "branch",
+              "root": "Какая форма глагола используется в примере?",
+              "branches": [
+                {
+                  "label": "Present Simple (привычки / факты)",
+                  "badge": "V1 / V-s",
+                  "formula": "Subject + V1 / V-s",
+                  "example": {
+                    "en": "He **trains** very intensively. / She **cooks** very well. / I often **use** this service.",
+                    "ru": "Он тренируется очень интенсивно. / Она готовит очень хорошо. / Я часто пользуюсь этой услугой."
+                  }
+                },
+                {
+                  "label": "Past Simple (события в прошлом)",
+                  "badge": "V2 / V-ed",
+                  "formula": "Subject + V2 / V-ed",
+                  "example": {
+                    "en": "They **got married** last year. / She **smiled**. She **looked** so happy.",
+                    "ru": "Они поженились в прошлом году. / Она улыбнулась. Она выглядела такой счастливой."
+                  }
+                },
+                {
+                  "label": "Future Simple (намерение / решение)",
+                  "badge": "will / 'll + V1",
+                  "formula": "I'll + V1 (+ to + V1)",
+                  "example": {
+                    "en": "I**'ll try to do** it. / I think I**'ll follow** your recommendation.",
+                    "ru": "Я постараюсь сделать это. / Я думаю, я последую твоей рекомендации."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Вопросительный инфинитив what to choose и повелительное наклонение",
+          "note": "Конструкция **what to + V1** передаёт «что сделать / что выбрать» (*I don't know what to choose*), а для просьбы или ожидания используется начальная форма глагола (*Wait*, *Wait for me*).",
+          "diagrams": [
+            {
+              "type": "formula",
+              "rows": [
+                {
+                  "label": "don't know + what to + V1",
+                  "parts": [
+                    {
+                      "text": "I don't know",
+                      "role": "verb"
+                    },
+                    {
+                      "text": "what",
+                      "role": "particle"
+                    },
+                    {
+                      "text": "to choose",
+                      "role": "verb"
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "en": "I **don't know what to choose**.",
+                      "ru": "Я не знаю, что выбрать."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "intensively",
+          "pos": "adv.",
+          "ipa": "/ɪnˈtensɪvli/",
+          "translation": "интенсивно",
+          "context": {
+            "en": "He trains very **intensively**.",
+            "ru": "Он тренируется очень интенсивно."
+          }
+        },
+        {
+          "word": "advice",
+          "pos": "n.",
+          "ipa": "/ədˈvaɪs/",
+          "translation": "совет (неисчисляемое)",
+          "context": {
+            "en": "He gave me this **advice**.",
+            "ru": "Он дал мне этот совет."
+          }
+        },
+        {
+          "word": "name",
+          "pos": "n.",
+          "ipa": "/neɪm/",
+          "translation": "название, имя",
+          "context": {
+            "en": "I forgot the **name** of this street.",
+            "ru": "Я забыл название этой улицы."
+          }
+        },
+        {
+          "word": "street",
+          "pos": "n.",
+          "ipa": "/striːt/",
+          "translation": "улица",
+          "context": {
+            "en": "I forgot the name of this **street**.",
+            "ru": "Я забыл название этой улицы."
+          }
+        },
+        {
+          "word": "smile",
+          "pos": "v., n.",
+          "ipa": "/smaɪl/",
+          "translation": "улыбаться; улыбка",
+          "context": {
+            "en": "She **smiled**.",
+            "ru": "Она улыбнулась."
+          }
+        }
+      ],
+      "exceptions": [
+        {
+          "title": "get married без предлога при отсутствии объекта",
+          "explanation": "Когда не указывается, с кем вступают в брак, используется устойчивая фраза **get married** (в Past Simple — **got married**).",
+          "examples": [
+            {
+              "en": "They **got married** last year.",
+              "ru": "Они поженились в прошлом году."
+            }
+          ]
+        },
+        {
+          "title": "Определённый артикль the в the name of this street и the best result",
+          "explanation": "В конструкции принадлежности с **of** (*the name of this street*) и в превосходной степени (*the best result*) ставится артикль **the**.",
+          "examples": [
+            {
+              "en": "I forgot **the name of this street**. / He showed **the best result**.",
+              "ru": "Я забыл название этой улицы. / Он показал лучший результат."
+            }
+          ]
+        },
+        {
+          "title": "look + прилагательное в значении «выглядеть»",
+          "explanation": "Глагол **look** в значении «выглядеть» сочетается с прилагательным (*so happy*), а не с наречием.",
+          "examples": [
+            {
+              "en": "She **looked** so happy.",
+              "ru": "Она выглядела такой счастливой."
+            }
+          ]
+        }
+      ],
+      "prepositions": [
+        {
+          "kind": "preposition",
+          "phrase": "wait for me",
+          "translation": "подожди меня",
+          "example": {
+            "en": "**Wait for me**.",
+            "ru": "Подожди меня."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "go to another place",
+          "translation": "пойти в другое место",
+          "example": {
+            "en": "I **went to another place**.",
+            "ru": "Я пошёл в другое место."
+          }
+        },
+        {
+          "kind": "preposition",
+          "phrase": "swim in the sea",
+          "translation": "плавать в море",
+          "example": {
+            "en": "We **swam in the sea**; it was really wonderful.",
+            "ru": "Мы плавали в море; это было действительно прекрасно."
+          }
+        },
+        {
+          "kind": "collocation",
+          "phrase": "get married / the best result",
+          "translation": "пожениться / лучший результат",
+          "example": {
+            "en": "They **got married** last year.",
+            "ru": "Они поженились в прошлом году."
+          }
+        },
+        {
+          "kind": "expression",
+          "phrase": "the name of this street",
+          "translation": "название этой улицы",
+          "example": {
+            "en": "I forgot **the name of this street**.",
+            "ru": "Я забыл название этой улицы."
+          }
+        }
+      ]
     }
   ]
 }
