@@ -33,7 +33,6 @@ test('validates required vocabulary context and grammar diagram roles', () => {
     number: 2,
     title: 'Lesson title',
     tags: ['tag one', 'tag two', 'tag three'],
-    video: { url: 'https://www.youtube.com/watch?v=HJwTaPns-D0' },
     vocabulary: Array.from({ length: 5 }, (_, index) => ({
       word: `word${index}`,
       translation: 'перевод',
@@ -48,6 +47,9 @@ test('validates required vocabulary context and grammar diagram roles', () => {
     }],
   };
   assert.equal(validateLesson(lesson), lesson);
+  lesson.video = { url: 'https://www.youtube.com/watch?v=HJwTaPns-D0' };
+  assert.throws(() => validateLesson(lesson), /Неизвестное поле урока: video/);
+  delete lesson.video;
   lesson.rules[0].diagrams[0].rows[0].parts[0].role = 'unknown';
   assert.throws(() => validateLesson(lesson), /неизвестная роль/);
 });

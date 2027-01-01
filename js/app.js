@@ -30,6 +30,15 @@
     { key: 'prepositions', label: 'Предлоги и выражения' },
   ];
 
+  const LEVELS = [
+    { label: 'A0', start: 1, end: 50 },
+    { label: 'A1', start: 51, end: 100 },
+    { label: 'A2', start: 101, end: 150 },
+    { label: 'B1', start: 151, end: 200 },
+    { label: 'B2', start: 201, end: 250 },
+    { label: 'C1', start: 251, end: 300 },
+  ];
+
   const state = {
     lessons: [],
     byId: new Map(),
@@ -153,7 +162,11 @@
       a.toggleAttribute('aria-current', a.dataset.id === id)
     );
     const active = $('#lesson-list a[aria-current]');
-    if (active) active.setAttribute('aria-current', 'page');
+    if (active) {
+      active.setAttribute('aria-current', 'page');
+      const activeLevel = active.closest('details');
+      if (activeLevel) activeLevel.open = true;
+    }
     closeSidebar();
 
     if (state.pendingAnchor) {
@@ -285,12 +298,25 @@
 
   function renderSidebar() {
     $('#lesson-list').replaceChildren(
-      ...state.lessons.map((l) =>
-        h('li', null,
-          h('a', { href: '#/lesson/' + encodeURIComponent(l.id), 'data-id': l.id },
-            h('span', { class: 'n' }, String(l.number)),
-            h('span', null, l.title)))
-      )
+      ...LEVELS.map((level) => {
+        const lessons = state.lessons.filter(
+          (lesson) => lesson.number >= level.start && lesson.number <= level.end
+        );
+        const lessonLinks = lessons.length
+          ? lessons.map((lesson) =>
+              h('li', null,
+                h('a', { href: '#/lesson/' + encodeURIComponent(lesson.id), 'data-id': lesson.id },
+                  h('span', { class: 'n' }, String(lesson.number)),
+                  h('span', null, lesson.title))))
+          : [h('li', { class: 'level-empty' }, 'Уроки появятся позже')];
+
+        return h('li', { class: 'level-group' },
+          h('details', { class: 'level-details' },
+            h('summary', { class: 'level-heading' },
+              h('span', { class: 'level-name' }, level.label),
+              h('span', { class: 'level-count' }, lessons.length ? `${lessons.length} уроков` : 'Скоро')),
+            h('ol', { class: 'level-lessons', 'aria-label': `Уроки уровня ${level.label}` }, lessonLinks)));
+      })
     );
   }
 

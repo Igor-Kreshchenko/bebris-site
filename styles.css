@@ -520,6 +520,40 @@ body {
   letter-spacing: .12em;
 }
 
+.level-group { margin: 0 0 .25rem; }
+.level-details { border-radius: .8rem; }
+.level-heading {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .65rem .75rem;
+  border-radius: .75rem;
+  color: var(--ink);
+  font-weight: 750;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.level-heading::-webkit-details-marker { display: none; }
+.level-heading::after {
+  width: .45rem;
+  height: .45rem;
+  margin-left: auto;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  content: '';
+  transform: rotate(45deg);
+  transition: transform .15s ease;
+}
+.level-details:not([open]) > .level-heading::after { transform: rotate(-45deg); }
+.level-count { color: var(--muted); font-size: .78rem; font-weight: 550; }
+.level-lessons { list-style: none; margin: 0; padding: 0 0 .35rem; }
+.level-empty {
+  margin: .1rem .75rem .4rem 3.1rem;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
 #lesson-list a {
   grid-template-columns: 2.35rem minmax(0, 1fr);
   align-items: start;
